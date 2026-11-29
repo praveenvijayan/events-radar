@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T03:42:07+00:00",
+  "lead": "Quiet day: the clearest decision is whether a shared policy and cost boundary for multi-provider models and agent tools justifies another gateway in your Azure stack. Azure AI Gateway is generally available, with per-caller budget enforcement and multi-provider routing, but the accessible report does not name its 17 supported regions; private inbound access and private-backend networking remain previews. Before depending on it, confirm UAE availability and IaC coverage, and test whether direct model calls can bypass the gateway. Claude Ship offers a concrete policy-gated code-review pattern; Google’s MaxText work matters only if you operate TPU-based long-context training.",
+  "items": [
+    {
+      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga",
+      "also": ["https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644"],
+      "source": "InfoQ — AI, ML & Data Engineering",
+      "tier": 2,
+      "published": "2026-11-28T06:47:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 96,
+      "summary": "Microsoft made Azure AI Gateway generally available as a standalone Azure service, with 10,000 free requests per gateway each month; paid billing begins January 1, 2027 at $500 per gateway per month for up to 10 million requests, then $20 per additional million. The report says the service runs in 17 regions but does not name them; private inbound access, private-backend networking and Defender/Purview protection for tool calls remain in preview, while the exact UAE availability and full IaC support are not stated.",
+      "so_what": "Trial it against Foundry and API Management for shared multi-provider routing, but verify UAE residency, IaC coverage, direct-call bypass and estimated-budget enforcement before adding it as a production dependency.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "Introducing Claude Ship",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "also": [],
+      "source": "Anthropic News",
+      "tier": 1,
+      "published": "2026-11-23T00:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 93,
+      "summary": "Anthropic introduced Claude Ship in beta for Claude Team and Enterprise organisations with GitHub repositories; its Code Review component is generally available, while PR Steward and Claude Approvals are in beta. Teams can configure path-based approval policies, begin in observe-only mode and set spend limits, but the service is unavailable to organisations using Zero Data Retention, HIPAA configuration or customer-managed encryption keys.",
+      "so_what": "Trial observe mode on one low-risk repository and test policy-file changes, branch protections and exact-commit approval; exclude it where ZDR, HIPAA or customer-managed keys are required.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Announcing Long-Context Training on TPUs with MaxText Context Parallelism",
+      "url": "https://www.infoq.com/news/2026/11/google-long-context-training",
+      "also": ["https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/"],
+      "source": "InfoQ — AI, ML & Data Engineering",
+      "tier": 2,
+      "published": "2026-11-28T16:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 67,
+      "summary": "Google’s November 9 engineering post adds four context-parallel strategies to the open-source JAX MaxText framework, distributing long sequences across Cloud TPU chips to manage attention memory and communication. On Llama 3.1 8B, Google reports 70% model-FLOPs utilisation up to 4 million tokens on TPU 5p, and sequences up to 14 million tokens on TPU 5p and TPU 7; these are Google’s own benchmark results, and the feature is available in MaxText v0.2.4.",
+      "so_what": "Ignore this for ordinary model-consuming workloads; trial only if you operate TPU-based long-context training, and reproduce the results on your model and hardware before making a capacity decision.",
+      "verify": false,
+      "off_list": null
+    }
+  ],
+  "watch": [],
+  "post_seed": null,
+  "sources": {
+    "ok": 147,
+    "total": 149,
+    "failed": [
+      "The New Stack — AI: HTTPError: HTTP Error 403: Forbidden",
+      "Microsoft Agent Framework releases: HTTPError: HTTP Error 404: Not Found"
+    ]
+  },
+  "candidates_seen": 15
+}

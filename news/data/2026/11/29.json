@@ -1,0 +1,195 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T02:00:14.669610+00:00",
+ "themes": [
+  {
+   "title": "UAE FedAI agents take shape",
+   "signal": 78,
+   "summary": "The UAE's Federated AI (FedAI) program named its first cohort of 17 partners, with Arabic.AI joining Microsoft and IBM to push agentic AI adoption. Abu Dhabi is effectively seeding a domestic agentic stack alongside global players, giving GCC enterprises an onshore route into AI agents.",
+   "angle": "Abu Dhabi is wiring agentic AI into its ecosystem rather than just buying it.",
+   "items": [
+    {
+     "title": "Arabic.AI Joins 17 Partners in UAE’s FedAI Ecosystem to Accelerate Agentic AI Adoption - entARABI",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDI2aTctRFZybVVEVEpmbTM5NE1EMjBWMnJBNm1CM25WZm1NQWtWdWl0aHduR0xZNnI2VnRhb2JpMEZoS01EYm40S05BVWpXNG5KU1doaGk0TTZhMjNFOHZTY2FJOElsTm1uejZnNThLM2N4U1JfN2tpNWpUZU9WUzAxUlpwVFk5ZHdpdVFmVUFORHYzYUlSOXk0bWU0c2VaLTBwSUh6RkZ4Zw?oc=5",
+     "source": "entARABI",
+     "time": "10:35",
+     "note": "Arabic.AI is named among 17 FedAI partners working with Microsoft and IBM to accelerate agentic AI in the UAE."
+    },
+    {
+     "title": "Arabic.AI Sits Alongside Microsoft and IBM in UAE FedAI First Cohort of 17 Partners - أراجيك - Arageek",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNckV5cmtqSHlTZDMxNmNRemVOSFMxaF81VVF1RXlMcjRQdEJmYVRyVXFwMjFLVDZYNS1kNGhyNzdzcURMMUpjYmpDbVZ0R1hjbTkwb3RaZ282QXdWUG8xcEVtcjVTcXpwZFY5RFlEWjNYQXpoV1QzQ0xsYmZFdU5tT0E2eHNfUUdncVVGQnZ0b2p6NHA1Uy1ndmNjUVRDZm4xTldlWnZvaVFrUElDdFNJ?oc=5",
+     "source": "أراجيك - Arageek",
+     "time": "12:38",
+     "note": "Corroborates the 17-partner FedAI first cohort and Arabic.AI's placement alongside Western tech leaders."
+    }
+   ]
+  },
+  {
+   "title": "Does AI break encryption next?",
+   "signal": 75,
+   "summary": "Axios reports AI labs may have hit math breakthroughs (including P vs NP territory) deemed too dangerous to publish, a thread echoed by the Guardian and the FT's coverage of AI-assisted mathematics. The implied risk: frontier models cracking modern encryption that safeguards global payments and data.",
+   "angle": "For financial hubs, this is a quiet 'what if' with asymmetric downside; Boards ignore it at their own risk.",
+   "items": [
+    {
+     "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+     "url": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+     "source": "Axios AI+",
+     "time": "13:34",
+     "note": "Axios frames it as the most consequential open problem in computer science touching global financial encryption."
+    },
+    {
+     "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
+     "source": "The Guardian",
+     "time": "05:00",
+     "note": "The Guardian quotes experts fearing breakthroughs kept secret for fear of instability."
+    },
+    {
+     "title": "The mathematicians living through an AI revolution",
+     "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "FT feature on startling digitally-assisted math discoveries and their implications for human experts."
+    },
+    {
+     "title": "Nov 27, 2026 😺 OpenAI claims matrix math's exact limit PLUS: Nvidia's reported server pause and 45 parcel robots",
+     "url": "https://www.theneurondaily.com/p/november-27-friday",
+     "source": "The Neuron",
+     "time": "",
+     "note": "The Neuron roundup corroborates the math-breakthrough thread and adds Nvidia server-pause news."
+    }
+   ]
+  },
+  {
+   "title": "Saudi plays the AI policy card",
+   "signal": 68,
+   "summary": "Saudi Arabia let AI train on copyrighted works free under three conditions, while an SDAIA study maps progress across talent, infrastructure and government adoption. UAE, Egypt and Saudi rank in the world's top 10 for workplace AI use.",
+   "angle": "Saudi is using IP law and adoption stats as leverage to become an AI training and deployment hub.",
+   "items": [
+    {
+     "title": "Saudi Arabia lets AI train on copyrighted work for free under 3 conditions - PPC Land",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkVNcE9LUzIzS1VBT1dEdkFxV0M1bTlHSWhwd0lGMW82ZGVUb1d4cWczNTRyVEpYVEMxS2JUSzBvRUtySEFDVUItN0xZbFBUUUtfTFpXMERySUtoaEhkM0V4MnI1cFBBZTBUOWRlbVZhQ25ZVFNETWh4ZjZwY0E3UjU3WFlKRnZ4TDFXcXFrRjNOdHVBS0J3?oc=5",
+     "source": "PPC Land",
+     "time": "14:50",
+     "note": "A permissive IP regime lets AI firms train on copyrighted material with three conditions attached."
+    },
+    {
+     "title": "Saudi Arabia’s AI progress spans talent, infrastructure and government adoption, finds SDAIA study - Fast Company Middle East",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY2ZGU2E3cE5RU3Z4dXQyeVBNaE1fOXlubFF3QUg2THVlMkI4LU1oakh2S2tMaVNkeTlrOTlOSUYwNEY1ZG5OUWNfV25OOVVWU3BMS203UE9GdURLdlA0TmE4MnpGOWNMa3JscGtUemVKQVNrY2NzVDZlVXkyS2QtcERwTGsyZjZ6WjlCdVdld0hrd3BMdW4zaExXMk5QalFIWEhuZ081YnFGNEVySGNLRHRVU3Iydk5Qa2lVN0ZoMGxuNzdoeHc?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "09:20",
+     "note": "SDAIA's study benchmarks Saudi AI maturity across talent, infrastructure and public-sector use."
+    },
+    {
+     "title": "UAE, Egypt and Saudi Arabia Rank Among World’s Top 10 Countries for Workplace AI Use - ShiaWaves",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMFpsb3pFUXpiTXVYWmhZM1pobVZFYWxCcUVyNFN5OVFYc0JtQnFGaUJ3QkFvZmtEY0JtOVRYN2tsRTJRSURiQ3JTTFE4STJqSVREVTBrSmIxSk5PTWdQT084eGQyWTA1UVJNZTl0TndlWWZhQXVwWUgyS3NkR253bUkxM3JfWTFVWm5NYTRiYlJGRXRDZ3h4bjFtc2tJek1fZU1hbUhzZjBCSklKbmxwT0ljSHN1cGgtS2phbmVhMW9USTJZdEFSRE5wYmY2aF8tc2l1N29WeW8?oc=5",
+     "source": "ShiaWaves",
+     "time": "01:41",
+     "note": "Ranking places three regional markets among the leaders in workplace AI adoption."
+    },
+    {
+     "title": "Distinct Psychological Profiles Shape AI Attitudes Across Arab GCC and British Samples - Bioengineer.org",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmhhSm1GLTZva0FnV2ZUaXpUQ3pJRjZzdnd2a0ZPdjRvR3poeW9VdzF0Z3RrVHc1RG9RQVZWbmJid0lpY2xGV2F6eGF1OFl5WDRvUlZ0UDA1M05zeVd6WDV2bHFXdVl4Y2xzTnVObFBEVklIRzdNQ0V6Sl9LNXpSU0VJLWJWdnl1QmNZZEVreGtod0hZMzk4cm1Ockg5aXZCVUQ1Ym9JcjloRjA3MWN0MQ?oc=5",
+     "source": "Bioengineer.org",
+     "time": "13:03",
+     "note": "Research finds Arab GCC vs British populations differ in psychological drivers of AI attitudes."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI: pricing discipline, legal war",
+   "signal": 62,
+   "summary": "OpenAI retired its discount Flex API tier with no relief on GPT-6.2 Astra and Sol, signalling tighter inference pricing, even as it countersued Apple accusing the company of stealing trade secrets and coercing joint suppliers.",
+   "angle": "OpenAI is defending margin and IP simultaneously; API cost discipline is now a Board-level line item.",
+   "items": [
+    {
+     "title": "OpenAI countersues Apple for stealing trade secrets",
+     "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:00",
+     "note": "The ChatGPT maker accuses Apple of IP theft and coercing suppliers amid an escalating legal battle."
+    },
+    {
+     "title": "OpenAI retires the Flex API tier, no discount on GPT-6.2 Astra and Sol - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RYlY5Z1VQVFhzcExObjZoaE15T0VMcDB1ZFVpSktpUEl4cWp5RWlhTTdIekNzazJHNkE1ZFBjZEhTNUtnSGEtbUs0R3BUT1RsZXZiOVhPam9OUHkxbkQzM3FOYUVTVDhITFRFeVloTUw1cTZjdDlpNDRORTg?oc=5",
+     "source": "Pasquale Pillitteri",
+     "time": "16:15",
+     "note": "The discount Flex tier is retired with no pricing break on the GPT-6.2 Astra/Sol line."
+    }
+   ]
+  },
+  {
+   "title": "GCC sovereign & defence AI",
+   "signal": 58,
+   "summary": "The UAE's defenseAI pledged a unified operational picture on the battlefield, and India and the UAE agreed to co-develop and co-produce defence equipment. GCC states are turning AI into strategic military capability, not just productivity.",
+   "angle": "AI is entering GCC defence-industrial policy; watch procurement and sovereign tech mandates.",
+   "items": [
+    {
+     "title": "UAE's defenseAI pledges 'unified operational picture' on the battlefield - The National",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbW1vTmhUWkRIMENaUnpVQ3J0cHU0SW02NmUtdld3aFc0UWk2Mkc2UmlyMWJLTkZmalA2R2ZEWUJKdEVPU1NKcmlFSnNrUmpVXzhoOEdmeTBFWE5wUmlGbG5aYU01ekFSeFJYRWpEbTNoTS1IMGZocjM1dkl4NkFLbnliQ1VfbUxlU19uRkxvMVAyTTBlZ25WMS1iWjk4UzROcW0tUWxFOWhOVlcyTWZwY1lsT21Zalotc0ZpRU1QVmVpT2U3QUFZMUZvMA?oc=5",
+     "source": "The National",
+     "time": "14:12",
+     "note": "defenseAI commits to a single shared view of the battlefield using AI."
+    },
+    {
+     "title": "India, UAE join hands to co-develop, co-produce defence equipment - Daily Sun",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2U1R2NadVlvWHdlZ19ORlVfRFNXNVowT3R0RFhKWTRQWlB4eEY5Z2lxV3JyczM4cFJvLThramxZMjYtVjk1T0hMLVJlcnNFUktGM1M5XzVicV95VHc4MFR6Tmh2b0p1RXhPUXFVODRWeXNXSEZ5MjFrV1hRaEdWbEMwS2JpT19BZFoyb25xaGg3ZmtYU3ZKajBCMDdzZnljcFJkSg?oc=5",
+     "source": "Daily Sun",
+     "time": "15:49",
+     "note": "India and UAE agree on joint defence co-development and co-production."
+    }
+   ]
+  },
+  {
+   "title": "Compute & data land grab",
+   "signal": 55,
+   "summary": "Elon Musk said Google is interested in renting more compute from SpaceX, while AI firms chase scarce New York office space and Google tightens control of Gmail data. The fight for compute, real estate and data defines who scales AI.",
+   "angle": "Compute and data access are becoming the two binding constraints on AI growth.",
+   "items": [
+    {
+     "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+     "source": "Bloomberg Technology",
+     "time": "12:41",
+     "note": "Musk claims Alphabet's Google wants to rent more compute capacity from SpaceX."
+    },
+    {
+     "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nSXZnaWpqRU94SENWTGtIOVhOWjM2NnF2b2R1ZHVWYmJEdFg3d0lxZUdQSk1TVklCSXp3ekRfSld4Tm81OGliV0FBWWVyaFpVMlhzMmpibkxzQWNET0tyRzNOOHRKSWNHYW1Pdk1Jd3JQWjMyN0dmLWR2NFRQbWc?oc=5",
+     "source": "The New York Times",
+     "time": "15:43",
+     "note": "AI firms compete for scarce New York real estate to house talent and infrastructure."
+    },
+    {
+     "title": "Google Tightens Its Grip on Gmail Data - The Information",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWNQN2MzT0RrYWVCc3FGQjJMNkFhMkM3SmpJek9mOW9FWF96b2lQdW5Td1NQdV92a1RSRUFCekdhdnBmQ1dmZ0RyUTV1SlVUV0g1OW0xcEpxWGRZS3ZPS3I1bjMwZzk0LWFJcG1uVEQ3MVpERy0wYmtGcXo2N09DN3gweW1pT1BwUmJ6UTFRWXhoMzk4Rjd2ZlhhNXE?oc=5",
+     "source": "The Information",
+     "time": "15:00",
+     "note": "Google is tightening how Gmail data can be accessed or moved."
+    }
+   ]
+  },
+  {
+   "title": "Top models still stumble",
+   "signal": 52,
+   "summary": "Google DeepMind's 'Humanity's First Exam' shows leading models still fail simple everyday tasks under repeated runs, a counterpoint to the bombshell-math narrative. Momentum is real, but reliability at the edge remains an open problem for enterprise deployment.",
+   "angle": "A contrarian check on agentic hype: frontier reliability is not a solved problem.",
+   "items": [
+    {
+     "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5",
+     "source": "The Decoder",
+     "time": "11:12",
+     "note": "DeepMind's exam finds frontier models fail straightforward tasks on repeated runs."
+    },
+    {
+     "title": "The Human Limitation of Artificial Intelligence - CPA Practice Advisor",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5",
+     "source": "CPA Practice Advisor",
+     "time": "20:49",
+     "note": "CPA Practice Advisor essay on where AI capability remains bounded by human inputs."
+    }
+   ]
+  }
+ ]
+}

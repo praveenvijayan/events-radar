@@ -1,0 +1,202 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T02:00:14.386710+00:00",
+ "themes": [
+  {
+   "title": "DeepMind's leap came from AI itself",
+   "signal": 74,
+   "summary": "DeepMind's chief says the recent jump in Gemini capability came mainly from models improving themselves (per the FT). The claim is corroborated across several outlets and reframes where frontier gains now come from. Execs should track whether this is marketing or a genuine inflection, since it changes both moat logic and timelines.",
+   "angle": "Intelligence compounding itself is the most consequential trend for model strategy.",
+   "items": [
+    {
+     "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+     "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Kavukcuoglu told the FT latest models put Google back in the frontier race."
+    },
+    {
+     "title": "Google Says Self-Improvement Driving AI Advances",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzJVN1VuNHhxM3ZzUEloTVVabmpjNG1FU0hiekFMVWxpSjVrV0hJMjhkaGdBVkZkYzVyeERNeE9ZX09lMkNZVXg3T1dTOHJmVzhRLURrc21fb1JUMWFBOWhXSi1SN2V5aktiNkZJNlRtODNTS1NtLTFPOU81SUJVeTVwWld3blMtdGU1Y1dLNVVSZGlfaE8xRm91VHp5cHpPd0ZUdVlCdm1UQQ?oc=5",
+     "source": "PYMNTS.com",
+     "time": "01:41",
+     "note": "Corroborating coverage of the self-improvement thesis."
+    },
+    {
+     "title": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM?oc=5",
+     "source": "Startup Fortune",
+     "time": "01:49",
+     "note": "Notes DeepMind has not quantified the speed-up."
+    }
+   ]
+  },
+  {
+   "title": "Saudi AI economy accelerating",
+   "signal": 62,
+   "summary": "Saudi AI business registrations surged 31% as the digital economy expands, while the Kingdom's banks accelerate AI adoption against rising cyber risk. Separate coverage points to a plan to give every citizen a national AI assistant by 2027. This is policy-to-rollout momentum any GCC-facing vendor should read as demand signal.",
+   "angle": "Saudi is moving from AI policy to national-scale rollout - an enterprise-opportunity signal.",
+   "items": [
+    {
+     "title": "Saudi Arabia's AI business registrations surge 31% as digital economy expands",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT2VMNGU0eVpCWDFOWXdLSHZMNDI5SFRETXFVZ1hQWGhROENkYWhtU19uQWVyeUM2ZG13M1FtQ25zTHlFZEM4QWgwTUlwcmVYdXNWYkhFMFFuQlJoM2lONWJvTUlLYlFYUXRtekZQZ05yeEtNeUJ3MzFKemJnNldMQ0VzSHdqY0ZkSXVvYzRPeVBLZ3QycXB6WW1YdlBnYzdnWF9iZ3I2WXd6NFk3U1g1VDVVakkwTkU5eFE?oc=5",
+     "source": "Arab News",
+     "time": "09:57",
+     "note": "31% growth figure reported by Arab News."
+    },
+    {
+     "title": "Saudi banks accelerate AI adoption as cyber risks mount",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQjlyaWQxVlRiRGdrZ1p5a0JEOVZab295YVhYMXhEcC1IMmJ2eFl5ODVHS2xjWU5lMVhGbkQ2dW5wc1RGWVRaeFZlYjJERGt1a3dRNlZpbmJXVHNRN1U5RjRFLWp0RG9LU3RJaUpDWVdpT0tfLWJ6Y3VnNW14YjVERGlrZVExcUx4NmVYOFN3bElTekEzNEpFd3I3R05NQQ?oc=5",
+     "source": "Arab News",
+     "time": "11:59",
+     "note": "Banks leaning in even as threat picture worsens."
+    },
+    {
+     "title": "Saudi Arabia Will Give Every Citizen An AI Assistant In 2027",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG1KTHQ5c1ZmdExiemw5TFRIOEIwdzB0UkN3UURQQWhUOWRpT0FJQVAyQjdjWm1HVk0wNm9PUFEtYlh1bWNLR2xrUWkxUlR4blFUQ1Zqb3ZzOUdmdXhoMU1sZDRoQUtEbWhxS0pQVXNMUU1wTzl3SGF1VGFTb2wyOGNHSnBaWnA2Z3RiLWRsbHp3NTdFWWZuZG9LVjhJaUo2OC0wNWRaMFhac2NjVkFxRmhZeU03ZWFVcVJtY0xLTnA3ejVpNFZZ0gHMAUFVX3lxTE0wUFhueE1WV0JxeWpBaG83ZFdjUkMyblBVSzlDNk9ZcGRCRnl5Y0cxLXgwZzhYR3BLaklJdUs3dXdUMUpiakZwMTdkX3pFb3dFejVQU2FYWUZzUW5jakI2MEM3Z0g4a3F2RV9XTXlWZC1CTWpiNDZOSmo2S0lTOG0xeE9HclEyMm9sUnhjSVRtSDhqd2lSQmxjcW5Ba3AwcnY3Ql85U1JQU0s2ZDlIWWlKbEFQZE16S0dVSUdQT0JBZ1ZUUlFKeDNuM1J4UQ?oc=5",
+     "source": "Curly Tales",
+     "time": "10:53",
+     "note": "National AI-assistant rollout reported; aggregator source, treat with caution."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia under political & tax pressure",
+   "signal": 58,
+   "summary": "Reinstated CEO Jensen Huang faces a hostile Congress over Chinese espionage and chip-smuggling concerns, while US Democrats target the GRAT tax vehicle used by Huang, Musk, Nadella and Su. Nvidia's opaque chip-allocation practice is also under scrutiny. Political, fiscal and trade risk is now the pricing question around Nvidia - not capability.",
+   "angle": "Nvidia's risks are now geopolitical and fiscal, not technical.",
+   "items": [
+    {
+     "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+     "source": "Bloomberg Technology",
+     "time": "18:00",
+     "note": "Lawmakers focused on Chinese espionage and chip smuggling."
+    },
+    {
+     "title": "Democrats to target tax loophole beloved by US tech billionaires",
+     "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "12:01",
+     "note": "GRAT trusts used by Huang, Musk, Nadella, Su could be shut down."
+    },
+    {
+     "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZjZ2M2twbzVkVmtvRUpOUU9TTjNib1ljMnRrMVpaRUpmRURMU0hYRGRIWEkzZE01MG9qd2JfbUpReFlNNXJ1b3IzZkVLRUZleWtfdnlNMmVpV3R3dC1lY2RkOG5IeTNaT0VIMm1LUmtsRllISk0tVURleGNiRmtrUmcybll1VTZCSkU3YUNkcnhOQnFCOHA4amxmVTVfRzhDanF1QzdXV1JtTHl2N0E?oc=5",
+     "source": "The Information",
+     "time": "15:09",
+     "note": "How allocation works is still opaque."
+    }
+   ]
+  },
+  {
+   "title": "Amazon silicon takes aim at Nvidia",
+   "signal": 52,
+   "summary": "Bloomberg reports Amazon is gearing up to sell its own AI chips to other companies, challenging Nvidia - but must first convince customers its silicon is good enough. A direct threat to the inference-economics status quo and to Nvidia's pricing power.",
+   "angle": "Hyperscaler silicon is converging on the same market Nvidia owns.",
+   "items": [
+    {
+     "title": "Amazon's AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+     "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+     "source": "Bloomberg Technology",
+     "time": "22:00",
+     "note": "Amazon planning to sell silicon beyond its own cloud."
+    }
+   ]
+  },
+  {
+   "title": "UAE defence- and policy-driven AI",
+   "signal": 48,
+   "summary": "The UAE launched defenseAI to build defence-sector AI software, eased rules letting financial free zones do business on the mainland, and MBZUAI is training Emirati engineers in satellite and oil-production AI. DIFC's CEO frames Dubai's draw as diversification, not relocation.",
+   "angle": "GCC AI is institutionalising across defence, finance and energy.",
+   "items": [
+    {
+     "title": "Launch of UAE's defenseAI to Develop Artificial Intelligence Software in the Defense Sector",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmFJZUhOem1GNGdiMDVybC1sSS1kb0RXQ2NKdVdkQUg4WFFrNEtkbkpQTHc1cGhTUXh1cTNtaXZjbGVTSDU2elFZSHlYdlZLSXVKNHk3SVB4dE5PWHJXLWkwR1ZqVXJncXpzb2lFUmJaNHgyZjk5SXJoa2NwQ1I4OGFmZGl2cDhSTFRuQ0xkTHhXaTlIbi11UDFiQ1BDcGN3cFEzUw?oc=5",
+     "source": "entARABI",
+     "time": "19:02",
+     "note": "Defence-sector AI software push."
+    },
+    {
+     "title": "UAE eases rules for financial free zones to do business on mainland",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb20yMHNiaVN3dmU1MW96RHJtaVFjaDR2eF9yMGpFcDhCNmJ4dDhtNFhnZmRXc2p4TUR3YVdPelVEZU1KLTRQMVRZTG9wdEZocGZTN2VtVUxMbW8yRFlUWXhhSkZabDc5eTZaUkgtV1NkTjZLTUQxeEV4MlR3bzdMMVVyY0R2ZnRCU3AwVFd1R2Jtbi14UnozMC1sNWczV1AxOG55R1JmcS1ZYVA5MmZLX3ZFQ3owenYxS3BkaFZaTWNYVHk3X3hz?oc=5",
+     "source": "The National",
+     "time": "13:48",
+     "note": "Targeted at DIFC/ADGM-style zones."
+    },
+    {
+     "title": "MBZUAI trains Emirati engineers to use AI in satellite technology and oil production",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnBKVjVoQmxQNDdWU19iMHVmS1F1cDIwNzZpWW5keWpUZ1BsWUxBa3pTNzVHdFljUWFEbWREd0NHaThtVnZvdmtTVkpWY1VXTTdKb1oyVXlEMHJsSjM2Zi1lbDRHVWJUU09sUjlDRHVBUGF5eWtFOHN5eXkxRzh5dGU1VEpjR3I5RGtqazZ6NUthcGpNNmdMVVNETFh6TnJFcEM1UzhqYVRhQldBeE9LbWszSHNNMm5CZE83eENRZ1g1MGVFSEl6U2NWTmxYUGhnc1BV?oc=5",
+     "source": "The National",
+     "time": "05:54",
+     "note": "Applied-AI talent build."
+    },
+    {
+     "title": "DIFC CEO on Dubai's growing appeal: diversification rather than relocation",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVU5OGpjLVpxQ1FrUURYQlIyVDEwYTJNVWhIbDdPVlczQXNnS1FxamNBWTJsSEdNZkdlVGNHY1NlbXJoYk45VlptbUNtSGlhdndzcDVTMGJSNEdlOHc2aE1DR3d1ZHZTMHAzNWxmZ0JDZGNJSFl6b1ZVaC1rdzA1RHBJT2tRU3c3VFV4YVNBdkVCd2tOMnQxU2NrWEMwVWtDbEVVV1EzQXZDM2kyVzk3QXJqY2RRQWFvWno5eWhHc0wxalZpMEtOUERSdDEtTDNGUTVYdmdadUJsQQ?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "03:21",
+     "note": "Arif Amiri on Dubai positioning."
+    }
+   ]
+  },
+  {
+   "title": "Gulf AI venture funding",
+   "signal": 44,
+   "summary": "Iliad Partners closed a $33.4M debut fund for Gulf B2B and AI startups, and AI-training-data firm Mercor is expanding across Asia as demand grows. Capital is pooling in GCC AI and in the data layer beneath models.",
+   "angle": "Funding is flowing into GCC AI and the data layer.",
+   "items": [
+    {
+     "title": "Iliad Partners Wraps Up Its $33.4M Debut Fund for Gulf B2B and AI Startups",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczdhRTBWWGpUeWpZVFNpekhwV1lWZXNsZl9PSVhlck1pZ0VpRVBvRERZd3lESlA1cDBjZFBXVDhnMzgtN25zYVFjckV1dWVMZ0t1ODZINFBlSFBiOXdOZV93VG5KWVFXbWFNQWk4VC1NY19hMHhYeHhaSTRaNmFwNGUzcF9KYXpRQmxhb18xYkxEY1JXNW5TQl90bjJ3X0Vua0E?oc=5",
+     "source": "Arageek",
+     "time": "18:20",
+     "note": "$33.4M debut fund figure."
+    },
+    {
+     "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVhxLURiaF9weGZfdlg1dzZ6M1haaW5DTklhelRsaXNPMDZ2a2NCWURoeUtwNVFKZE5IUXRURFdPcGVOazhUdGpzYTlZOU5MQlVWbjZjZHlJQjhMWDZqdzkyOXFWS3RDTFB1bFJaMnQzeTI0RHd1ZUJYUkFkTFNwUHVyX3dnc1NXSy1la291S0ZWT1ZjdFQ1ZGM3X2Uwdw?oc=5",
+     "source": "The Information",
+     "time": "18:00",
+     "note": "Training-data demand driving expansion."
+    }
+   ]
+  },
+  {
+   "title": "AI meets regulation & cyber risk",
+   "signal": 40,
+   "summary": "Japan's companies are reeling from AI-enhanced cyber attacks with a per-capita breach rate eclipsing the US, US law firms are delaying private-equity deals while investors demand AI-adaptation assurance, and X added teen parental controls amid Grok lawsuits. Governance and resilience are now board-level issues.",
+   "angle": "AI risk is shifting to real-world operational exposure.",
+   "items": [
+    {
+     "title": "Japanese companies hit by surge in cyber attacks",
+     "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:00",
+     "note": "AI-enhanced breaches; per-capita rate eclipses the US."
+    },
+    {
+     "title": "AI disruption prompts US law firms to delay private equity deals",
+     "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:01",
+     "note": "Investors want assurance firms will adapt, incl. billing."
+    },
+    {
+     "title": "X adds teen parental controls amid lawsuits over Grok",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DZE9LbkJVc19xaFRjSmhtdUxZWjNsNVFOQ3FROXk1NzhBd3A5MG1TNmp0NFZNcGdZazFGbkc4WE0xTmpvY2NhWC1tU1VBU1hTTWJVd1Vmd0tmeU1HZy14dzFsZXdYcS1MNmlySjY3UE93anFSS1E?oc=5",
+     "source": "The Rundown AI",
+     "time": "03:02",
+     "note": "Teen safety clampdown tied to Grok suits."
+    },
+    {
+     "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5",
+     "source": "UNESCO",
+     "time": "05:39",
+     "note": "UNESCO framing dignity in AI."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T02:00:15.259284+00:00",
+ "themes": [
+  {
+   "title": "Anthropic delays next model, urges 'speed limit' on AI",
+   "signal": 80,
+   "summary": "Anthropic's CEO Dario Amodei pushed its next model's pre-training to at least January to work on safety and security, and publicly asked governments to be able to temporarily pause advanced AI development. OpenAI's Sam Altman and Greg Brockman echoed the concern in a separate essay. The move frames safety as a competitive discipline, not just a constraint.",
+   "angle": "Frontier labs now signaling restraint as a product differentiator.",
+   "items": [
+    {
+     "title": "Anthropic CEO delays model training, urges AI guardrails",
+     "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+     "source": "Axios AI+",
+     "time": "20:12",
+     "note": "Pretraining pushed to January; Altman and Brockman echoed safety concerns."
+    },
+    {
+     "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+     "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+     "source": "Bloomberg Technology",
+     "time": "21:58",
+     "note": "Amodei asks US to be able to halt advanced AI temporarily."
+    },
+    {
+     "title": "Anthropic delays next model to improve safety",
+     "url": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "15:02",
+     "note": "Pushback 'at least' six weeks amid AI risk concerns."
+    },
+    {
+     "title": "Anthropic CEO Dario Amodei Calls for a 'Speed Limit' to AI Development",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZmdxdUJ6YmVRZFFRZ1BTVzRjdmpocS1NYm95ZFpzYTNrSk83QVoyaGljV3VRWDF6c0ptdW9KaG1ON3ZnUEJSQkE3S002eWJZN2ViSWpFVWJDS0w0WkxXWnk4cUx0NzBvQ1RBZ1pUNEt4WlNoeTJrMk1rYXI4Z1ZudXVZYjFyLUF6MHJvZTkxZG1EeGt6bUpUWkMyWXVzYTRyTWc?oc=5",
+     "source": "The Information",
+     "time": "15:56",
+     "note": "Speed-limit framing as the central policy ask."
+    },
+    {
+     "title": "People must remain in control of the future",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+     "source": "OpenAI News",
+     "time": "",
+     "note": "OpenAI proposes shared AI safety standards."
+    }
+   ]
+  },
+  {
+   "title": "Frontier AI turns toward breaking encryption math",
+   "signal": 70,
+   "summary": "Anthropic revealed its Claude system found flaws in some advanced encryption standards, though none an imminent threat. OpenAI separately told researchers to stay clear of cryptography-breaking work. Cryptographers are now preparing for possible encryption breaks, turning AI math capability into a systemic security question.",
+   "angle": "Crypto-breaking is today's frontier black-swan, not AGI.",
+   "items": [
+    {
+     "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+     "source": "Bloomberg Technology",
+     "time": "23:54",
+     "note": "Claude flagged weaknesses; no imminent threat to current systems."
+    },
+    {
+     "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMl9MZXFMLWJycXBQMjVFOHVwMDZ1Z1VxeEh6dk5HSGd0cmtiamhFMEJrUkJHYWxIdURLdXptaUo0akZxVF9SX3V5UHAzU2FuQTYtTC1uMWZRbGtkZ1dRYjJLNEs5Q2djdGpJSjBhaWNyNlpoM3lLRVZzWVhyWG9JU0RnMW5GaDVxOFl2MnR2bF92UGVQUUVrZ3VKUjJ0bWtENUU3MG1B?oc=5",
+     "source": "The Information",
+     "time": "23:02",
+     "note": "Policy steering researchers away from crypto math."
+    },
+    {
+     "title": "Encryption may be AI's next math target",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UQnR0T3F3MTViU3JfZjdOM2Y0ZHJhMXlLcmhSb0hER0VUZlYwWWtTcDZzWGN3UXFkQmhZZHVNNmtZdnQ5M3N6TWpUWWFWWHNVN0c2bTU3V21sOGZQbUQ4OXpZVDBFU1I4aEN5b0tNMGV0dDI0NTAxUU1uUkY?oc=5",
+     "source": "The Rundown AI",
+     "time": "13:03",
+     "note": "Cryptographers preparing for possible encryption breaks."
+    }
+   ]
+  },
+  {
+   "title": "DeepMind credits recursive self-improvement for Gemini gains",
+   "signal": 65,
+   "summary": "New Google DeepMind chief Koray Kavukcuoglu attributes Gemini's recent performance jump to recursive self-improvement — models helping build better models. Commentators note Alphabet trades at a historic low P/E even as AI appears to accelerate itself, sharpening the debate over the value locked in AI research.",
+   "angle": "Self-improving models reframe capex, returns, and valuation logic.",
+   "items": [
+    {
+     "title": "Google DeepMind credits recursive self-improvement for Gemini's faster gains, says new chief Koray Kavukcuoglu",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUJMZTNnMFhOTk0zTFFDbkxuTXlPcXV0bmRJWE5TanI1emplNDBWb2pua3FFR3U5eTJsZjB4S0l3elZnelduNzhENF9pSjZOR0M2a1lhNW9VRlR5bDljTmdmbTdlS0Z1YXhOTlRESmdEajEyZ1lERG5zUl9PRjJJb2xzNVBHeU1EQi1ZQmIwNllTbDB2UXR1Z0xZM3hvcnJxTHNxbHZoakNQVTliblZ6WHJLbTFxWHA1amZGbWxtLXQtbDQyOVp1ajBEalNWRVlzOWlreTQteGJqV1E?oc=5",
+     "source": "Dealroom",
+     "time": "12:59",
+     "note": "New chief attributes Gemini's leap to RSI."
+    },
+    {
+     "title": "Google DeepMind's Chief Credits 'Recursive Self-Improvement' for Gemini's Leap. Alphabet Is at Its Lowest P/E Ever",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPelZNcGUxZkFFT2FyTmhBZmRPY193M09mQWR2UTJsdF9sRndPb0M3eWVTVTNkQzR2NTFVZkd6ekV2ZVdoM01sQVppSWxNUHItQ0tYQ0RiU2FBNl8xZ1ZNU0xHTXBTSXhySW12cTJidFk0ak9iOXhjWW10amctbDI1S1NjRVQwYlhLcnk3Q2dFa0d0WkRXQ1IzMHZ2VjA0QTd3STgyaFBUS2hrUElwTDBjRC02RmRjQnhJY0k4bC1NVVJMY3pVUTl4c0RzVGxIalhYdDRqQjU3MWpwbGtwbm4yZ2wxNUJjMW1sTUNmZmF1Rk82SjNJbVFMUWJDS2MyOUozMUxvanRTQQ?oc=5",
+     "source": "TIKR.com",
+     "time": "14:29",
+     "note": "Recursive self-improvement cited; Alphabet at low P/E."
+    },
+    {
+     "title": "Google DeepMind chief says AI models are now helping build better AI",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWlZuMmp6M1UtVmM3OEwzb3pvQkMxZ2FhNGFqaGp5LXIxS2Vod2FzZlZNaUR3QnpJMXBfaDBSWHNObzMzWHFHcUdtU0hyb3N6eTZRM0RiN2UzTGM3MHlDeFVEWkJvYzhFUElhcUp0Nk5xS2pVa29ac3A4NlhWRklFTjF2dTNEWm5QQTF0ZWNldkhJZ0dIOWNuRElsVjNPLTd2VXlOc0QyMmZoNU43ei1tR2U1dnBnTWJYTF9hOGhja0R5VmI4WkhQdFd3cndHR1RxV0pxTzZuUnhaWFE2QlVJTkIwbnc2c29RVTAtazln0gHzAUFVX3lxTFBCMEt2elg0S2VFXzZCV2d5ZHVXeHRERFp1enBhT0lzQnh4TG04cUE1ZUN3VHVUQkZ5eHhpTGhQU1VtdTZBb1VsdWdndDQ0Q0hoTFVaZ3A0X1p0V2tpeVVEMURPeFFTdk9zVVRFNGxOeERrQWZaMzhuMjk2bjJ6NS1UbEd2MUxlMlpVOS1fUWtaNE1ZdGlNOEV2VnFWOTRSMXBwVmlTdklRODJxdEpUNjk0OHFBOFBPZGh3bmtHaXY3YmxrUGxXLUYwRHdvbE1yTTBjTk91bWx1ZXhUaUZFMF9uX1RDZ1ZpRFFTV2VCcmVPYWJHNA?oc=5",
+     "source": "Business Standard",
+     "time": "09:31",
+     "note": "DeepMind chief: models help build better models."
+    }
+   ]
+  },
+  {
+   "title": "AI infrastructure economics start to wobble",
+   "signal": 58,
+   "summary": "Signals are building that AI capex assumptions are being stress-tested: Nvidia chip rental rates fell 20% or more and some servers may go unsold, while Moody's expects the five largest US hyperscalers plus CoreWeave to spend over $1 trillion in 2027, raising lender risk. Amazon is pushing Trainium4 as an Nvidia alternative; SpaceX is buying Bloom Energy systems for a $24bn Texas data center.",
+   "angle": "Rental-rate deflation is the early tell on AI bubble arithmetic.",
+   "items": [
+    {
+     "title": "Nvidia chip rental rates fall 20% or more",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1NMkduQmlSS1B6WG9JQWVKZ0h6Yy1Uc216bDZhejlkNkFCbWRoMkpuWUF1a3d1REdoMXhQX0lYNnRtQQ?oc=5",
+     "source": "The Information",
+     "time": "21:35",
+     "note": "Rental rates down 20%+ per The Information."
+    },
+    {
+     "title": "Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWcyY0JYQkQxdmhyaUNKMGhrT0l3Zm5udTAzWHNCWWZTSUk3SUF6dE1kRG5CdUY0T2pDTkNSTUg5UHJVV2lfMGhlckQ5QlV2V3ptOHl5ZnhuR0x5SjhyZy1HUU5KaVg2em56Q0o4VEpRbllxbTZhQjJneGFxelR3cXd2Zllqem91VzNkRndNNURBc1Vhc2xJ?oc=5",
+     "source": "The Information",
+     "time": "17:47",
+     "note": "Demand questioned by unsold servers."
+    },
+    {
+     "title": "Moody's Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
+     "source": "Bloomberg Technology",
+     "time": "23:52",
+     "note": "$1T 2027 hyperscaler spend raises debt risk."
+    },
+    {
+     "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
+     "source": "Bloomberg Technology",
+     "time": "00:33",
+     "note": "Amazon joins AMD, Microsoft trying to dent Nvidia."
+    },
+    {
+     "title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/spacex-to-use-bloom-energy-systems-at-massive-texas-data-center",
+     "source": "Bloomberg Technology",
+     "time": "20:52",
+     "note": "$24bn Texas super-compute facility energy plan."
+    }
+   ]
+  },
+  {
+   "title": "Apple-OpenAI trade-secret clash escalates",
+   "signal": 55,
+   "summary": "Apple alleges OpenAI stole at least 481 trade secrets in a talent raid, with OpenAI's hardware chief playing a key role in the alleged heist. The case adds legal and talent-acquisition risk to the frontier-lab race and could reshape how aggressively labs poach rivals.",
+   "angle": "Talent wars are becoming IP litigation.",
+   "items": [
+    {
+     "title": "Apple Alleges OpenAI Stole 481 Secrets, Calls Out Hardware Chief",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
+     "source": "Bloomberg Technology",
+     "time": "23:40",
+     "note": "481 trade secrets alleged stolen in OpenAI talent raid."
+    }
+   ]
+  },
+  {
+   "title": "UAE and GCC accelerate AI national agendas",
+   "signal": 52,
+   "summary": "The UAE is rolling out its AI government assistant Mira (priority services in March 2027, full integration by end of 2027) and pushing physical AI and robotics via Aspire. Huawei is pitching agentic AI across the Gulf, Qatar is betting on skills and smarter regulation over sheer spend, and Saudi Arabia's SDAIA is representing the Kingdom at the AI Impact Summit.",
+   "angle": "Gulf governments are the region's most aggressive AI buyers and pilots.",
+   "items": [
+    {
+     "title": "UAE accelerates rollout of AI-powered government assistant Mira, targeting full integration by year-end",
+     "url": "https://economymiddleeast.com/news/uae-accelerates-rollout-of-ai-powered-government-assistant-mira-targeting-full-integration-by-year-end/?utm_source=rss&utm_medium=rss&utm_campaign=uae-accelerates-rollout-of-ai-powered-government-assistant-mira-targeting-full-integration-by-year-end",
+     "source": "Economy Middle East",
+     "time": "12:16",
+     "note": "Priority services March 2027; full integration by end of 2027."
+    },
+    {
+     "title": "Aspire puts physical AI and robotics at centre of UAE innovation",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdm05a2dTOFBsaThLaTk3WGsybUZJRDhoSkctR3k2RDh1STlUek5vS2F3ajZnYXdoMmsyZ3BIUUdNZXBDeDlablJyWF9pUGt3SkU2X3BhR2xtRzlRanV6VmdsM3REbDNZbjFMdDVxbG5OYVpmZUtsSHVXNGVfbHBkbWliWU9IdVdlRnFxcllSQXlqbnpSa2JMR2tNM3RqdWszZXhnaE5tMkpOeVd0MmZj?oc=5",
+     "source": "Computer Weekly",
+     "time": "14:21",
+     "note": "Physical AI and robotics at center of UAE strategy."
+    },
+    {
+     "title": "Huawei bets on agentic AI to help the Gulf region stay ahead in the AI era",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXRoWnlqbXlOaDVNVzhiNE11V1VDQV9RY0lEZWJWck9SZnFwbDBoMWFXSVozaExrSVBmVVJFMHVuUnpCeThxLXgzSU1wMmltZFBCc1E0QnZ4OWUtWUtxYXNLd1JqRllmbl8tajk2cEVkY2tHcGRDZWpia2hMak00R0tKOWd4bUNMTDJjZFl2SEJEaVcwcU04U2hZcVlwZHdac09aY1VmRWVMempxN2tweURfVXNyTmPSAccBQVVfeXFMTnVTdVpPc2pBaWRFaWZKQVNUYWc4eDlHZzMzRXBCRXFNbVI4QWRZejdKenc1Y2JGaXFjZC1lRW1Ebng0U0FQWl9nLWYtdzN1bDFrbk5HUWUtZTBmOW04YzF6VUNoU3k5bHo0ak1jTzJyb0FFc0JfWjBzbWNZMFVkODBEQ2U3VGZGcEFiTzZwLWZpMWVIZXJpZnFsTFhYR0xLYWRsS2Yxb0hvbHFGbHB2NFVaTjJzeGk3SE9oYmFadnZlTkhUSmFEMA?oc=5",
+     "source": "Gulf News",
+     "time": "11:29",
+     "note": "Huawei pushing agentic AI in Gulf."
+    },
+    {
+     "title": "Beyond the AI spending spree: Qatar bets on skills, smarter regulation and technology",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHJMN1JfR29BTFl2QUpRNGxueWlTQTBlN2VUNFlPWHlvZzFKVXItaTlac05CZ0UxM3VJZEEyVVczRTRiU1JYQVVPUjJjTlJYd05XUE5NcUoxYUZDVzZzNG5zd1QtRmlJYzNaMVhLR2xpSmgxSjA4X0RHM01LWW9vLTh4MnlsWS1IdTBxQmtoXzhaQlhkZE53dXpaQ292eFpDeXh2dHJqZ0dwMW8tYm9XeXJ3YTJ1SEktcWZSOFdyR2pmM2VQR0l4R1FFcFlnN1ppR1Y2MUcxN0daaDZhdVk0a2xEWU9sa3FRN2VBb2hSRFhiS2FaTW9jT05zaw?oc=5",
+     "source": "Gulf Business",
+     "time": "13:17",
+     "note": "Qatar prioritizes skills and regulation over spend."
+    },
+    {
+     "title": "SDAIA President Dr. Abdullah Alghamdi to represent Saudi Arabia at AI Impact Summit",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY0tLMEM5bmd2Z281VTNPMkVrb0NjOHEyZXJaODZMb1o5WTB0NktIVC1tQktnR0V0S2ZMYmpsLTNlR2pCcFhpUTk4YnNicEFkVVpISmF3RmpPZ01rZnVPelQ2VnMxV3FjTjNVaWxjb1JhUGE5ckc2dEhTd0VVY2ZUWWNONVdfNG94RGNJMm56NEFtS0NkaHoxNnRwa3FEcTczaDFXa3RuNUUwdE9w?oc=5",
+     "source": "DD News",
+     "time": "05:58",
+     "note": "Saudi AI authority leads at the Impact Summit."
+    }
+   ]
+  },
+  {
+   "title": "AI-driven cyber threats trigger state responses",
+   "signal": 50,
+   "summary": "The FBI is launching a program to help businesses, local governments and utilities defend against AI-amplified cyberattacks, while the UK's prime minister warns of an AI 'tipping point' after a cyber attack on the welfare system. State responses to AI-enabled attacks are hardening.",
+   "angle": "AI-enabled offense is now driving public-sector security investment.",
+   "items": [
+    {
+     "title": "Exclusive: New FBI program targets AI cyberattacks",
+     "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+     "source": "Axios AI+",
+     "time": "22:32",
+     "note": "FBI program aids businesses, local govts, utilities."
+    },
+    {
+     "title": "Burnham warns of AI 'tipping point' after cyber attack on UK welfare system",
+     "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "17:19",
+     "note": "UK PM warns on AI development without human controls."
+    }
+   ]
+  }
+ ]
+}

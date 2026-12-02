@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T02:00:14.590080+00:00",
+ "themes": [
+  {
+   "title": "Huang on the Hill: Nvidia probe meets Congress",
+   "signal": 70,
+   "summary": "Nvidia CEO Jensen Huang spent a marathon day before US lawmakers denying he shared sensitive information with a suspected Chinese spy, while deputies counter-programmed by pitching Nvidia's economic value, US production and space computers at a DC event. The hearing is simultaneously an export-control enforcement test and a governance flashpoint for the most important chip supplier in the AI buildout.",
+   "angle": "The knowledge standard on chip diversion is becoming the de facto compliance bar for the whole AI supply chain.",
+   "items": [
+    {
+     "title": "Nvidia Pitches Its Economic Might While Huang Faces Congress",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-extols-its-economic-value-while-ceo-testifies-to-congress",
+     "source": "Bloomberg Technology",
+     "time": "00:44",
+     "note": "Executives touted Nvidia's economic worth in DC while Huang testified; GTC event showcased space data-center computers and US production."
+    },
+    {
+     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+     "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:40",
+     "note": "Huang will tell Congress he did not believe the woman he had an affair with was an intelligence asset."
+    },
+    {
+     "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
+     "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "15:39",
+     "note": "FT frames the three questions lawmakers pressed: the affair, chip diversion knowledge, and export-control oversight."
+    },
+    {
+     "title": "Nvidia Chip Probe Puts Export-Control Oversight in Focus",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/nvidia-chip-probe-puts-export-control-oversight-in-focus-video",
+     "source": "Bloomberg Technology",
+     "time": "23:37",
+     "note": "Huang's prepared statement said Nvidia did not sell restricted chips to customers it expected to divert them to China; the knowledge standard is the live legal question."
+    },
+    {
+     "title": "What's Next for AI Regulation After Jensen Huang Hearing",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/what-s-next-for-ai-regulation-after-jensen-huang-hearing-video",
+     "source": "Bloomberg Technology",
+     "time": "00:39",
+     "note": "Rhodium's Reva Goujon: guardrails incl. recursive self-improvement will be weighed against US-China competition."
+    },
+    {
+     "title": "Trump and Huang can’t save each other",
+     "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "12:38",
+     "note": "FT column: betting on Huang is the US president's biggest gamble and may not pay off post-midterms."
+    }
+   ]
+  },
+  {
+   "title": "AI labs embrace speed limits and training pauses",
+   "signal": 65,
+   "summary": "OpenAI and Anthropic leadership are publicly proposing caps on AI intelligence and calling for AI laws, while Anthropic delays training its next model. Microsoft's Mustafa Suleyman says labs should stop building models they cannot reliably control. A coordinated turn toward self-regulation after weeks of safety-focused reporting.",
+   "angle": "First synchronized self-regulation push from frontier labs - boards should track what \"speed limits\" would do to release cadence.",
+   "items": [
+    {
+     "title": "Anthropic delays next model training and calls for AI laws - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJSy1HZHp6NzZ1YjBGd2tBTFc4ek11M01pLXVWbUNaNWJ2UkVPWDJ0R0psdWtYZW1sZGhMUUhKYkhhSTVzMXNGeUh3REFSYVlZTVRzLTZsbzVjc3ZqNGtuZWZXb1IxQmJ2RXRSV1pSaVdDOWNnOE12bg?oc=5",
+     "source": "The Rundown AI",
+     "time": "16:19",
+     "note": "Anthropic paused next-model training and publicly urged AI legislation."
+    },
+    {
+     "title": "OpenAI and Anthropic chiefs warn artificial intelligence could outgrow human control - Los Angeles Times",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEhraG90eE94cEMxLVlSU1djRS11amtPUGdDbGlJNXFhd0N1NWVEVmViUzVqYWc4QXVnd3hfdXdYUFd5bUd5UDc1RVNmeVctVGR1ZWdZOGQwZXFLWWNUUm9pVmxaT0Zjc1A3OGtBTGVDc2RFX3YyUG15SEM4aVpGZWFVVkFVam9qZEFPRHVyZUhtR3I4bWFHVW54blFJbEdhS0NNc25wak1QNjNsTjk4SjBSbjhaZF9pUnRaQnBqUjA1UQ?oc=5",
+     "source": "Los Angeles Times",
+     "time": "18:45",
+     "note": "Both labs' chiefs warn AI could outgrow human control."
+    },
+    {
+     "title": "Altman and Brockman propose caps on AI intelligence - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JeVJWMDNfRFZ4NS15cXNBTEU3dFRwYWpOMmNlMm9wSUtxX3dFMXZCRldvMjFFVzlhcUhxdXhabTlyLThQOFFQUXZMY3UxMjE0MXZ4cERoQ3dSU1VmLXd2eUVua2RTclZKSGFIblgyRU9BajZBSDlBNERKR3h0UFk?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:12",
+     "note": "OpenAI's Altman and Brockman propose caps on AI intelligence."
+    },
+    {
+     "title": "Microsoft AI chief reveals when AI development should stop",
+     "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+     "source": "Axios AI+",
+     "time": "10:00",
+     "note": "Suleyman: stop developing models you can't reliably control."
+    },
+    {
+     "title": "The ‘intelligence explosion’ must be contained",
+     "url": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "18:04",
+     "note": "FT: recursive self-improvement raises new concerns over AI."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI's $45B cash burn reignites ROI debate",
+   "signal": 60,
+   "summary": "The Information reports OpenAI expects cash burn to surge to $45 billion in 2026, above prior forecasts. The number lands alongside Marvell's softer-than-expected guidance and Janus Henderson's call that AI investors will demand proof of returns in 2027.",
+   "angle": "Capex enthusiasm is rotating to unit economics - the layer that converts AI spend into margin wins.",
+   "items": [
+    {
+     "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts - The Information",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOV8zYjRkUmgzWHR6bjV6NHA3dVRMV1pPNjFZWW0ybWczc0d5dUUtVklSLU51cTgzcDZSM0NidUw2OTZnVFd6NEF2WVNUWUduLVlDaXRBdzJtUGgzMlN4ZWw4cUJjOHlCN1V3eUh1S3lUMGl5VmRacWRROENKbk1mTEdrOFlRNDJUa3l4UGZQUEplYkd2MU1nZ1EzOWo?oc=5",
+     "source": "The Information",
+     "time": "18:36",
+     "note": "The Information: 2026 cash burn forecast tops earlier estimates."
+    },
+    {
+     "title": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpoVm5HNjVMaHRfTkhPOEhleW9SbGlzaTVjUmxNS3N3aVhleFJHek5pbmh6SlZpdnJiYmd6aVdoOGhpSjRucDhENVptV0pVRF9ScXVvUmVRdnRoeFk1N3BFeEFkMDNxZVlnMHFjSEN0WG5Lb1MyTHZleVZmazR2aDBCZWpKRG1zeS13Nmc1WjN1RVFiUmkwZXFJNFFVNnQydWxpVk5yOFNRVlByVmc2Tk5yTQ?oc=5",
+     "source": "Reuters",
+     "time": "19:16",
+     "note": "Reuters picked up the same $45B figure from The Information report."
+    },
+    {
+     "title": "Marvell Gives Sales Forecast That Disappoints Investors",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
+     "source": "Bloomberg Technology",
+     "time": "21:17",
+     "note": "Marvell's current-quarter forecast missed the highest estimates - a demand wobble signal for AI chips."
+    },
+    {
+     "title": "Marc Pinto Says AI Investors Will Demand Proof of Returns in 2027",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-01/pinto-ai-investors-will-demand-proof-of-returns-in-2027-video",
+     "source": "Bloomberg Technology",
+     "time": "23:33",
+     "note": "Janus Henderson's Marc Pinto: demand stays strong but investors get selective on effective deployment."
+    },
+    {
+     "title": "How A Chip Glut Could Help AI Startups - The Information",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1M4eENOSEE0dmxwWnU5aDlySEVCLXlaVXRpNXNSX0MwN2NrSFViaEh1STZPRnFnQm5iNkdJV2oxcXJEMlBiUXMzTVRXcEdNeTFUUXB1Um1yNEV1Z2JrbmN1ZGRUTmFhZWd3ejVfZV9wd0pPZ2t5Q25NZElqendRT25NWjRXdw?oc=5",
+     "source": "The Information",
+     "time": "15:01",
+     "note": "A chip glut would loosen access to compute for startups."
+    }
+   ]
+  },
+  {
+   "title": "Abu Dhabi ranks 1st in government AI initiatives",
+   "signal": 55,
+   "summary": "Counterpoint Research ranks Abu Dhabi first globally in government AI initiatives two years into its AI push. The UAE continues to weave AI into flagship projects, from an AI-powered Mars research platform built on Hope Probe data to leadership talks with Ericsson on connectivity and digital infrastructure.",
+   "angle": "Government-led AI adoption is the UAE's moat - sovereign demand sets the regional procurement agenda.",
+   "items": [
+    {
+     "title": "Two Years into the AI Journey: Abu Dhabi Ranks 1st in Government AI Initiatives - Counterpoint Research",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPMmxwMVFRQlFDWHk5ZTc5c01TT3pFM3Bfb1pTNVhyaU1EUE5PVkxqc0VXWnFPWGVlVFppY0RfWm9xT2tLYlVNeHJZcExpZDFJdlRLZkpaeWFvQTg5anlCUmJSS2FjdHQzNzlsOFRnVzUwZmpIRDRMbkIxNA?oc=5",
+     "source": "Counterpoint Research",
+     "time": "10:20",
+     "note": "Counterpoint ranks Abu Dhabi No.1 globally in government AI initiatives."
+    },
+    {
+     "title": "UAE builds AI-powered Mars research platform using Hope Probe data - SatellitePro ME",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzlFZENCSnV1SnEwYVdXNGVjd09DUURyR0E5WXVQREJMdXZhZmRaLVhFX3J6anFqSVBoczYteEVuaWk2Vi1UMDF1Z3FmWnBwUEF2SW42U0QtT2JGb092XzBfeGhxbER3VnBSVy1KS1pyV0xMQXoyel9ieGt5R0d3cFNLdlpmOUlFRTh6czdGeC0tbW8yczRoVll3VGZYREtR?oc=5",
+     "source": "SatellitePro ME",
+     "time": "08:15",
+     "note": "Platform built on Hope Probe data for Mars research."
+    },
+    {
+     "title": "Ericsson, UAE Leadership Discuss Connectivity, AI and the Future of Advanced Digital Infrastructure - The Fast Mode",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMENsck0tUnRIYXU3NjcyOVItSVNHWEN0a1V3eEdEaGRSUGtCWEZ1R19rMmk3ckxRYmxCa3ZVV2ZmdnZqUVc1QkpPVDM2dmZJMVU4N1pScXhQZU5VdEtWYm1xVE1Fcm9qSEh4MXBEeVJNRDRXNHZDVmdKS0xWb1JGT0dsWkd6bUNvcXlXNFVUZ3RZSkhXeEkyVkV6Vy1LU1ZTOXctd0VsejlwZno5V3J3d2Q4MW9TanRUaFR0MEZ0dzZoRDVsaGNMZ3didHNRLXNBRHM0SndlMjhPNFd2eFdvTWtBRExPNm1TUzNQWVY1Q1R1Zw?oc=5",
+     "source": "The Fast Mode",
+     "time": "23:41",
+     "note": "Talks covered AI and future advanced digital infrastructure."
+    },
+    {
+     "title": "UAE builds future through innovation, infrastructure development - TradeArabia",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTBwd0I1WU9ULURDMVRXeGc4a2hQUFQtcEdrREtKdVRFcXo5ZEZVWDBpeU1nZXpEMEt1S0ZFN0FsaURjWnJpREdzRTVVRTRnUi1MaHdUZDI1R29jeFJ6aTgybkFtZkdhR3Z5bUtCQzJOR3hyYlJwaTVxeU9uSjNjS196UEduYWhDVEFFekdMaF9DVkhhLUNlSGQ5UnM4aWRCRkhwc25B?oc=5",
+     "source": "TradeArabia",
+     "time": "20:22",
+     "note": "UAE 55th anniversary coverage ties innovation and infrastructure to growth."
+    },
+    {
+     "title": "UAE 55th Eid Al Etihad: AI, Space, Infrastructure and Sustainability Achievements - News and Statistics - IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHNQcjJsd1dGWWVVRmJuSTNJQ2lqQWYzS0psTzlSR1cxUW5fNlZjTmxQdXJTcDZLTjhXekNMQlhKRXFlT0NWdEtKc3IyX3h2dU0zMHdaazJmWkp4Wm1hclVyWnlFaENLbGZZempGZURaTlUzT1QzYW11Zk9jVXdtbGFpRVgyNHpXZXlkZmNDb3NVR1ZISEJ5bWtVUVhaRm91ejlZeTQ1YUJiR250Wl9HYzJweG8zQmpYN2c?oc=5",
+     "source": "IndexBox",
+     "time": "20:10",
+     "note": "Overview of UAE AI, space and infrastructure achievements at 55."
+    }
+   ]
+  },
+  {
+   "title": "Custom silicon race: OpenAI Jalapeño, AWS Trainium3",
+   "signal": 55,
+   "summary": "OpenAI is in talks to place its custom 'Jalapeño' AI chips in an SB Energy data center, per The Information, signaling deeper vertical integration into compute. AWS countered at re:Invent with Trainium3, an open-weight model, and an expanded OpenAI partnership for enterprise cyber defense.",
+   "angle": "Frontier labs and clouds are both becoming chipmakers - inference economics are being re-wired.",
+   "items": [
+    {
+     "title": "OpenAI in Talks to Put Its ‘Jalapeño’ AI Chips in SB Energy Data Center - The Information",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
+     "source": "The Information",
+     "time": "00:53",
+     "note": "Exclusive: OpenAI negotiating to colocate custom Jalapeño chips at SB Energy."
+    },
+    {
+     "title": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFVPUGo4U2Q4cWVzcXl2WWpRSlRhYm43cVljNG9GaDA0NGM5REJpZk5hN2Z6NGMzVVJfd2FlMWlFTk1PZ3FtSnRsWFBKR3RQRlBLRGhvUTdkZmwwR25PYzJ6U0hjbFRNWEdzdXNTQ2EwMVgyWVVEZE9XTGoxXzV0QUhEdF9HSEJwWHQzY19VNmlnby0ydUtxTGdLV2gtaHhZQWw2RUNqNXgycHlrb2M4WXRVMWlvYmdfOWY3cldOZ3pQdG1XU2toMjdTaGx3T1UtaWp6Tg?oc=5",
+     "source": "Reuters",
+     "time": "01:09",
+     "note": "Reuters corroborates the SB Energy talks."
+    },
+    {
+     "title": "AWS Unveils New Trainium3 Chip That Boosts AI Response Times - The Information",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVFMYmhjRXNpQ3FUbXg5WkN0X3dGbTh1WjBidnZsejE2MlNuRWh0RC1tTG0zdG5QOXhkS0hFTVoyNHN0Q3RQVGhDb0o4b1Q3ZEg1c2pZQ0Q5V1g5cW9hRC1DZ0xUblB2OUg1Z0M3UngyVURuTHZhQWtMaVRIVTJJSVkwWFpLQmVWbWVqTE1UVG9DbDAxbzRkX3ZwWEE?oc=5",
+     "source": "The Information",
+     "time": "20:30",
+     "note": "AWS's Trainium3 targets faster AI response times."
+    },
+    {
+     "title": "Amazon Launches Open-Weight AI Model - The Information",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0JOTW8zSV80djVmNDRFVDVqd0s4SjFtLXhxbF8wVW40ckVEQVdKeEc4V1ZNem16UXlHNEl0dWVGbzhaaGdqUngtbkNfUlR6anhzS1N0RmpmQTlVZm5CZm05NHQzWVltX05DcWVTTG1JeEtFUlFyX0FxalF0U291N2lRUQ?oc=5",
+     "source": "The Information",
+     "time": "21:03",
+     "note": "Amazon released an open-weight model at re:Invent."
+    },
+    {
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "source": "OpenAI News",
+     "time": "16:30",
+     "note": "OpenAI-AWS partnership expansion: cyber defenses and AI into production."
+    }
+   ]
+  },
+  {
+   "title": "DeepMind CellGemma opens drug discovery",
+   "signal": 55,
+   "summary": "Google DeepMind released CellGemma, a lightweight open model that predicts how cells respond to drugs and cancer treatments, aiming to accelerate virtual drug screening for researchers. The launch pairs with Antigravity, DeepMind's agentic scientific-literature workflow.",
+   "angle": "Open-weights biotech models lower the barrier for pharma R&D everywhere - including GCC life-science hubs.",
+   "items": [
+    {
+     "title": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research - SiliconANGLE",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXdwcXAtMHdYQUh3SHhWbTA0RkFGakI0Z3U0VlVWMXN6SWNDcXZYb2l0NnhBS1pkWEVhSlQxQWt0VU1ZcV9qWGNNU2t2cG1hSEt5TThGZ2JoUEFOY2dESkdnQUpWVVpwcDRSMW9KVklKYXVuUW9XVGc3d25VTTdDWXlGdHNJdnBLWFRzMGlVUXRjQVV5Sm5CMEh1VzlEZ3EwLXM2Z0ExRUxoMDZGdU5rTURqMTRDZnpCQzkzbTluYjBqN2VpamM3RQ?oc=5",
+     "source": "SiliconANGLE",
+     "time": "17:00",
+     "note": "Lightweight open model to accelerate cancer treatment research."
+    },
+    {
+     "title": "Google DeepMind releases CellGemma to predict cell responses - TestingCatalog AI News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUNzN0UxSUR3ZDlFYTJEV2ZiaDY0T29YUGZxal9LZXpWa3YycXptaWVqWXBhc0o4VkcweWk0WVd5ZE4wSkM1MVVaSURPSHc5eTNuMXhVOWsyZjV5ZXA2M3pJSGYtUF9rME5OQ1dpV0lvdkswM1YxdzBhRlZjN3dwZzlzdUg5aDZNRUE2cDA1WFg4TzFVaG5z?oc=5",
+     "source": "TestingCatalog AI News",
+     "time": "20:41",
+     "note": "CellGemma predicts cell responses to compounds."
+    },
+    {
+     "title": "Google DeepMind Releases CellGemma for Virtual Cancer Drug Screens - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORGdzdVVYeGlzbU1xOThJa3FhalJ3aDZQdzd3Y3I3bjM4V1BLWldtekwyR1YweUJOWUNGVGtQX0ppb054Ymgya3RUWFBOWmgxcWNzNV9RZlRVWVVVLURsLWlfdDZnT1JjWUZwQkt4ZVNVQUg3UXVjbnc5OFY5eEFHR2hLM2lJdkxRaEd3VFFxS3VVdw?oc=5",
+     "source": "Unite.AI",
+     "time": "17:19",
+     "note": "Positioned for virtual cancer drug screens."
+    },
+    {
+     "title": "Google DeepMind’s CellGemma predicts how cells respond to cancer treatments - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vMHI1RmUzMTRocmZuV1RNYmJOdlRuZkJsdjlKUXlIUDJXR3hwTmhDSHpsWEpPNnRaMFE0RUJRa0Q1RkFXNkJUaGRSWHptRWFiLUltZWRMZ0I0UTRZVGwxREJYb2liYW5EMlFkTGVySlFQRnpEZ3VJNA?oc=5",
+     "source": "Crypto Briefing",
+     "time": "17:08",
+     "note": "Cell response prediction aimed at cancer treatments."
+    },
+    {
+     "title": "Google Antigravity: Agentic Scientific Literature Workflows - Google DeepMind",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDdWWkRmamYxbmtfYTZHSC1uVkwzYmZHMk1iMURsS1VZc2lFcGZUU1d5bWpwRE9sOUEzMWcxZG11YUk0N3hobGFlUHB2RWQwTzhEdlJSMXJCTnZzM2JhVWJwUWRYaXVkMExNUExvQjN4U00xeTMwQXFuaFNvZ3lHOXU4Y3V1YUFkYVFBQ0NfVWF0UGwtaXFpaFFqaWJRQ3B3akE?oc=5",
+     "source": "Google DeepMind",
+     "time": "17:02",
+     "note": "DeepMind's agentic literature workflow for science."
+    }
+   ]
+  },
+  {
+   "title": "Dubai the neutral AI crossroads; Gulf capital swells",
+   "signal": 50,
+   "summary": "The Decoder notes GITEX Global makes Dubai a rare venue where US, European and Chinese tech still overlap, even as export tensions rise. Saudi Arabia reports 97% of global business leaders favor infrastructure investment with $1 trillion of opportunities identified, and Gulf sovereign funds now hold $4.07 trillion - 34.1% of the world's top-10 SWF assets.",
+   "angle": "The Gulf is converting geopolitical neutrality and sovereign capital into AI deal-flow gravity.",
+   "items": [
+    {
+     "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOWFvMmdPNzNiY1kweG5GcnpicjRtN0trYUZpZ0FtY3YzdlVZWmV3aU1Lejh3Mkc1X25NNzkzRmdud2VqaDN6WURLSHg3MXo3UDdGb0VnODdlelpzTEtibGEwZTNoWFlGSEoxbnYtbzgxMlpfd3ZpRnRhd0pndkJFcVc3d2JYU0NZcGxUNFZUdFhqRXBmNXctUU9pZllibzl1MDk0aFFqYUVacGlrZkxtWFlSWV9yOS1OR09EcER2YWlPX0Q0VTFlNFNpc0FMYVdXNEFjRHptSQ?oc=5",
+     "source": "The Decoder",
+     "time": "16:01",
+     "note": "Dubai remains a neutral ground where US, EU and Chinese tech overlap."
+    },
+    {
+     "title": "97 percent of global business leaders, investors favor Saudi infrastructure investment as Kingdom identifies $1 trillion in opportunities",
+     "url": "https://economymiddleeast.com/news/97-percent-of-global-business-leaders-investors-favor-saudi-infrastructure-investment-as-kingdom-identifies-1-trillion-in-opportunities/?utm_source=rss&utm_medium=rss&utm_campaign=97-percent-of-global-business-leaders-investors-favor-saudi-infrastructure-investment-as-kingdom-identifies-1-trillion-in-opportunities",
+     "source": "Economy Middle East",
+     "time": "16:13",
+     "note": "97% of leaders/investors favor Saudi infrastructure investment; $1T opportunity identified."
+    },
+    {
+     "title": "Saudis reveal AI optimism in new polling data - アラブニュース",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlhJN3pFalFSUWZCcS1USXJVNFJUcUlHOV9OeEVzYVJIWHBkWk1sZUtkaERQMjJoMVFYR1g2WFRVQ296dXQtbmhidTZrMXdFa0R6NGJGYVpHbkZQdDZLSHUtM3JRZ3FPNjhfU2I4ZjRCRklid3BMd1N5cjJwWWtOSEZIYTltZjBIb0ZJc1M1aWFpSEV0WE9FTQ?oc=5",
+     "source": "アラブニュース",
+     "time": "18:32",
+     "note": "Polling shows Saudi public optimism on AI."
+    },
+    {
+     "title": "Arab sovereign wealth funds manage $4.07 trillion as five Gulf funds account for 34.1 percent of world’s top 10 sovereign wealth assets",
+     "url": "https://economymiddleeast.com/news/arab-sovereign-wealth-funds-manage-4-07-trillion-as-five-gulf-funds-account-for-34-1-percent-of-worlds-top-10-sovereign-wealth-assets/?utm_source=rss&utm_medium=rss&utm_campaign=arab-sovereign-wealth-funds-manage-4-07-trillion-as-five-gulf-funds-account-for-34-1-percent-of-worlds-top-10-sovereign-wealth-assets",
+     "source": "Economy Middle East",
+     "time": "13:53",
+     "note": "Five Gulf funds hold 34.1% of top-10 sovereign wealth assets."
+    },
+    {
+     "title": "'We observe diversification rather than wholesale relocation': DIFC CEO H.E. Arif Amiri on Dubai’s growing appeal - Fast Company Middle East",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVU5OGpjLVpxQ1FrUURYQlIyVDEwYTJNVWhIbDdPVlczQXNnS1FxamNBWTJsSEdNZkdlVGNHY1NlbXJoYk45VlptbUNtSGlhdndzcDVTMGJSNEdlOHc2aE1DR3d1ZHZTMHAzNWxmZ0JDZGNJSFl6b1ZVaC1rdzA1RHBJT2tRU3c3VFV4YVNBdkVCd2tOMnQxU2NrWEMwVWtDbEVVV1EzQXZDM2kyVzk3QXJqY2RRQWFvWno5eWhHc0wxalZpMEtOUERSdDEtTDNGUTVYdmdadUJsQQ?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "07:27",
+     "note": "DIFC CEO Arif Amiri on Dubai's growing appeal."
+    }
+   ]
+  },
+  {
+   "title": "AI security escalates: UK watchdog, FBI, crypto walls",
+   "signal": 45,
+   "summary": "The UK watchdog says OpenAI's GPT-6 Astra and GPT-6.2 Astra passed its hardest cyber-security challenge to date - a \"major step\" in capability. The FBI is launching a program to defend businesses and utilities against AI-accelerated attacks, while OpenAI reportedly walls off cryptography research and Cyberstarts raises $460M for startups countering AI chaos.",
+   "angle": "Capability and defense are escalating in lockstep - cyber resilience is becoming a board-level AI risk.",
+   "items": [
+    {
+     "title": "OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says",
+     "url": "https://www.ft.com/content/cb0ed23a-d9df-4e8e-af60-bab004c0f4cc?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "22:13",
+     "note": "GPT-6 Astra and GPT-6.2 Astra passed the hardest UK security challenge to date."
+    },
+    {
+     "title": "Exclusive: New FBI program targets AI cyberattacks",
+     "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+     "source": "Axios AI+",
+     "time": "22:32",
+     "note": "FBI program helps businesses, local governments and utilities counter AI-driven attacks."
+    },
+    {
+     "title": "Cyberstarts Raises $460 Million to Back Startups Countering AI Chaos - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQTdPaGdVakx6QmtBTmszR3lJMTJwMFdtRXk0cGNvRUl4OHJuNER4NnBQRnQ2aDlPWkctZ3hwYURoSW5mMFNYdFFpazFOUzB0aXk5aERBYm1mQTFvaVN6MGFCbEJjVHFRQ3A4ZHlGOWlCQlRHZlN2cVpwOXpCUXU2VENlZ1FDSGNJakVKMjFrUjhJa0hrNW5SeUU3ejNScEQ5cHRScnhqN0dUY09WQ0x5UmxkWF9kQWRi?oc=5",
+     "source": "The Information",
+     "time": "22:56",
+     "note": "$460M fund for startups countering AI chaos."
+    },
+    {
+     "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near - The Information",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMl9MZXFMLWJycXBQMjVFOHVwMDZ1Z1VxeEh6dk5HSGd0cmtiamhFMEJrUkJHYWxIdURLdXptaUo0akZxVF9SX3V5UHAzU2FuQTYtTC1uMWZRbGtkZ1dRYjJLNEs5Q2djdGpJSjBhaWNyNlpoM3lLRVZzWVhyWG9JU0RnMW5GaDVxOFl2MnR2bF92UGVQUUVrZ3VKUjJ0bWtENUU3MG1B?oc=5",
+     "source": "The Information",
+     "time": "23:02",
+     "note": "OpenAI restricting access to cryptography research as breakthroughs near."
+    }
+   ]
+  }
+ ]
+}

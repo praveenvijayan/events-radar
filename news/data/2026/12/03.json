@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T02:01:01.399574+00:00",
+ "themes": [
+  {
+   "title": "Nvidia export-control & espionage crisis",
+   "signal": 75,
+   "summary": "Jensen Huang admitted Nvidia chips were smuggled into China and vowed to keep national security in mind after a Washington grilling. Lawmakers piled on — an alleged spy once asked Huang for a government-relations job, and Nvidia's own general counsel contradicted parts of Huang's testimony. The fallout knocked US tech stocks and tightens Nvidia's overseas chip checks.",
+   "angle": "Chip governance is now a board-level national-security exposure, not just a compliance matter.",
+   "items": [
+    {
+     "title": "Huang admits Nvidia chips were smuggled into China",
+     "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:14",
+     "note": "House committee chairs call Huang naive on US security."
+    },
+    {
+     "title": "Huang vows to keep national security in mind after Washington grilling",
+     "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "01:57",
+     "note": "Republican lawmaker presses Nvidia boss over affair with alleged spy."
+    },
+    {
+     "title": "Alleged Chinese Spy Asked Huang for an Nvidia Job, Lawmaker Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/alleged-chinese-spy-asked-huang-for-an-nvidia-job-lawmaker-says",
+     "source": "Bloomberg Technology",
+     "time": "00:55",
+     "note": "Rep. Meeks cites testimony of Nvidia's general counsel."
+    },
+    {
+     "title": "Lawmakers Say Nvidia's Top Lawyer Contradicted Jensen Huang",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-s-top-lawyer-heads-into-lawmakers-grilling-on-compliance",
+     "source": "Bloomberg Technology",
+     "time": "13:47",
+     "note": "GC Tim Teter's testimony clashed with Huang's on export-compliance."
+    },
+    {
+     "title": "US tech stocks fall after Huang's testimony in Washington",
+     "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:18",
+     "note": "Nvidia shares lower; market digests the smuggling admission."
+    },
+    {
+     "title": "Nvidia's Desktop Chips Become China's Fallback for AI Training",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm1PSF9DT0Y0Ym1wQWVvOVhJWHQ5MGstdEVwYnVrY3hZWmxCYlJUbUhNRVFDdFl2S3BvWVlvWXJQT05DUHFjUlZPZ2twM1EwYUhTcWFiWmVhXzQ4VFdzLUtrY2U2cWwwOHVfYjRXZnp4OTVxWTZQRlFBNnVoNVh0enY2dzhoY3BGcDRMLWhxSy1hVm1DRjNvdUdIZWk?oc=5",
+     "source": "The Information",
+     "time": "16:30",
+     "note": "China shifts to desktop GPUs as a training fallback."
+    },
+    {
+     "title": "Nvidia tightens overseas AI chip checks as export controls expand",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcEpWcDRGUkRCcTVNaTJ0TzRScE1rWGMzZkZMWEV0Mm9zOEZOR3dvN3NhdEtodmoxTktkVmhaUUJvWlpkcTRsMDQyMVlKLS12MnpJZ1hpMENDZExZTmx1cmVkRkw3di1xMWJ3eXFQQmNWX3BPaG9zbjhRWENwSkp4SVNYUQ?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:07",
+     "note": "Chip checks tighten as export regime widens."
+    }
+   ]
+  },
+  {
+   "title": "GCC races to sovereign AI infrastructure",
+   "signal": 60,
+   "summary": "Kuwait Investment Authority agreed to take an 80% stake in data-center operator xScale, Abu Dhabi plans to deploy exaflop-scale AI infrastructure to India, and the emirate unveiled an AI-powered 3D digital twin of Mars from Hope Probe data. Abu Dhabi is publicly positioning to become the world's first AI-native government.",
+   "angle": "Regional sovereign AI is moving from compute buying to cross-border infrastructure export.",
+   "items": [
+    {
+     "title": "Kuwait Investment Authority to Acquire 80% Stake in xScale",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPajZFQmFUY01WYkFzSlRuR3lXSEpVX2g0RDBlRlBneUJWaDktNnJXZmpaREM5aks1TWhEX0E5MVNVNjNDREJaYkpPcUp4X2wtQVlIODUxWTgtb18weERudDh2X2wzWVZNSUFoMEQwT0FldGdkOW41N3JlTUJOWFEtek1OOGgzWE9HTExjT0N5a21MaHM?oc=5",
+     "source": "CairoScene",
+     "time": "04:10",
+     "note": "Sovereign wealth takes majority control of AI data-center operator."
+    },
+    {
+     "title": "Abu Dhabi to deploy exaflop-scale AI infrastructure to India",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWdwN1pYSmIzSmY1WDRTc3lSQnN3SC11UklLSHlNM29iMmhpbE1wR290bTQ5Y05Hel9uUldPQmFoZE1md2QxU01BeTQzaEVJX0dHUnJqYjFEdzNxTDhNWnBsaDBNOEU0RWpPV1gzZlJ0YkpDOGluQnJMTko5elpQbXNWYTlYUzNPcVh4NEozRQ?oc=5",
+     "source": "DD News",
+     "time": "11:39",
+     "note": "Abu Dhabi exporting AI capacity into Indian market."
+    },
+    {
+     "title": "UAE to develop AI-powered 3D digital twin of Mars using 20 terabytes of Hope Probe data",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXFJX3V3MTZQOVNJTExWVC01bjVUQThKdkhZSDkxZVBnLUJSTVpMem5yZGRKaUxVODc4UzdpcXNTU1JyWDBnQm55ajhVV2VzYmtSQmtkVlJUdUFrYjhvVWhiZkhORjV5UUxZT3VzeEpyWWVaczRRNjFpbDFVNWZ3WWdSWVRMcWUyTnVHUjVWQmFMTFJm?oc=5",
+     "source": "Arabian Business",
+     "time": "21:26",
+     "note": "Mars twin built on 20TB of Hope Probe data."
+    },
+    {
+     "title": "Abu Dhabi's Vision to Become the World's 1st AI-Native Government",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGwwci1HUGRwVXlmSkFzVXA4Zm5yMWF1THFwWFJ3b0wyT0lpa0N2VDBWQ1c3N3ZUQk83aVVBYldPVTQyaWZteWdKQklpbkZILUJrLTZzdlQxejdHM0J6akdCWjFGbU92MzFRU2c0ZWY4dnRqVEFfMl81QmdERFZUZkV3M1NiX2MtY2hUMEhvd1RlaU9BWGdLQUFwdHVJRDdFanJOWi0yTGpnWHVm?oc=5",
+     "source": "Counterpoint Research",
+     "time": "14:20",
+     "note": "Emirate positioning government-as-AI-native benchmark."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI pushes deeper into agents",
+   "signal": 55,
+   "summary": "OpenAI has held talks to buy AI-agent startup Cowboy Labs and is in talks to place its Jalapeno custom silicon in an SB Energy data center. The lab also expanded its Salesforce partnership to route sales/marketing workflows through ChatGPT and dots, and widened dots availability to ChatGPT Plus worldwide.",
+   "angle": "OpenAI is verticalizing: buying agents, placing its own chips, embedding into CRM.",
+   "items": [
+    {
+     "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1JxNi1UbHY5djVxcXBaYUY3R1dKbVFkQXJUODJDM0ktMDU4OG1oeTNjRjdsaTZ3cnNCOXRRNGZmOEJ1b0E0d0pKZG9xcksyNVpCZmRIcEY4cWZLc0pBZmFBdnlzMi1aLXduc3c0QUpqU18zeU9ac2x3UXlSX2ZiRGotN0g1Mmtib3Jma0E0VDN5M2pnN0tHYmp4UHhzSGVEbXBn?oc=5",
+     "source": "The Information",
+     "time": "22:24",
+     "note": "Acquisition talks for agent startup."
+    },
+    {
+     "title": "OpenAI in Talks to Put Its 'Jalapeño' AI Chips in SB Energy Data Center",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
+     "source": "The Information",
+     "time": "00:53",
+     "note": "Custom silicon targets datacenter deployment."
+    },
+    {
+     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+     "source": "OpenAI News",
+     "time": "01:05",
+     "note": "Revenue-ops workflows routed through ChatGPT and dots."
+    },
+    {
+     "title": "Bringing dots to more people in ChatGPT",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+     "source": "OpenAI News",
+     "time": "00:00",
+     "note": "Proactive agent assistant now ships with ChatGPT Plus worldwide."
+    }
+   ]
+  },
+  {
+   "title": "Frontier model wave: Anthropic ships 5.5 family",
+   "signal": 50,
+   "summary": "Anthropic launched Claude Opus 5.5 (claimed to lead agentic coding and run 40% cheaper than Opus 5), a faster Haiku 5.5 for high-volume subagent workloads, and the Fable/Mythos 5.2 pair aimed at coding, finance and the sciences. A separate push commits some of Anthropic's shares to a public-benefit fund.",
+   "angle": "Smaller, cheaper frontier models are pressuring enterprise inference economics.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claims leadership in agentic coding, 40% cheaper than Opus 5."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fast small model aimed at summarization, subagents, browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Coding, finance and sciences-focused models."
+    },
+    {
+     "title": "Investing in the public benefit",
+     "url": "https://www.anthropic.com/news/public-benefit-fund",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Shares committed to a public-benefit fund."
+    }
+   ]
+  },
+  {
+   "title": "DeepMind's CellGemma: open model for drug response",
+   "signal": 45,
+   "summary": "Google DeepMind released CellGemma, an open model that predicts how cells respond to drugs, and reported an experimental loop where an AI system designed and ran chemistry experiments. Early results flagged drug leads against resistant cancer cells.",
+   "angle": "Open AI for biology is lowering the cost of drug discovery and winning the science narrative.",
+   "items": [
+    {
+     "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS2JxM1dsRFVETGd3M0dsMTVxSWxYZWdTWnB6YW9SQjBtbXI3WmNRZmY4UzBtMlEzWmJSWG5ucnhfUUxiWEYxYkxUZWljdUFXbTJOUEVnQjIwZS1zQS10elg4SGNvS0twMHhkTFVWN1pSQzE4Yy1OUzVubDlYc3NrMzZLMFVlMlUxOTZ2ZXpVZ051RGxXempwVUtWT2pKVlcwVDhiMlhHMnA4elFaRk52NHBZaTJOa1hoOFdXNm83MG5XRXIwektGY0c5OFE?oc=5",
+     "source": "The Decoder",
+     "time": "12:59",
+     "note": "CellGemma maps genes to drug and immune response."
+    },
+    {
+     "title": "Molecule.one and Google DeepMind AI System Designs and Runs Chemistry Experiments in One Month",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdy15NkxhNl9hU3dBOTEwRUFfbU50X0RlTG1oRU9XS0UtT0xwSGQ0dXQ5clRFbGszeDhSd3FlNW5tcGgtZ09aVFNLeG5KVDU5SVI5Z1JQVTJIU2QwMEp1ZmZERXpWOUFEV21pM0pTTzgzeTh4RWc2R2lnVHczZGMzeWJDTldwSkVxUE1BRF9TS2Z5V2I0cHFMWG5xMjBJcHV2RTNHdHllQmpXM296anRwVlhHWWNlNmo3d01BVkJ0Tm5JcTRGcW1RbFBxZk8?oc=5",
+     "source": "AI Insider",
+     "time": "08:45",
+     "note": "AI closed a design-to-laboratory chemistry loop in a month."
+    },
+    {
+     "title": "Google DeepMind's CellGemma uses AI to identify potential cancer treatment strategies",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFNIVlhGQ2JTTHNDM0VBN3hlSFduRXJjZHhHVWY5aHhDNXQ0amkwYmVUbzhSTlg5Z2tNX2ItdEJzOTNxQTJnd0Z2RVhMcENKOVNrYzNHaFJ2S2xLOWxnRGo0bm5Qa0xYaG80MC1XT19vUk1EREJtczh4MzRieDRfSmx0REpDZXFIQW1Gb0lfSFpwdHk4ekpvX2pBd2E?oc=5",
+     "source": "The American Bazaar",
+     "time": "01:40",
+     "note": "Cancer treatment strategy identification via CellGemma."
+    }
+   ]
+  },
+  {
+   "title": "AI security & regulation rises to policy surface",
+   "signal": 45,
+   "summary": "The NSA called for an immediate encryption upgrade after private warnings from frontier AI companies, and Sen. Sanders is set to declare AI a national emergency. Anthropic, OpenAI and Google are publicly pleading for limits, acknowledging they don't fully control their own systems.",
+   "angle": "Encryption and AI-capability risk are moving from research debate to enforceable policy.",
+   "items": [
+    {
+     "title": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
+     "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+     "source": "Axios AI+",
+     "time": "18:37",
+     "note": "AI labs privately disclosed risks to existing encryption."
+    },
+    {
+     "title": "US senator calls artificial intelligence a 'national emergency'",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONU9yY0Z6dGJxaV9lakZVUmJoQXJweW95dDBHR3pUVnU0YkxHVTZDWXZvdUc2eEVnMnRhLUhZYjJtbE1oUnJDQWxwMlRpSTVtTkJjdzY2ZVFZSFZwVHBTaGpYbTl0eDNTRjVZSENXR2tyakdtc19mLUJBYTlRWlk4UmZuMkdyZGEwaXNld1RjYnJGX004R1VXX1lrSGlBekpiTzd0SHAwbw?oc=5",
+     "source": "Anadolu Ajansı",
+     "time": "23:11",
+     "note": "Senator calling for immediate action on the Senate floor."
+    },
+    {
+     "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+     "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+     "source": "Axios AI+",
+     "time": "10:39",
+     "note": "Anthropic, OpenAI, Google urge slowing or stopping capabilities."
+    }
+   ]
+  },
+  {
+   "title": "Enterprise data platforms monetize AI",
+   "signal": 40,
+   "summary": "Snowflake shares rose on a product-sales outlook that beat estimates, with greater AI product use cited as a tailwind, while Salesforce fell after an outlook that failed to reassure investors on AI-driven growth. The split brackets how the market is pricing AI monetization in the data/AI stack.",
+   "angle": "Market is discriminating sharply between AI tailwinds and AI repositioning costs.",
+   "items": [
+    {
+     "title": "Snowflake's AI Bounce Continues as Revenue Growth Accelerates",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmd2V0Z5STFERlpscHcxWEVGU25nbGMtbU43Y2RNOFBJV0pVX3pxc3k2OEpQZ1pFcWw4MTNFQ0s1aWJsR25oemhaYm9SaF9nOFNJUkFFTzVhOThjUmF5clM2MTcxZHdYNXZtazRxam5fODgwR0xRZG5XS0MwUEV0Ym9qdzNENnR5V2ctZmY4V01sZFNhNE40d2JVZkRFM2M?oc=5",
+     "source": "The Information",
+     "time": "21:53",
+     "note": "AI product use accelerating revenue."
+    },
+    {
+     "title": "Snowflake Gains on Outlook for Sales, Greater AI Product Use",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/snowflake-gains-on-outlook-for-sales-greater-ai-product-use",
+     "source": "Bloomberg Technology",
+     "time": "21:25",
+     "note": "Shares jump on product-sales outlook beating estimates."
+    },
+    {
+     "title": "Salesforce Falls After Failing to Calm Fears Over AI, Dealmaking",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+     "source": "Bloomberg Technology",
+     "time": "21:04",
+     "note": "Outlook misses estimates; shares plunge on AI-growth doubts."
+    }
+   ]
+  },
+  {
+   "title": "Amazon pivots to open-weight AI",
+   "signal": 35,
+   "summary": "Amazon launched an open-weight AI model and is positioning around fast, cheap open-weights inference. Reports frame Amazon as an emerging open-weight AI lab competing on inference economics rather than frontier scale.",
+   "angle": "Amazon's open-weight bet signals cost-driven inference is the new battleground.",
+   "items": [
+    {
+     "title": "Amazon Launches Open-Weight AI Model",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0JOTW8zSV80djVmNDRFVDVqd0s4SjFtLXhxbF8wVW40ckVEQVdKeEc4V1ZNem16UXlHNEl0dWVGbzhaaGdqUngtbkNfUlR6anhzS1N0RmpmQTlVZm5CZm05NHQzWVltX05DcWVTTG1JeEtFUlFyX0FxalF0U291N2lRUQ?oc=5",
+     "source": "The Information",
+     "time": "21:03",
+     "note": "Open-weight model joins Amazon's AI push."
+    },
+    {
+     "title": "Amazon's Ergo targets fast, cheap AI with open weights",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKUTBncWdyMzZibC1hOWRlb2V5UFZxRlZBRGcyb2M4Q3ZaTkZyOGhRb0pwTXJBSUhaZXZXMVpUc0Z5aHc1N005dnRDNDAzaUJkam5PakFxS3o0SV9kR3ZTeDNMRjNOVTZlelRRaUw3MEFmRm1Sd3c?oc=5",
+     "source": "The Rundown AI",
+     "time": "14:49",
+     "note": "Ergo positioned on fast, cheap open-weight inference."
+    }
+   ]
+  }
+ ]
+}

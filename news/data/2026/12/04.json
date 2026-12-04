@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T02:00:30+00:00",
+ "themes": [
+  {
+   "title": "AI vs cryptography: PQC alarm spreads",
+   "signal": 85,
+   "summary": "Eight tech giants joined US federal agencies in urging organizations to upgrade encryption immediately, after private briefings on AI-lab discoveries that the NSA says pose significant risk to cryptographic systems. Banks face multibillion-dollar cyber-overhaul bills as migration timelines compress, and Bitcoin sold off on the threat to digital-asset infrastructure.",
+   "angle": "Post-quantum migration stops being a research topic and becomes a 2027 board-audit item.",
+   "items": [
+    {
+     "title": "Tech firms and US warn of urgent encryption threat",
+     "url": "https://www.ft.com/content/d88ba7c1-c028-4be9-81ce-d76c88d70ffc?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "15:20",
+     "note": "NSA: AI-company discoveries show significant risk to cryptography (per FT)."
+    },
+    {
+     "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+     "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:15",
+     "note": "Discoveries signal cryptography threat arrives sooner than anticipated (per FT)."
+    },
+    {
+     "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+     "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+     "source": "Axios AI+",
+     "time": "06:48",
+     "note": "Amazon, Anthropic, Apple, Cloudflare, Google among 8 giants joining agencies (per Axios)."
+    },
+    {
+     "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+     "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "17:08",
+     "note": "Circle, Coinbase and Strategy slumped on digital-asset infrastructure threat (per FT)."
+    },
+    {
+     "title": "Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlh3cUJ3VWItVzIwazJSTVRNclJ5aUpJREhLTGpGcmN2Nl9Xd2NhYV9CQ05zVDlDSm9NbGtZcVRvWVl6SHZFRkxNUGN5X1dkMXFhc2R3SjY4TXRydzZzZDFHcjZXU094UlZkMVpHOUFmSnB3bnRCaF8xZFhyVEF5T2d0bDdEeFJjNC1YMDB5cnZIcmFCWE9pbmR6VEtmckt5SHFPazFiRUJjQXhrR05jLUZwOXcybEY5ZXc?oc=5",
+     "source": "The Information",
+     "time": "00:35",
+     "note": "The Information: private lab findings triggered the NSA cryptography alarm (via GN)."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic co-signed the industry joint statement on PQC transition."
+    },
+    {
+     "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+     "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "18:08",
+     "note": "Regulators urged lenders to move faster before AI undermines encryption (per FT)."
+    },
+    {
+     "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+     "source": "Bloomberg Technology",
+     "time": "00:17",
+     "note": "AI tools accessed user addresses/contacts in US, Canada, Australia, NZ (per Bloomberg; also WBTV)."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia under fire: Senate, curbs, morale",
+   "signal": 80,
+   "summary": "Jensen Huang faced a fiery Senate hearing over chip smuggling and a relationship with a suspected Chinese spy, with deeper scrutiny of Nvidia records flagged. Congress is closer to adding tougher AI-chip and ASML export curbs to must-pass defense legislation, while workers contend with scandal, stock losses and poaching.",
+   "angle": "AI dominance is now a governance and geopolitical risk C-suites must price in.",
+   "items": [
+    {
+     "title": "Huang hammered by senators over AI chip smuggling and national security",
+     "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:25",
+     "note": "Hearing covered smuggling and a relationship with a suspected spy (per FT)."
+    },
+    {
+     "title": "The Legal Exposure for Jensen Huang and Nvidia",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-legal-exposure-for-jensen-huang-and-nvidia-video",
+     "source": "Bloomberg Technology",
+     "time": "00:56",
+     "note": "Three hours of testimony signals deeper records review ahead (per Bloomberg)."
+    },
+    {
+     "title": "Congress Moves Closer to Adopting Tougher China AI Chip Curbs",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs",
+     "source": "Bloomberg Technology",
+     "time": "00:55",
+     "note": "Chip and ASML equipment curbs advancing in must-pass defense bill (per Bloomberg)."
+    },
+    {
+     "title": "Nvidia Workers Confront Scandal, Stock Losses and Poaching",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-sinking-stock-takes-a-toll-on-morale-among-employees",
+     "source": "Bloomberg Technology",
+     "time": "23:50",
+     "note": "Sinking stock and scandal weigh on employee morale (per Bloomberg)."
+    },
+    {
+     "title": "Two roads to an American chip: Abu Dhabi and Doha brace for a new Congress - Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZi03Wm02SC1MNkJHU2FJQ1NObk1rX0xhalp6Qmg1ZE13cFgySGxHZ3M0N0ZTYWNiaVJxN2pvd3VSRlJOTl9vdzZfNzJuMDRjTnJfZHRkSTJmMVo3U1B4d2pqWnJVTFRwbHRHMjYxQnA0VEdKSm1RUUkwT0dCcXRtTENGZDE3MGo0dmFYV250a2xXbm05YXN3MGhBMnVBYktDaGdxV29oR09LYURRRTR3cDVrRW1sbkJhOENF?oc=5",
+     "source": "Türkiye Today",
+     "time": "06:54",
+     "note": "Gulf AI funds eye chip access as a new Congress scrutinizes US policy (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic enters Nasdaq 100",
+   "signal": 65,
+   "summary": "Anthropic is set to join the Nasdaq 100 in the December reconstitution, opening the door to billions in passive index buying after its IPO. The debut has already delivered a $1 billion income-tax windfall to California, and founders took nearly $2 billion in proceeds while Amazon and Google retain far larger stakes.",
+   "angle": "The AI bellwether stock enters the passive wall of money — index inclusion, not IPO, is the real liquidity event.",
+   "items": [
+    {
+     "title": "Anthropic to Join Nasdaq 100 at Annual Index Review",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+     "source": "Bloomberg Technology",
+     "time": "01:22",
+     "note": "December reconstitution sets up billions in passive buying (per Bloomberg)."
+    },
+    {
+     "title": "Anthropic IPO Delivers $1 Billion Income Tax Boost to California",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-ipo-delivers-1-billion-income-tax-boost-to-california",
+     "source": "Bloomberg Technology",
+     "time": "23:22",
+     "note": "Stock debut added $1bn to California tax receipts (per Bloomberg)."
+    },
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO closed with full exercise of underwriters over-allotment option."
+    },
+    {
+     "title": "Nov 22, 2026 😺 Who really wins from Anthropic’s IPO? Seven founders sold nearly $2B. Amazon and Google still own far larger stakes.",
+     "url": "https://www.theneurondaily.com/p/who-really-wins-from-anthropic-s-ipo",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Seven founders sold nearly $2B; Amazon and Google still own far larger stakes (per The Neuron)."
+    }
+   ]
+  },
+  {
+   "title": "Gemini 4 wave: voice, science, math",
+   "signal": 65,
+   "summary": "Google pushed Gemini 4 Live to broad rollout with faster voice, while DeepMind open-sourced CellGemma for predicting cellular drug response and claimed a proof of the Cohen-Lenstra 5-torsion conjecture using Gemini 4. The release wave spans consumer voice, biology and mathematics.",
+   "angle": "Gemini 4 is Google's most aggressive surface-area play yet — voice, science and math in one push.",
+   "items": [
+    {
+     "title": "Google launches Gemini 4 Live with faster voice and a broad app rollout - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEQ5eGo0YWhZcnNOb1NsR0l0cTJtU2VwcEl6TFFucDU5R3pzY1ZaSGE2NV8zY0hXRmZFcWR0UGhpVTFUbnljV3hVWjlWeWJZMEYxRk83WlJ1RHlkZF9DQnJNbzJXWGlHQjI5MXYyb2djUFc5ODF0X3hDVW45Tnc2Qw?oc=5",
+     "source": "The Rundown AI",
+     "time": "13:44",
+     "note": "TLDR AI: Gemini 4 Live ships with faster voice in a broad app rollout."
+    },
+    {
+     "title": "Google launches Gemini 4 Live with faster voice and a broad app rollout - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEQ5eGo0YWhZcnNOb1NsR0l0cTJtU2VwcEl6TFFucDU5R3pzY1ZaSGE2NV8zY0hXRmZFcWR0UGhpVTFUbnljV3hVWjlWeWJZMEYxRk83WlJ1RHlkZF9DQnJNbzJXWGlHQjI5MXYyb2djUFc5ODF0X3hDVW45Tnc2Qw?oc=5",
+     "source": "The Rundown AI",
+     "time": "13:44",
+     "note": "Gemini 4 Live rollout flagged by The Rundown (via GN)."
+    },
+    {
+     "title": "Google DeepMind's CellGemma AI Predicts How Cells Respond To Drugs - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFl3NkttTVFDZlgteUJzcUxPV2tTRVUtSjFKWER5Q3hqSi1xVnJHOUZyTVpCZ2xwd0d5OTEtUEZhMHMwR1VNNWFmWVoxcFBwajA1Q3RQLVR5REFYaTM5bWY0MUdnbFZrX1BMU0Q1MHhIZlhmWHl5S0FhdjAzMnRWZmpLcVR6b0NpbEFpMXA0RUZIUzdXOV84N3VnREFSYXJaeU1OWjQ5eUFVQmxaSkVuUGI3RjM5T1U4?oc=5",
+     "source": "Forbes",
+     "time": "16:58",
+     "note": "CellGemma predicts drug responses at scale (per Forbes, via GN)."
+    },
+    {
+     "title": "Google DeepMind Open-Sources CellGemma to Predict How Cells Respond to Drugs - Technology Org",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3NfQUtOZExGSGlvRHFXcTBLSGdQZzZab19tQ21mOXZ1emhpUE1aU0h4ak82XzFVQ2ljWk5RcFRvX2ZYWV9lRmxtdk1HLVQ1V1dJQXkxdi1kb3I2X1UwYlJhdVhmYVJ5NHhxLUhqTlVqdzdJTFh0WVZtLXlTSGR2U3MteUxmNUZpVDh4b1hhOW4wempkNnZmYUhVa2phaDRkUjJjUA?oc=5",
+     "source": "Technology Org",
+     "time": "13:00",
+     "note": "CellGemma released open-source to predict drug response (per Technology Org, via GN)."
+    },
+    {
+     "title": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUG5Hd0tEclA3d0pJemVHdFBNcTdaekpsWWhyU2cwTE9DWWlwU0JEY1lLenQwQ0dUdzJNMWFmd3U2TnN0aUkxRWZqUVg2MDVEMWJ3UDdYQUhKSDNrSl9Wb0UzSGZkTHpad241XzM1ZF9kMENLVC1xMlllS0RFZmxUTEFIRQ?oc=5",
+     "source": "Crypto Briefing",
+     "time": "08:29",
+     "note": "DeepMind claims a Gemini 4-assisted proof of a number-theory conjecture (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Saudi AI dividend: Aramco's $5.3bn",
+   "signal": 55,
+   "summary": "Aramco says its technologies generated $5.3 billion in value, with about half attributable to AI, per an official statement carried by Arab News and Asharq Al-Awsat. Saudi Energy also established a new smart-utility company positioned as a regional digital solutions hub.",
+   "angle": "The first hard balance-sheet number for sovereign-AI ROI in the Gulf.",
+   "items": [
+    {
+     "title": "Aramco’s AI drives half of its $5.3bn in technology value, official says - Arab News",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1Q3ZUZuR1ltaGlMRFVDWWk3a0lwVHNIYzQwcmtBYTYyWHJkaWZXQUVvWmRQZVpCREI5YjVocEFvcUdrd29NSGhncEV4OHI0MkVRaWpRS1YxVjVxT2VTXzB5R1ZkaWppNFN2NmtkNU9uQ004U0FiTGRrdFoxb3VpcnpSOG05bzhRZ0YyUElHTDJZUkVPcmpvVTZ6Zk5fc2VZUHU2VVp3US1kWnZUUE5lZw?oc=5",
+     "source": "Arab News",
+     "time": "13:00",
+     "note": "AI accounts for roughly half of $5.3bn tech value (per Arab News, via GN)."
+    },
+    {
+     "title": "Aramco Generates $5.3 Billion in Value from its Technologies, Half of it from AI - ASHARQ AL-AWSAT English",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFdwc1VlRER3cmpnQ3RNWl83cjd1RV9xMXhFSzAzVUU1eUJKZ052Ni1VWGJUc0p0cXgtaFZkOXliMWFiZmZielV3VG41ZkNYa0hLV2JTSHRhbUg3NmQtVnZHTjMzR0x4NWw1aV9nSjFsRGx2Y2JSSHNTWlFRcXJ0VEtiY29WRmlLYlVwZlNrc0k2dG5UaW1ZcUNPcXBVX3pJdkctRWJTZTk?oc=5",
+     "source": "ASHARQ AL-AWSAT English",
+     "time": "16:23",
+     "note": "Official: $5.3bn technology value, half from AI (per Asharq Al-Awsat, via GN)."
+    },
+    {
+     "title": "Saudi Energy Announces Establishment of Smart Utility Technologies Company as Regional Digital Solutions Hub - وكالة الأنباء السعودية",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nMmJNaHhHa1VJN2dvLVhGXzBPaU1jY1ptLXBsd2phSFpaeUs1djZSTnJYMnlIbDhucHBEWlQ1Qmt1NkNBZzFWU1VR?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "time": "16:09",
+     "note": "New smart-utility company set up as regional digital hub (per SPA, via GN)."
+    }
+   ]
+  },
+  {
+   "title": "China compute squeeze: MiniMax, ByteDance",
+   "signal": 55,
+   "summary": "MiniMax shares surged as much as 42% after launching a foundation model built to run on Chinese chips, while ByteDance is working around export controls with Nvidia desktop chips and facing loan delays on its Brazil data center. Gemini has become China's hottest distillation target as rival models crack down.",
+   "angle": "Export controls are forcing a parallel Chinese inference stack — with real market consequences.",
+   "items": [
+    {
+     "title": "MiniMax Shares Surge 42% After New AI Model Release",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+     "source": "Bloomberg Technology",
+     "time": "15:52",
+     "note": "Model built for Chinese chips; shares jump most in a year (per Bloomberg)."
+    },
+    {
+     "title": "ByteDance finds an AI-training workaround in Nvidia desktop chips, The Information reports - Digg",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1Iczlob1FmY0dLUF9kSjdyLUpHUXhfYUxSVFVqTXU4RER3M3Zob3hMLXVOaHptSWRqRTR1MjN6SGJvbXY5?oc=5",
+     "source": "Digg",
+     "time": "01:28",
+     "note": "ByteDance trains on Nvidia desktop chips as workaround (per The Information via Digg, via GN)."
+    },
+    {
+     "title": "Largest ByteDance Data Center Outside China Faces Loan Delay",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+     "source": "Bloomberg Technology",
+     "time": "13:06",
+     "note": "$1.2bn Brazil project loan reassessed under US export controls (per Bloomberg)."
+    },
+    {
+     "title": "Google’s Gemini Becomes Hottest Distillation Target in China After Rivals Crack Down - The Information",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
+     "source": "The Information",
+     "time": "00:00",
+     "note": "China distillations shift to Gemini after rivals crack down (per The Information, via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Abu Dhabi's AI-native government push",
+   "signal": 50,
+   "summary": "Abu Dhabi will showcase over 80 AI projects at GITEX Global 2026 as it targets an AI-native government by 2027. The UAE also unveiled AI and polar research initiatives on global water security at a UN conference, and ECAE plans a Resilience Engine activation at GITEX.",
+   "angle": "AI-native government by 2027 — a public-sector transformation deadline GCC peers will copy.",
+   "items": [
+    {
+     "title": "GITEX Global 2026: Abu Dhabi government to showcase over 80 AI projects as it targets AI-native government by 2027 - Gulf Business",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb05JSUNVLTZKbkdGVGVxMmJ3dVNCb2czTDNOM29TVG94VHhoSWU3RkhNbU9GLXZaR2lfVVRIREIyWmlCN1VIMjdVS2pVN2w1anVYLWM0M2Zic0I3NGJTaUszOXAxQkMxZklINC1tMkJULUpuZUdtQ2ttTVllUGFQTlVDY3pRN05ZQnh5TjBxUlktWVZyR0xLaVVLYVlvOGlxdGhHcm1oS1F5RmNfYjlVcnMzc1U2bEQ3eEl0VFhfNWRsa01TczE0UXJBUGRHRDFmazBTWnlSQ2x3WnpHU2J3LUJtcER6QmxGcUE?oc=5",
+     "source": "Gulf Business",
+     "time": "12:59",
+     "note": "AI-native government target set for 2027 (per Gulf Business, via GN)."
+    },
+    {
+     "title": "ECAE to showcase “Resilience Engine” activation at GITEX GLOBAL 2026 - Zawya",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObmFxaTVZOWs5Wi1TdnlQbUJlNVItdk8yRXJ3c3JDNmZiWFo3REJiU2RhbWR1Zk0xM3FwdnFMeHJaRUtLMzctdWUtMjFucnRQZmlZTjZHbDdZUlh3ODhCcWNYcGZ2UEl0VzdKTHlFcUVNTGF3OFRtZHZoQ1AzWmhJVlRJTnRjX1NkdHFzTFFub005MDZHVDRXeThKYVBVRExuZlRsUTRwS094N1pIOVlUTVl0OTJ3ZlUtWG9zZmpnT3BWSEU1Wmcw?oc=5",
+     "source": "Zawya",
+     "time": "11:27",
+     "note": "ECAE to demo Resilience Engine at GITEX Global 2026 (per Zawya, via GN)."
+    },
+    {
+     "title": "UAE unveils AI and polar research initiatives to tackle global water security at UN Conference - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcGxhNG1jcmlIWFZPSC13R3d1ekhRRWQ3QkNkM2paUW9qYnBLWWRzTTZwYzlUdDZQdHR6MGJlMk9rWXVzOWlqdDBDc211U0tfRHhNU0U0V1dmSk1JNzgyZ1o1dXh0bk9kQWtfMWJMNVI1V3pHWW80dWVxaFJ0T0tCa2JoTFdocmJ4dUJBdGljaE4zSGRsS0ttUGFmMk4ta2Z5LW5YLUk1X2NTbUlZODdpVXhIZDhPMkx2eXVjbFFuWmg2TlphcFlraTJ1cXJfWnppTUhPTVFuRTfSAesBQVVfeXFMTi1nendVam1KRTdzUTNUa2tpRkxzQTFXZGI5RERaTUpVQ2hqTnVIRnFjVlVnXzcxTDROODhneUN0Z0d3RTFrWXRIUllKeUNXUm13UmFhME5tbjUwZERjNzNiNHRtWkVkSV95Q3pRb3RUQ1JiN095Q3lHSkZFVDJXb0dWLVp5T0tVSm5DbjhVNGhDTFIzb0xMOHI0VXNubkpvUXl5eXVOT3hHanU2S2YtSU1SbHhZZ1ZzclllaW1iX2Z2LWVaOXU1dEJVSzR5NW1mNTYtYzlkcHl6aUViNU1sTjRrSXY2NDlKTmFNVQ?oc=5",
+     "source": "Gulf News",
+     "time": "14:07",
+     "note": "Water-security AI research unveiled at UN conference (per Gulf News, via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Agentic AI: OpenAI courts Cowboy Labs",
+   "signal": 45,
+   "summary": "The Information reports OpenAI has held talks to acquire AI-agent startup Cowboy Labs, extending its agentic push via M&A. In parallel, OpenAI customer stories show enterprise agents in the field: Intuit's NightFalcon automates security investigations, and law firm Pillsbury is rethinking access to its collective knowledge.",
+   "angle": "Agentic AI consolidation is starting — the frontier lab M&A map matters for enterprise buyers.",
+   "items": [
+    {
+     "title": "Exclusive: OpenAI Has Held Talks To Buy AI Agent Startup Cowboy Labs - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1JxNi1UbHY5djVxcXBaYUY3R1dKbVFkQXJUODJDM0ktMDU4OG1oeTNjRjdsaTZ3cnNCOXRRNGZmOEJ1b0E0d0pKZG9xcksyNVpCZmRIcEY4cWZLc0pBZmFBdnlzMi1aLXduc3c0QUpqU18zeU9ac2x3UXlSX2ZiRGotN0g1Mmtib3Jma0E0VDN5M2pnN0tHYmp4UHhzSGVEbXBn?oc=5",
+     "source": "The Information",
+     "time": "22:24",
+     "note": "Exclusive: acquisition talks for agent startup (per The Information, via GN)."
+    },
+    {
+     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+     "url": "https://openai.com/business/customer-stories/intuit",
+     "source": "OpenAI News",
+     "time": "14:00",
+     "note": "Intuit+OpenAI NightFalcon automates cyber investigations and remediation."
+    },
+    {
+     "title": "Pillsbury is rethinking access to its collective legal knowledge",
+     "url": "https://openai.com/business/customer-stories/pillsbury",
+     "source": "OpenAI News",
+     "time": "08:00",
+     "note": "Law firm explores AI on prior work with judgment kept by lawyers (per OpenAI)."
+    }
+   ]
+  },
+  {
+   "title": "AI capex hits friction: loans, sites, jobs",
+   "signal": 40,
+   "summary": "AI infrastructure finance is hitting speed bumps: a $3.1 billion Nvidia-backed chip loan is stalling in syndication, Western Australia rejected a major data center after community pushback, and FT argues AI-driven tech job cuts are a signal of what is to come. Capacity, capital and workforce realities are cooling the buildout narrative.",
+   "angle": "The dilution story is starting: every gigawatt and every dollar of AI capex now faces friction.",
+   "items": [
+    {
+     "title": "A $3.1 Billion AI Chip Loan Stalls Despite Nvidia Backstop",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-chip-loan-worth-3-1-billion-stalls-despite-nvidia-backstop",
+     "source": "Bloomberg Technology",
+     "time": "03:14",
+     "note": "Nvidia-backed $3.1bn loan stalling while marketed to lenders (per Bloomberg)."
+    },
+    {
+     "title": "Western Australia Rejects Data Center After Local Pushback",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/western-australia-rejects-cdc-data-center-after-local-pushback",
+     "source": "Bloomberg Technology",
+     "time": "22:34",
+     "note": "Perth data center rejected after community opposition (per Bloomberg)."
+    },
+    {
+     "title": "AI job cuts in tech sector are a signal of what is to come",
+     "url": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "16:34",
+     "note": "FT: AI-related tech job cuts signal wider workforce impact ahead."
+    }
+   ]
+  }
+ ]
+}

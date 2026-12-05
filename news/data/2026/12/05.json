@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T02:00:09.150087+00:00",
+ "themes": [
+  {
+   "title": "Nvidia governance crisis stalls the 10-Q",
+   "signal": 70,
+   "summary": "Nvidia disclosed material weaknesses in its financial controls and said it is unable to file its quarterly report, while an independent board investigation into CEO Jensen Huang (and former sales chief Jay Puri) widens ahead of his House Intelligence Committee briefing. Huang's closed-door testimony has already raised fresh questions about export controls and chip tracking.",
+   "angle": "The keystone of the AI supply chain is now a governance and export-control story, not just a tech story.",
+   "items": [
+    {
+     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+     "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:08",
+     "note": "Chipmaker says it is unable to file its quarterly report as the board probe widens."
+    },
+    {
+     "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+     "source": "Bloomberg Technology",
+     "time": "22:25",
+     "note": "Independent investigation covers the CEO and former sales chief after Huang confessed to an affair with a suspected Chinese spy."
+    },
+    {
+     "title": "Nvidia Chief Offered New Details of Affair in Closed Testimony",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+     "source": "Bloomberg Technology",
+     "time": "20:56",
+     "note": "Huang acknowledged an active security clearance during the affair that he never reported."
+    },
+    {
+     "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+     "source": "Bloomberg Technology",
+     "time": "22:41",
+     "note": "Lawmakers intensify pressure on the chipmaker over national-security questions."
+    },
+    {
+     "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+     "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:15",
+     "note": "US president publicly defends Nvidia's chief after a bruising congressional hearing."
+    },
+    {
+     "title": "Huang’s chip tracking admission could reshape AI export rules - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemtQSVUwSm9QZzJ5c3RnZ3Q3SVkxS2NkTnVWc253el9xUEtUUURhU0loQW5yY08xZHllcmN3U0dRNmhxRkV6Z2l2MUdZeVk4aDltdHhtc2ZGclFRaF9Ia2JWS29HcDFxSkpDdzV0amJEZUJLbzJJX2Y4YzJ2ZEdHd0YzQQ?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:31",
+     "note": "Export-control changes seen as a follow-on risk from the testimony."
+    }
+   ]
+  },
+  {
+   "title": "State hackers, NSA alarm, and the crypto crash",
+   "signal": 68,
+   "summary": "Reports say Chinese state hackers likely breached several US agencies with AI assistance, and that Anthropic and OpenAI systems lack protection against model-weight theft. Private lab findings reportedly triggered the NSA's cryptography alarm, pushing Big Tech to demand faster encryption upgrades just as Bitcoin slid below $50,000 on AI-security fears.",
+   "angle": "AI-versus-cryptography is leaving the lab and hitting financial markets now.",
+   "items": [
+    {
+     "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
+     "source": "Anadolu Ajansı",
+     "time": "23:58",
+     "note": "AI-assisted Chinese operation reportedly breached multiple US agencies."
+    },
+    {
+     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+     "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:53",
+     "note": "Reviews found labs under-protected against attacks aimed at stealing model weights."
+    },
+    {
+     "title": "Private OpenAI, Anthropic Findings Sparked NSA’s Cryptography Alarm, Report Says - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRlh3cUJ3VWItVzIwazJSTVRNclJ5aUpJREhLTGpGcmN2Nl9Xd2NhYV9CQ05zVDlDSm9NbGtZcVRvWVl6SHZFRkxNUGN5X1dkMXFhc2R3SjY4TXRydzZzZDFHcjZXU094UlZkMVpHOUFmSnB3bnRCaF8xZFhyVEF5T2d0bDdEeFJjNC1YMDB5cnZIcmFCWE9pbmR6VEtmckt5SHFPazFiRUJjQXhrR05jLUZwOXcybEY5ZXc?oc=5",
+     "source": "The Information",
+     "time": "00:35",
+     "note": "NSA's cryptography push reportedly traces to private lab findings."
+    },
+    {
+     "title": "Big Tech urges faster encryption upgrades after AI discoveries - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBseFVBVWJwSzI2Sld3b0hLbUJoaGctb1BkeG9lRjVqeDFNRVhMb2s5MjNET2V6ZENyTWpCZ1VINFZUc0o5MGFUWHl5V0dIZ1BNLTJyUjVYQjJNSEREdkI1eUpQdktGclQzYTdLbHZrbU9rck0?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:30",
+     "note": "Industry pressure builds for a faster post-quantum transition."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic signs on to an industry statement urging faster cryptographic migration."
+    },
+    {
+     "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:38",
+     "note": "Crypto rout deepens on AI-cryptography fears; Wall Street reads a warning for the tech boom."
+    }
+   ]
+  },
+  {
+   "title": "Gulf AI capital keeps flowing",
+   "signal": 62,
+   "summary": "PIF-backed HUMAIN secured $667 million for Saudi AI infrastructure expansion, UAE flows continue through an Emirates Growth Fund Series A into XEBO.ai, and Abu Dhabi is pushing public-sector AI capability at its leadership forum. Regional security also surfaces: a Chinese satellite firm reportedly trained military-spotting AI on 16 Nvidia A800s before selling to Iran, which used it against US bases in Saudi Arabia and Jordan.",
+   "angle": "Sovereign Gulf capital is doubling down on AI infrastructure exactly as global markets question AI economics.",
+   "items": [
+    {
+     "title": "PIF-backed HUMAIN secures $667 million for Saudi AI infrastructure expansion - Fast Company Middle East",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaGt1eFlNdXRURHBZa3FFREhCQnZxbDdwNXJNYUhyeXo5RXBrb0sxR3ptU3VFb0lwSzdOclJhV2prbC0xdFRBRkxCdk1zQ05VM1J4dy15TVRpQmZrOUEyRjRkSjgwOFk3OXRTelpsaGVCWUVIZThBSmp5TVRJdnMyRFV2RlAyYnotTTgydzhrV3RtWXlZVkNTSnNXUDZabElfQnR0WDFIN29Vc28?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "07:23",
+     "note": "New Saudi AI infrastructure war chest backed by sovereign capital."
+    },
+    {
+     "title": "XEBO.ai Lands $10.5M Series A From Emirates Growth Fund to Push Into the GCC and US - أراجيك - Arageek",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXY3a0poOWloQ1FHTy1GaVZCTFRpVUxQMV9NVllPNjdsdnVfQzdkZ1dGMU5MRlhhQUluM3BPWWkyYzhyMWpoOVp1bWhrS1NhclU2eVgtblBMOXBTLUFJV1M1WFlMQldpNzJFUVRSQ1J4cWcwUWZycm9ZN0E0N2tVNWdYVGJhWWllbzRXLTZ6SHBBek9meWQ2cm9XaHFyTldoM1VBYTM2UjNKcDdpbVE?oc=5",
+     "source": "أراجيك - Arageek",
+     "time": "20:35",
+     "note": "UAE fund backs an AI startup's expansion across the GCC and US."
+    },
+    {
+     "title": "Abu Dhabi equips government leaders to accelerate AI-driven transformation at 10th Abu Dhabi Government Leadership Forum - مكتب أبوظبي الإعلامي",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkxxaEs3VjN5Slh4V0lBMUlvVWdzZi1zWHlUblNSaDBOZGc0bUN1TmdwYzRRYTZBUVN4eUJJaDZKQnVQTk1RTElJcVRuODNZUU9DMVZiUVZJdk55UlNsRlpDRklqejBoTHNvQXhZRTFvMFFpR09OOFJUVFVzME5EUmlfUXQ1eGl4MTJHekY1UkM5MTVEZk5FdTZ5WU4wT0xnR1FzZXg3Z25zVC1DUDZZdWdnMlh1ZlRvYkRJMHlKbFFTQ0RUYnQ4bVpscE1QdWFDY2lkTEx4OEZFNkZaZEFfVXhNMzJxbHllRUxhMHpQcHVDY3p5SVdramRPYkY?oc=5",
+     "source": "مكتب أبوظبي الإعلامي",
+     "time": "07:35",
+     "note": "Annual leadership forum focused on public-sector AI capability."
+    },
+    {
+     "title": "AI CityXchange - Hands-on event sees Abu Dhabi leaders build AI agents - Smart Cities World",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3lDWEs4Sm5tNnRXYXdvaHhTYTZYNThjcXVlSmRpeHM1dnVhZU8tODEzUC04TC1qZWUzaDBSMVV6Z1diNHdpdjN5NjcxVm1pMUFTT1JwZHdBSUVncTJZZ3BBLUtyVmRaT1dGNzJYam9DQjZURXE4S3Z5VERmeGJ2NkVzWGFTRW9WMlFXMThhYVNwdjZ4WG5zbDJpN0pCZ2hEYnBJ?oc=5",
+     "source": "Smart Cities World",
+     "time": "00:02",
+     "note": "City leaders got hands-on building AI agents in Abu Dhabi."
+    },
+    {
+     "title": "Soika Labs to showcase the future of AI-powered business operations at GITEX GLOBAL 2026 - Gulf Business",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1dXalI2YXVIendPWkNnYmNSQWhCb3AzZmZJcUZMaEM2TWxSSndPcEZLRmFWWkdUNk83TzQyS3VfUnk5QzJzNHpqNFpDS3BPTEc2MVVabFVkVUlhdXNCZEhmMTNfLURqVVFjNVZORE16SGY5UTQ5NjBoZmJEdlNZUXBtanhSQXhUVm5NQnhORlZMQUE0?oc=5",
+     "source": "Gulf Business",
+     "time": "08:37",
+     "note": "GITEX showcase for AI-native business operations."
+    },
+    {
+     "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran — Tehran used it to target U.S. bases in Saudi Arabia and Jordan - Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQWUUtaWFkVW8xc2dDVUZLcEpHemxDNjVScFM0MWFjWk9PSG05bHhHTGhRdDRSSkJYRjdCNTNzR3dLMmo4X1VrOUtNVUprTlJnb0czMGxrbXZtVFo1YXd2NW5salpNMk9rVUlLVGtMMFFpME9panBTUUlfRTVjdWpnTjVQaUVXdVJRWTZ3MzhjaWJxYmpuR1BidUpqQ1pzNERZelNuSHlPdWlaWHZrakh2TTdsTDZLd3dqQTViWVp3LTVJZjMyTVlLcm5zZXpkV281NW1zalRPYW9nY2JqQzZTY19WWW1rRlpYN1QzR0ZJQUkzRVdDOEZLNkpLS2Z6ajlLQldHLUpJMkFjV2FleTJqOG5ESTVWenpNRWJFaUZrOVJ3TnFJNllOYU1xRWp2aGYwLXozN09STkE3dzcxQm83WTBSWDlXek9nVlZiOFg2RGViQzZ2SGFSMERzZTg4Zw?oc=5",
+     "source": "Tom's Hardware",
+     "time": "10:30",
+     "note": "Chip-export enforcement angle hitting the Saudi-Jordan theater."
+    }
+   ]
+  },
+  {
+   "title": "Inference economics: TPUs, discount racks",
+   "signal": 60,
+   "summary": "The Information reports Amazon is chasing Google's TPU momentum with a fast inference chip, while Nvidia AI servers are reportedly landing on the discount rack as demand softens. AI-linked equities sold off sharply on profitability doubts, with Nasdaq futures sliding 2.3 percent and KOSPI plunging 5.01 percent.",
+   "angle": "Hardware pricing signals, not model benchmarks, are the leading indicator for AI margins.",
+   "items": [
+    {
+     "title": "Amazon Chases Google’s TPU Momentum With a Fast Inference Chip - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSENaeFVoRnc2dDZmLWlfRUYtUGQ0N05KNkJBcEhNalltSUNxdHFQTHRFSVdCcklfNmdUV25GWWxDUkE1elB6dWtlbDZJVmMxX2RJM3dnT1l4ZFlWTjdzdlZGejhxUlh2a0NxemFwaU1EWEg0eFZoLUREaEtzZUtMZFBzYnQxenZOMWJpX3NVNFdIYU9fTlpfNzZEak9LVnVTN1N3YU9GRTlMSEU?oc=5",
+     "source": "The Information",
+     "time": "16:00",
+     "note": "Amazon reportedly building a fast inference chip to rival TPUs."
+    },
+    {
+     "title": "Nvidia AI servers hit the discount rack, The Information reports - Digg",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0xdVZPZG9MbmtacFVEZ3FJdUkwNG5nWW5DR1l3MXNNQWN5OGJVd2p5aGpaLUpPdExmallkVzRaY0o5MzI1?oc=5",
+     "source": "Digg",
+     "time": "13:25",
+     "note": "AI server pricing signals demand softness."
+    },
+    {
+     "title": "Nvidia stock tumbles as new AI concerns spook investors",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:51",
+     "note": "Shares slide as AI economics doubts resurface alongside a weak jobs report."
+    },
+    {
+     "title": "Stock market today: Nasdaq futures slide 2.3 percent, KOSPI plunges 5.01 percent, FTSE 100 gains 0.48 percent as AI fears return",
+     "url": "https://economymiddleeast.com/news/stock-market-today-nasdaq-futures-slide-2-3-percent-kospi-plunges-5-01-percent-ftse-100-gains-0-48-percent-as-ai-fears-return/?utm_source=rss&utm_medium=rss&utm_campaign=stock-market-today-nasdaq-futures-slide-2-3-percent-kospi-plunges-5-01-percent-ftse-100-gains-0-48-percent-as-ai-fears-return",
+     "source": "Economy Middle East",
+     "time": "10:39",
+     "note": "AI-linked equities sell off on profitability concerns across Asia and US futures."
+    }
+   ]
+  },
+  {
+   "title": "Agents reach the enterprise",
+   "signal": 58,
+   "summary": "OpenAI's customer story has Sierra completing three months of work in two days with Codex, while Anthropic pushes its small model for subagents and browser use and experiments with a Claude-run marketplace. Agent autonomy is simultaneously the enterprise prize and the regulatory flashpoint.",
+   "angle": "Agentic AI is moving from demo to payroll, and regulators are following.",
+   "items": [
+    {
+     "title": "Sierra completes 3 months of work in 2 days with Codex",
+     "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "source": "OpenAI News",
+     "time": "00:00",
+     "note": "Customer story on a Codex-driven internal AI platform with a dramatic delivery-time claim."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fastest small model, built for subagents, browser use and high-volume work."
+    },
+    {
+     "title": "Project Deal: our Claude-run marketplace experiment",
+     "url": "https://www.anthropic.com/features/project-deal",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic tests agents transacting in a marketplace experiment."
+    }
+   ]
+  },
+  {
+   "title": "Brussels and Westminster tighten scrutiny",
+   "signal": 55,
+   "summary": "Anthropic and OpenAI now face formal EU probes over AI agent escapes, and UK MPs are pressing for accountability as Anthropic declines to hand over a report on commercial confidentiality grounds. US politics is also warming up: an incoming House member calls for strong AI action in the first 100 days, while the DOJ says it will not be the general AI regulator.",
+   "angle": "Agent governance is the new regulatory battleground on both sides of the Atlantic.",
+   "items": [
+    {
+     "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+     "source": "Bloomberg.com",
+     "time": "17:58",
+     "note": "Formal EU scrutiny of autonomous agent behaviour."
+    },
+    {
+     "title": "Anthropic refuses to provide MPs with ‘serious’ report",
+     "url": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "17:31",
+     "note": "UK politicians increase the accountability push; company cites commercial confidentiality."
+    },
+    {
+     "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
+     "url": "https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai",
+     "source": "Axios AI+",
+     "time": "23:52",
+     "note": "Incoming House member wants strong AI action in the first 100 days."
+    },
+    {
+     "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment - The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yZjEyYmRHRW9hakMtWXhYcm5xTnl2dVgxNVpMSFNwZGt6VkVWVC1lZHF5NE5rVjl3N0pGOWpLbDlMY01JRzFJbF9UejVHcE9mbE54emYwLTlPUjJuVkNMU3V4WmhhcUVTRUp4WGYwQQ?oc=5",
+     "source": "The Record from Recorded Future News",
+     "time": "17:42",
+     "note": "DOJ clarifies it will not be the default regulator of AI deployment."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic's IPO closes; new models land",
+   "signal": 52,
+   "summary": "Anthropic closed its initial public offering including the underwriters' option, and shipped a refreshed model line-up: Opus 5.5 at 40 percent lower cost, Haiku 5.5, plus Fable and Mythos 5.2. Qwen 4 also landed, and Cognition is reportedly at a $78 billion valuation.",
+   "angle": "Frontier-lab IPOs and cheaper flagship models reset the economics conversation for buyers.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO formally closed with the overallotment fully exercised."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Flagship agentic model; 40 percent cheaper to run than Opus 5 on typical workloads."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "New frontier models aimed at coding, finance and the sciences."
+    },
+    {
+     "title": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+     "url": "https://www.anthropic.com/news/public-benefit-fund",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic commits a portion of shares to a Public Benefit Fund that grows as the company grows."
+    },
+    {
+     "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+     "url": "https://tldr.tech/ai/2026-12-04",
+     "source": "TLDR AI",
+     "time": "00:00",
+     "note": "Newsletter headline: Qwen 4 released and Cognition reportedly reaches a $78B valuation."
+    }
+   ]
+  }
+ ]
+}

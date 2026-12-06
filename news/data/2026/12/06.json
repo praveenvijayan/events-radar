@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T02:00:46.678655+00:00",
+ "themes": [
+  {
+   "title": "Post-quantum crypto shock",
+   "signal": 82,
+   "summary": "OpenAI and Anthropic disclosed that, while testing unreleased models, each independently found weaknesses in some of the cryptography underpinning the internet, and are fast-forwarding their own post-quantum migration from several years out to the first half of 2027. Markets repriced the risk on the spot: FT reports Bitcoin plunged below $42,000 on fears AI could crack its security.",
+   "angle": "Crypto migration is now a board-level timeline, not a standards footnote — and market prices moved before quarterly planning cycles will.",
+   "items": [
+    {
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI News",
+     "time": "09:00",
+     "note": ""
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": ""
+    },
+    {
+     "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+     "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "19:33",
+     "note": ""
+    },
+    {
+     "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+     "source": "Bloomberg Technology",
+     "time": "17:38",
+     "note": ""
+    },
+    {
+     "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "13:51",
+     "note": ""
+    },
+    {
+     "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+     "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+     "source": "Axios AI+",
+     "time": "18:50",
+     "note": ""
+    },
+    {
+     "title": "Anthropic, OpenAI Issue Rare Joint Statement on Cryptography",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3NEcWJOTzlvem9NTmJ6b0Fmc2lCREFlcGV1VThGaGVlUzJKQVItemZBWkVQVVhpOVFQQTZHX3JSLWlEemdMOW9sdTRqaFV3dzU4UzBrRHU1R2VyY283TE1qMHdCa0lZclRFbHhiLTRvSDVzODgtQ2F3Y1lQNW5aall0U3dXOVI2NVp3U2w1Y0Fkd0psNXVzWDU0aHE2UQ?oc=5",
+     "source": "The Information",
+     "time": "19:28",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "Nvidia corporate-governance crisis",
+   "signal": 68,
+   "summary": "FT reports Nvidia disclosed 'material weaknesses' in internal controls over financial reporting, delayed its filing, and saw its stock tumble as legal risks grew; the company separately flagged Taiwan chip shipments to a US compliance review. Jensen Huang's closed-door House testimony is drawing a fresh round of scrutiny.",
+   "angle": "The AI-compute champion is now a controls story as much as a chips story — a governance overhang C-suite investors cannot ignore.",
+   "items": [
+    {
+     "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+     "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:08",
+     "note": ""
+    },
+    {
+     "title": "Nvidia filing delay raises new questions for chip group",
+     "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "02:50",
+     "note": ""
+    },
+    {
+     "title": "Nvidia’s Legal Risks Grow as Shares Slide",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
+     "source": "Bloomberg Technology",
+     "time": "13:23",
+     "note": ""
+    },
+    {
+     "title": "Nvidia stock tumbles as new AI concerns spook investors",
+     "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:51",
+     "note": ""
+    },
+    {
+     "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+     "source": "Bloomberg Technology",
+     "time": "07:25",
+     "note": ""
+    },
+    {
+     "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+     "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "04:18",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "The Anthropic IPO lands",
+   "signal": 64,
+   "summary": "Anthropic priced its initial public offering and announced closing, including full exercise of the underwriters' option to purchase additional shares. The Neuron notes early investors have already realized large sums on the back of the listing.",
+   "angle": "A listed frontier lab changes the competitive and governance calculus for the entire model-economics value chain.",
+   "items": [
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": ""
+    },
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": ""
+    },
+    {
+     "title": "Nov 22, 2026 😺 Who really wins from Anthropic’s IPO? Seven founders sold nearly $2B. Amazon and Google still own far larger stakes.",
+     "url": "https://www.theneurondaily.com/p/who-really-wins-from-anthropic-s-ipo",
+     "source": "The Neuron",
+     "time": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "GCC AI buildout: power and sovereign stack",
+   "signal": 58,
+   "summary": "Arab News reports Saudi Arabia's AI race is now testing power infrastructure, a physical constraint on the Kingdom's compute ambitions. In the UAE, Arabic.AI joined the FedAI ecosystem as a founding partner, two days before Abu Dhabi Finance Week 2026 grows to 530 sessions.",
+   "angle": "GCC AI is shifting from announcements to grid-scale execution — energy and sovereign data stacks are the binding constraints.",
+   "items": [
+    {
+     "title": "Saudi Arabia’s AI race puts power infrastructure to the test",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0lGVUppZG56cUJlYzh2MEwtUlZYdE1tMFZiWVhuWjVqLU1aOTREQkx2T3VTR01KM2dlN3ZlZmVLeG1pSEc2OVR6Zy1zX2psMXhTZmJzbFEtVmZjc1J6QUtMYWJINmdsSEFDMzA5VlpfemZpUlFZS1Y5azFRMUNjeWRSS1A3QlVwRzdNbkhSdzhvRmMyV3BQYW84VzZHWC1xQkxIdA?oc=5",
+     "source": "Arab News",
+     "time": "11:17",
+     "note": ""
+    },
+    {
+     "title": "Arabic.AI Joins UAE’s FedAI Ecosystem as Founding Partner",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUF9fM1hpZWdTSkJMMUxjX2hKTU0xUUVZRjlfdlgzWExrY1BvdWRNUFV6WENUeUZVWHZNUkp4bFMxRktENlJkUXRkdmM0NGpqX0EwQTBDSENpRU03NWIzbENMWWNtLXRERzdUQmhTazd2SU5WUG5JeWVaRHVpXzAxYWExSE5fMHMtUWxQUlltSFo2YWc?oc=5",
+     "source": "CairoScene",
+     "time": "04:04",
+     "note": ""
+    },
+    {
+     "title": "Abu Dhabi Finance Week 2026 Grows to 530 Sessions Across Four Days",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTFdxYkZqcnRFQ3BQRUp5UzMweTFBOTYtcm1ldTJqMG1SSWhRNFVvdEtqeFNsVlYyS293VUxod0k4Z25Mb1FnR0JKNGhHOFcwQk1sVkdBbTVpbWhZXzNGd29RZDNkUGJxODBUak1TV0ZQUGR3Y2xjRXh6NXBEbGp6Y0FCSHlLVV9OOERnSkFGNA?oc=5",
+     "source": "Dubai Chronicle",
+     "time": "08:55",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "AI in cyber offense and espionage",
+   "signal": 56,
+   "summary": "Bloomberg reports the FBI is warning that AI is helping hackers automate attacks on US targets, while FT says Anthropic and OpenAI systems were found vulnerable to Chinese state hackers. The UK's spy chief separately warned of Russian AI-enabled 'cognitive warfare'.",
+   "angle": "Every enterprise now runs its security perimeter against a more capable, AI-accelerated adversary — resilience is a competitive asset.",
+   "items": [
+    {
+     "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+     "source": "Bloomberg Technology",
+     "time": "17:27",
+     "note": ""
+    },
+    {
+     "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+     "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:53",
+     "note": ""
+    },
+    {
+     "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+     "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:50",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "Enterprise AI value gap persists",
+   "signal": 54,
+   "summary": "McKinsey's 'Bridging the AI value gap' and 'Adoption everywhere, value still emerging' make the case that deployment has outpaced enterprise value capture, and that much of the payoff still hinges on getting more from existing compute. Deloitte's 2026 State of AI in the Enterprise adds fresh survey evidence.",
+   "angle": "Adoption pace is no longer the metric that matters — returning real value per deployed dollar is the new C-suite test.",
+   "items": [
+    {
+     "title": "Bridging the AI value gap",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/bridging-the-ai-value-gap",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": ""
+    },
+    {
+     "title": "The AI value gap: Adoption everywhere, value still emerging",
+     "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": ""
+    },
+    {
+     "title": "Fixing the AI bottleneck: Get more value from the compute you already have",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": ""
+    },
+    {
+     "title": "The State of AI in the Enterprise – 2026 AI report",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVREYkptal9nUmFBQkVOUXEyenVHbFBVTGQ5SU5OV1FlRGMyYXZLdGl6M2U5RUJZX3ZXc3JLcXFsZjBTTWJDYU8ta1FTSGRnYzdZQmhQN3pnYzZKb2lOa3FCeVJ3OVN3UXhDM3hHMlpSTmVBY3N0OFBpcUdEQjVTdlJzdldVRUFTZk9RZTlaX1ZncmVtaEZET1BSMUNqQQ?oc=5",
+     "source": "Deloitte",
+     "time": "20:29",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "title": "China's AI chip-and-token squeeze",
+   "signal": 50,
+   "summary": "Per The Information (via Digg), Chinese AI firms face a looming squeeze on both chips and compute tokens. With Trump putting chips at the center of national security and Nvidia flagging Taiwan shipments, the supply-side constraints on non-US AI are tightening.",
+   "angle": "The chip stack is now a geopolitical ledgers-and-export-control contest — options for GCC buyers narrow as a result.",
+   "items": [
+    {
+     "title": "Chinese AI firms face a chips-and-tokens squeeze, The Information reports",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBxbVFkSXM3UHNNR3JST0V4eUdCVmZpdXVTdHhPY2w2cnZoOW1GLWRpX3U4YVVWS2tjNm9GdjJ5SGp3U1li?oc=5",
+     "source": "Digg",
+     "time": "17:10",
+     "note": ""
+    },
+    {
+     "title": "Trump Puts Chips at Center of National Security",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
+     "source": "Bloomberg Technology",
+     "time": "13:55",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

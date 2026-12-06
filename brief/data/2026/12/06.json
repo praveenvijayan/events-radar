@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:41:33+00:00",
+  "lead": "The concrete signal is not that AI has broken internet encryption: the labs say the identified weaknesses are not an immediate public threat and do not affect NIST’s post-quantum standards. It is that frontier-model testing surfaced weaknesses in existing cryptography, and Anthropic and OpenAI say they are moving their own systems to post-quantum cryptography by the first half of 2027, with critical systems earlier. For your regulated workloads, treat this as a reason to inventory cryptographic dependencies and ask providers for migration plans, while keeping the transition anchored to established standards rather than speculation about model capability.",
+  "items": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "also": ["https://openai.com/index/joint-statement-recent-advances-cryptography"],
+      "source": "Anthropic News",
+      "tier": 1,
+      "published": "2026-12-05",
+      "track": "security",
+      "decision": "security",
+      "signal": 92,
+      "summary": "Researchers at Anthropic and OpenAI say tests of unreleased models surfaced weaknesses in existing internet cryptography; they say the findings do not affect NIST’s post-quantum standards and are not an immediate public threat. The companies report that they have restricted access to the findings, strengthened safeguards, and are accelerating migration of their own systems to post-quantum cryptography by the first half of 2027, with critical systems earlier.",
+      "so_what": "Update your cryptographic inventory and request migration timelines from providers, but base controls on the established NIST post-quantum standards rather than treating this disclosure as evidence of an immediate break.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
+      "also": [],
+      "source": "VentureBeat — AI",
+      "tier": 3,
+      "published": "2026-12-05T19:50:18+00:00",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 82,
+      "summary": "A Draper Associates investor describes a Claude/MCP integration over the firm’s CRM, shared drive, meeting notes and licensed market data, with claims tied to source records and checked against records returned by the server. The system remained read-only for months; later writes required a preview and explicit confirmation, used a separate write-only token and were logged, while reported research time fell from half a day to minutes.",
+      "so_what": "Adopt the server-enforced citation and read-only-first pattern, then add previewed, separately credentialled and logged writes only when users need them; treat the reported time saving as one firm’s account, not a transferable benchmark.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "Build an agent in Azure AI Foundry",
+      "url": "https://learn.microsoft.com/en-us/azure/sentinel/isv/build-agent-azure-ai-foundry",
+      "also": [],
+      "source": "Azure AI Foundry Docs (search)",
+      "tier": 1,
+      "published": "2026-12-05T08:32:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 80,
+      "summary": "Microsoft’s tutorial builds a security-investigation agent that correlates identity risk, sign-in events, access telemetry and endpoint activity from the Sentinel data lake. It positions Azure AI Foundry as a sandbox for instruction development and testing, then directs teams to build, test and publish the validated agent through Security Copilot; the page was last updated 20 July 2026.",
+      "so_what": "Trial the staged Foundry-to-Security-Copilot workflow as a pattern for separating rapid instruction experiments from the production security environment, and verify data access, permissions and operational controls in your own deployment.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+      "also": [],
+      "source": "Bloomberg Technology",
+      "tier": 2,
+      "published": "2026-12-05T16:00:00+00:00",
+      "track": "decisions",
+      "decision": "integration",
+      "signal": 78,
+      "summary": "Bloomberg reports that Google received approval in November to pay $10 million for Spirit Airlines’ internal data, including employee emails, Teams chats and calendars, for product development and AI training. The article uses the sale to illustrate how information collected for one purpose may later be transferred and reused by another organisation.",
+      "so_what": "Recheck purpose limitation, retention and transfer clauses in AI vendor and data-asset arrangements, especially where employee communications or acquired datasets could be reused for model development.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "v3.65.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "also": [],
+      "source": "OpenAI Python SDK releases",
+      "tier": 1,
+      "published": "2026-12-05T04:19:10+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 73,
+      "summary": "OpenAI Python SDK v3.65.0 adds API support to group Completions usage and costs by completion window. The release notes do not state a pricing change, availability limitation or region scope for this reporting capability.",
+      "so_what": "Trial the new cost grouping against your existing usage exports to see whether it improves workload-level attribution before changing your cost reporting pipeline.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "also": [],
+      "source": "Vercel Blog",
+      "tier": 2,
+      "published": "2026-12-04T00:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 68,
+      "summary": "Vercel made Tinsel Alpha available as a free stealth preview through AI Gateway for coding subtasks, tool calls, checks and document extraction. The model does not support Zero Data Retention; Vercel says Gateway includes usage and cost tracking, retries, failover and routing, while preview pricing beyond the free stealth period is not stated.",
+      "so_what": "Trial only with non-sensitive workloads while the preview is free, and exclude it from any workflow requiring Zero Data Retention unless that constraint changes and is verified.",
+      "verify": false,
+      "off_list": null
+    }
+  ],
+  "watch": [
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "source": "Simon Willison",
+      "note": "A preview video shows an assistant exploring SQLite data and annotating a chart; useful as a low-risk prototype, but the post does not describe production security or governance controls."
+    },
+    {
+      "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+      "source": "Bloomberg Technology",
+      "note": "Bloomberg reports FBI observations of AI-assisted intrusion stages against critical infrastructure, government and law enforcement since at least October; the accessible account gives little detail for changing specific controls."
+    }
+  ],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]
+  },
+  "candidates_seen": 33
+}

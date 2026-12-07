@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:43:01+00:00",
+  "lead": "Quiet day: the useful decisions concern where inference runs and how to measure whether an AI system is addressing the real constraint. Microsoft says Foundry Local is generally available on Azure Local, while its agent service and guardrails remain in preview; that changes the on-premises comparison only if you already need Azure Local’s customer-controlled infrastructure. A systems-engineering essay offers a practical diagnostic: distinguish intelligence, efficiency, context and throughput limits before spending on a larger model or more agents. For your reviews, map the actual bottleneck and hosting boundary first, then test for a concrete task outcome and cost per successful task.",
+  "items": [
+    {
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite",
+      "also": ["https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886"],
+      "source": "InfoQ — Architecture & Design",
+      "tier": 2,
+      "published": "2026-12-06T05:30:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 83,
+      "summary": "Microsoft says Foundry Local is generally available on Azure Local for local inference in connected and disconnected environments, with agentic retrieval including local ingestion, indexing, search and an MCP server. The agent service and guardrails are in preview; Microsoft names no pricing or regional availability in the announcement, and NVIDIA HGX B300 support is announced without a delivery date.",
+      "so_what": "Trial this only if Azure Local is already in your hosting shortlist; benchmark its local data and disconnected-operation boundary against a vendor-neutral vLLM/open-model stack, and keep preview agent services out of production dependencies.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys",
+      "also": [],
+      "source": "Latent Space",
+      "tier": 2,
+      "published": "2026-12-06T21:52:58+00:00",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 80,
+      "summary": "The essay proposes diagnosing AI engineering constraints across intelligence, efficiency, context and throughput, then applying the Theory of Constraints sequence: identify the bottleneck, exploit it, subordinate other work, elevate it and repeat. It also argues that information flows, feedback and organisational rules can matter more than model-level tuning, and discusses how AI-generated work-in-progress can increase cycle time when review or integration is already constrained.",
+      "so_what": "Adopt the constraint-first review as a diagnostic, then benchmark the proposed intervention against the existing workflow on delivered outcomes, cycle time and cost rather than assuming a model or agent upgrade is the answer.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+      "also": [],
+      "source": "Bloomberg Technology",
+      "tier": 2,
+      "published": "2026-12-06T20:32:02+00:00",
+      "track": "security",
+      "decision": "security",
+      "signal": 68,
+      "summary": "Bloomberg, citing Reuters and unnamed people familiar with the matter, reports that the US National Security Agency is weighing restrictions on AI-powered cryptography research. The reported options include security clearances for sensitive work, mandatory review of significant AI-assisted code-breaking findings and limits on commercial users’ ability to uncover cryptographic flaws; no proposal, timetable or official agency statement is provided in the accessible report.",
+      "so_what": "Treat this as an uncertain policy signal rather than a current control requirement, and monitor whether any formal rule changes the governance or disclosure obligations for AI security research in your organisation.",
+      "verify": true,
+      "off_list": null
+    }
+  ],
+  "watch": [
+    {
+      "title": "How Could AI Be Regulated? A Guide to Kill Switches, Safety Testing and More",
+      "url": "https://www.bloomberg.com/news/features/2026-12-06/how-could-ai-be-regulated-a-guide-to-kill-switches-safety-testing-and-more",
+      "source": "Bloomberg Technology",
+      "note": "The article surveys proposals ranging from incident reporting to bans on advanced systems, but reports no consensus or specific enacted requirement to change an enterprise control today."
+    }
+  ],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]
+  },
+  "candidates_seen": 37
+}

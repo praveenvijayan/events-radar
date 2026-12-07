@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T02:00:17.220958+00:00",
+ "themes": [
+  {
+   "title": "NSA weighs curbs on AI crypto work; labs push back",
+   "signal": 100,
+   "summary": "US national-security bodies are reportedly mulling restrictions on AI-powered cryptography research by frontier labs, while Anthropic and OpenAI issued joint statements on recent crypto advances and post-quantum transition. Axios frames it as the NSA's quiet campaign to slow AI; the scramble already triggered a roughly $200B crypto selloff on rumor.",
+   "angle": "Encryption is now a C-suite governance and enterprise-architecture issue, not just a lab concern.",
+   "items": [
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic",
+     "time": "",
+     "note": "Anthropic and OpenAI jointly address AI-driven crypto advances."
+    },
+    {
+     "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+     "source": "Bloomberg",
+     "time": "20:32",
+     "note": "Reuters-sourced report of broad restrictions being weighed."
+    },
+    {
+     "title": "Exclusive: The NSA's secret scramble to slow down AI",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+     "source": "Axios AI+",
+     "time": "14:10",
+     "note": "Axios says friction has brewed privately since summer between administration and labs."
+    },
+    {
+     "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+     "source": "Axios AI+",
+     "time": "14:00",
+     "note": "Rumor-driven selling erased ~$200B in crypto market value."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic",
+     "time": "",
+     "note": "Labs align on moving public-key infrastructure toward post-quantum."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic's IPO closes, bundled with a model wave",
+   "signal": 88,
+   "summary": "Anthropic priced and closed its initial public offering with full exercise of the underwriters' option, marking the frontier's flagship listed-liquidity event. It was matched by a broad release train: Opus 5.5 (claimed 40% cheaper to run than Opus 5), Haiku 5.5 small model, and Fable/Mythos 5.2 for technical work.",
+   "angle": "First major frontier MLP liquidity event — a read-through for private AI valuations and an inference-pricing signal.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic",
+     "time": "",
+     "note": "IPO closed incl. full exercise of underwriters' option; private placement closed."
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic",
+     "time": "",
+     "note": "Class A common stock priced in the IPO."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic",
+     "time": "",
+     "note": "Flagship leads in agentic coding; billed 40% cheaper to run than Opus 5."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic",
+     "time": "",
+     "note": "Fastest, most capable small model aimed at high-volume subagents and browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic",
+     "time": "",
+     "note": "New bar claimed for coding, finance, and the sciences."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia's Huang crisis deepens despite DOJ relief",
+   "signal": 70,
+   "summary": "The DOJ says it has no evidence Huang or Nvidia committed any crime, yet Nvidia's leadership crisis continues to widen as questions mount. Separately, SK Hynix and TSMC are moving to reduce a dependence on Nvidia that approaches a fifth of their revenue, per FT.",
+   "angle": "A governance-and-concentration story that bears on every buyer of Nvidia-based AI infrastructure.",
+   "items": [
+    {
+     "title": "DOJ Says No Evidence Huang, Nvidia Committed Crime",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video",
+     "source": "Bloomberg",
+     "time": "00:53",
+     "note": "AG Todd Blanche says no evidence of crime; bipartisan concerns remain."
+    },
+    {
+     "title": "Nvidia's Huang to Confront More Questions as Scandal Deepens",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
+     "source": "Bloomberg",
+     "time": "23:52",
+     "note": "Crisis has deepened since Huang returned to the helm two weeks ago."
+    },
+    {
+     "title": "Chipmakers seek to reduce dependence on Nvidia",
+     "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+     "source": "FT",
+     "time": "05:00",
+     "note": "SK Hynix and TSMC rely on Nvidia for nearly a fifth of revenue."
+    }
+   ]
+  },
+  {
+   "title": "GCC AI momentum: UAE jobs surge, GITEX opens",
+   "signal": 68,
+   "summary": "AI vacancy postings in the UAE jumped 86% even as overall job ads fell 10%, per Arabian Business. Dubai is hosting GITEX Summit 2026 with 50-plus government entities and DEWA showcasing AI deployments, positioning the emirate at the center of the global AI-leadership race.",
+   "angle": "Regional talent and public-sector demand signal is directly actionable for GCC hiring and vendor strategy.",
+   "items": [
+    {
+     "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
+     "source": "Arabian Business",
+     "time": "06:00",
+     "note": "AI postings +86% vs. overall ads -10% (via GN)."
+    },
+    {
+     "title": "Dubai brings together 50-plus entities at GITEX 2026 to showcase AI-powered government vision",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZi15WjYyR3hGNWQ3STJnb0NteVpaQ0RGZTA1ZUZxdkxydkRyal8xcDV5YzhlUExQYV9XclNIOUJ3YTBicjFoS2ZLeVh5WXJTRzVEWHl4ekFuMURSYmJhZlAtcHJBQ2w0VHNwMmZJT1BhTGxLa3A0NEViOFNMYmdUbFZnaEQ1c2QwNE9PejlKT2RXSWlBT3BhUjUyTG1mUFUtTExsWE9ya29IbkgxN2lGclBOd1ZoOFpnS3JqV2JvZW9ORDhNdnBYVmpWaU9ISTNw0gHgAUFVX3lxTFA4ZHBoRHZBckVkN0tqSDYtcUNZV0pBV3R5V3JoMkVyUDFseGdlQU8zT29oZURPS0pGYXJfQzhHc1ZkbjJFcGtnazVHMHNRN0xySHAyb2dLZEQ5aU1aYWdkR3Jpc2FHREZtaXV3ckMtUGdYWWc4V1BQcW5WNHV3NWkwT1JpWU94RURIQWNzc08ySDZiajN5VF9zSFZvTzRJY29oTmFMNFN2eUhGRDJja3VTNWNpT3FfZ0pNNlNqRFpYY0FqSVllVnd5b3E3Yk1mWlVnVndrRU14Tl9vcTRmaTI3?oc=5",
+     "source": "Gulf News",
+     "time": "15:29",
+     "note": "50-plus entities showcase AI-powered government (via GN)."
+    },
+    {
+     "title": "DEWA to showcase practical applications of latest AI models at GITEX Global",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdmYzMlJtRWE4c09Oc3d6ZDFxNnNMYmU4QTY5ejV2eFhPMVdud04xRERBY3hFcjRMVThWcDRRci1kMnM5NnpHWmlSWUV3bVNOUEt1ekh1MVVVMDdha2dlY1FmdGVGejg5eUhVM3Yza0psdUZGdFhNNW1MQVdfZ1BkLXFtRmJRRUVLZC14RjZ0eGw4Zw?oc=5",
+     "source": "WAM",
+     "time": "09:00",
+     "note": "Dubai utility highlights AI applications (via GN)."
+    },
+    {
+     "title": "Dubai Gears Up for Global AI Summit",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORm44dElmUThqLTM1WFZvVlVNZE54eGc4SkJLT3pBMm9MMXFaR3JaVlhscGZ2Y21XZExQclgzbHRXLUN6RUlGam1ZNVJ4UUJIS1dBYzVtbENHcXg5alVBSjcyeVQ1RkIzVUs4bnZTX3N6ajBhR3pBcUdocG81Y0ttMDVn?oc=5",
+     "source": "News of Bahrain",
+     "time": "20:38",
+     "note": "Regional preview of the Dubai AI gathering (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "US-China chip geopolitics tightens again",
+   "signal": 62,
+   "summary": "Bloomberg Intelligence expects American labs to widen their AI lead over Chinese rivals in 2027 as chip trade curbs compress margins at Alibaba and Moonshot AI. FT separately warns Washington against turning export controls on allies, citing ASML's exposure, while the UK's business secretary rejects mandatory frontier-model testing.",
+   "angle": "Supply-chain and regulatory trajectory directly shape GCC enterprises' GPU sourcing and data-center planning.",
+   "items": [
+    {
+     "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says",
+     "source": "Bloomberg",
+     "time": "21:04",
+     "note": "BI projects US widening lead in 2027 on chip restrictions."
+    },
+    {
+     "title": "America must not turn its chip controls on allies",
+     "url": "https://www.ft.com/content/fc3f06dc-8c0b-472b-af3a-88be949a088c",
+     "source": "FT",
+     "time": "16:00",
+     "note": "Editorial warns of transatlantic rift unless Europe protects ASML."
+    },
+    {
+     "title": "UK business secretary rejects calls to regulate frontier AI models",
+     "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1",
+     "source": "FT",
+     "time": "13:50",
+     "note": "Jonathan Reynolds calls mandated independent pre-release testing counter-productive."
+    },
+    {
+     "title": "My open letter to Congress about AI | Bill Gates",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+     "source": "Gates Notes",
+     "time": "20:39",
+     "note": "Gates makes a direct AI policy appeal to Congress (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Frontier AI financing stress reads through to markets",
+   "signal": 55,
+   "summary": "SoftBank's credit risk hit its highest level since 2009 as slowing revenue growth at OpenAI raised fresh doubts about the investor's AI bet, per Bloomberg. SoftBank also flipped the US arm of data center firm SkyVault AI over alleged ties to Megaspeed. Retail-facing commentary flags AI stocks correcting broadly.",
+   "angle": "Debt-market and capital-allocation signal on the durability of the AI capex supercycle.",
+   "items": [
+    {
+     "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+     "source": "Bloomberg",
+     "time": "01:50",
+     "note": "Credit risk spikes on OpenAI revenue-growth concerns."
+    },
+    {
+     "title": "SoftBank bought the US arm of data center firm SkyVault AI, then sold it over its ties to Megaspeed, reports The Information",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWm5LSEZLbnpUX0Z6ZFRzRGlyZk5CZHJOLVRsUE1pRGZNT2tOeHdUTDdtRTJWUkxJWDl6d3Mwd21yeDNWNXoyVW1xU1JwLWRwNXZZZExNd1BGdlQwdzFnR2pUazJoNmFFaUVNOUI0NmdBbklFcFVEYWdWTFFmQVZhdzlpY0hURjBxZlVPNVAwWXV6bHpwakZsVFpBWmZweElBTThXYWpGQmdlSG00NzNNLUFDdWJJWTNCTHRyUzI0NlJKdWZwQ0Eyb0RzX3lRYWxVVVFfQWQ0WWt6bGJ2ZWoxVC11cHNSV0NJSHl6bw?oc=5",
+     "source": "Dealroom",
+     "time": "08:11",
+     "note": "Nimbus flip tied to Megaspeed links (via GN, per The Information)."
+    },
+    {
+     "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHc5SDhBWEZZcVhGTjFNQzBhd3ZFRThxaG1NcEc4NHFXYUVEMGNqa18za3hHMDM2TXhPVHNTajF2V0tpQWFBUUZvQllrdUhRVjRfTlI2UkllSHE4TG1UYWktcGZfVG5YkZjQ1ZWam9JeTZyRjROS1JDOTVpRnRzNkVvcHJyekdLaU84YWNGeTFqYWNqV0xJYndrUVpsdDEzY1VEeFdFUQ?oc=5",
+     "source": "Nasdaq",
+     "time": "17:58",
+     "note": "Retail guidance amid broad AI equity correction (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Cyber and operational outages hit industry",
+   "signal": 48,
+   "summary": "LG Energy Solution halted production across its global factories after a weekend cyberattack, sending shares lower. Standard Chartered suspended internet and mobile banking across Asia and Africa while upgrading security systems, and FT reports bankers' frustration at relying on Big Tech for their own AI-era cyber defense.",
+   "angle": "AI-era operational resilience is becoming a board agenda item across industrial and financial sectors.",
+   "items": [
+    {
+     "title": "LG Energy Halts Global Production After Cyberattack; Shares Drop",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
+     "source": "Bloomberg",
+     "time": "01:27",
+     "note": "Global production suspended after weekend cyberattack."
+    },
+    {
+     "title": "StanChart suffers digital outage while upgrading security systems",
+     "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+     "source": "FT",
+     "time": "15:39",
+     "note": "Bank suspended internet and mobile banking in Asia and Africa."
+    },
+    {
+     "title": "'Buying a fire extinguisher from the arsonists': Bankers fume about Big Tech's AI risk",
+     "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+     "source": "FT",
+     "time": "05:00",
+     "note": "Unease over cost and dependency of Big Tech cyber defense."
+    }
+   ]
+  },
+  {
+   "title": "Google and DeepMind keep pressure on rivals",
+   "signal": 42,
+   "summary": "The Information reports Google's new models are powering its return as a serious rival to Anthropic and OpenAI, while DeepMind published thousands of Gemini 4 Lean-verified versions of math papers. Together they underscore the intensifying frontier competition in code and reasoning.",
+   "angle": "Model-pricing and capability trajectory matters for enterprise procurement choices.",
+   "items": [
+    {
+     "title": "Google's New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5",
+     "source": "The Information",
+     "time": "19:00",
+     "note": "Google returned to frontier-race contention (via GN)."
+    },
+    {
+     "title": "Google DeepMind posts thousands of Gemini 4 Lean versions of math papers",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGYyUnZLMkxSdnJOc3BTb0t4SVZKRWRMUi1aRWwzMU9wbVJpWHgyR2xJSjQ5WDZVT2hIeklvOU1KSDJrT0JNTUEtc0NGN1NrZlJtVC1zYldyaXZaTjBSTHVhRHdNMW1janBuY2V1V0U4WDNKUWxLQVI5MGNvc1FkY19ZdTl1VkNzN3ZhQzJId0FqZVNMaVBBYg?oc=5",
+     "source": "MLQ.ai",
+     "time": "09:27",
+     "note": "DeepMind released Gemini 4 Lean-verified math-paper versions (via GN)."
+    }
+   ]
+  }
+ ]
+}

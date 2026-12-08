@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T02:00:51.474562+00:00",
+ "themes": [
+  {
+   "title": "AI vs encryption becomes a board-level risk",
+   "signal": 100,
+   "summary": "Frontier labs, NATO, the NSA and business press all converged on one storyline: AI and quantum advances are compressing the timeline for breaking encryption. Anthropic and OpenAI issued paired joint statements, NATO chief Rutte warned secrets could fall sooner than feared, and US companies are panicking about exposure.",
+   "angle": "Move cryptography from IT plumbing to board agenda: audit dependencies, model a break scenario for data and payments, budget for post-quantum migration.",
+   "items": [
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "The two frontier labs issued a rare joint statement on cryptography advances."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Companion call for accelerated migration to post-quantum standards."
+    },
+    {
+     "title": "AI encryption warnings prompt 'panic and confusion' in corporate America",
+     "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "Companies racing to assess vulnerability to AI-amplified hacking."
+    },
+    {
+     "title": "AI could break Nato's encryption sooner than feared, chief warns",
+     "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "Mark Rutte says alliance takes threat to military secrets extremely seriously."
+    },
+    {
+     "title": "AI Quantum Computing Discoveries Presents Threats to World's Secrets",
+     "url": "https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "Spies and bankers rushing to shore up encryption as timelines speed up."
+    },
+    {
+     "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0RPQ2h4TTVvUzEteVpHLWN6bk9NMzA3SVBGYXV3TjY4cXl5NUszVWMxT3ltWkxQaWM2Nzk2NG1EUVJBMmdNQmNyb2VQOGlQeG1zN0dPWGRIb2UyMV9sM1B0cnlnZUt6dFBWZG9admNveGE3TGdmWG9OdDVWeEJyU25MbUZnOEFSYzh6SkdUaFBuZG5uY3FoVm9KVzB2cm43ZXc?oc=5",
+     "source": "The Information",
+     "time": "",
+     "note": "NSA weighing limits on AI-powered crypto research, per The Information.",
+     "via_gn": true
+    },
+    {
+     "title": "NSA reportedly slows AI encryption research as labs rush to upgrade",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aT05kc2NYSk53MmttTjFEaTZ5MVF5dFZVT25oMW4wOHRfTnplbW9UWnR1SktFNDZaUW84M2RQV0Y1eGhtS3ZweGNjY295OFR1dEt3OGoyMUs2aHRsY2phT01RakdtcmlfWUl5aTQxWnZaS28x?oc=5",
+     "source": "The Rundown AI",
+     "time": "",
+     "note": "Newsletter roundup of labs rushing to upgrade while NSA brakes.",
+     "via_gn": true
+    }
+   ]
+  },
+  {
+   "title": "Nvidia under fire: compliance, delays, selloff",
+   "signal": 90,
+   "summary": "Nvidia's general counsel told lawmakers he was not ultimately responsible for export-control vetting, the company blocked some Super Micro deals over smuggled-chip concerns, and a delayed quarterly report knocked shares 6% as the AI selloff deepened.",
+   "angle": "Export control is now a GC/board problem for Nvidia and every enterprise buying its silicon.",
+   "items": [
+    {
+     "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+     "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "Tim Teter points to sales team for compliance with US export controls."
+    },
+    {
+     "title": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "Testimony reveals blocked server deals on end-user concerns."
+    },
+    {
+     "title": "Nvidia shares fall 6% after delay to quarterly report",
+     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "Chipmaker's decline puts pressure on US tech stocks."
+    },
+    {
+     "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "2020 Mellanox approval included promise not to move resources to US."
+    },
+    {
+     "title": "Tech Stocks Slide as AI Selloff Deepens",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-close-12-7-2026-video",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "Wall Street close with AI-related tech weakness in focus."
+    }
+   ]
+  },
+  {
+   "title": "GITEX week: UAE presses its $42tn AI bet",
+   "signal": 88,
+   "summary": "GITEX Global 2026 opened in Dubai with Minister Al Olama framing a $42 trillion AI infrastructure opportunity. Deals and announcements rolled out: Emaar-Alibaba Cloud agentic AI partnership, Core42's sovereign Compass One platform, and G42 noting AI deployment will demand more data centers.",
+   "angle": "Dubai is converting its trade-show into state-led AI industrial policy.",
+   "items": [
+    {
+     "title": "UAE Minister Al Olama opens GITEX Global 2026 in Dubai as UAE eyes $42 trillion AI infrastructure opportunity",
+     "url": "https://economymiddleeast.com/news/uae-minister-al-olama-opens-gitex-global-2026-in-dubai-as-uae-eyes-42-trillion-ai-infrastructure-opportunity/?utm_source=rss&utm_medium=rss&utm_campaign=uae-minister-al-olama-opens-gitex-global-2026-in-dubai-as-uae-eyes-42-trillion-ai-infrastructure-opportunity",
+     "source": "Economy Middle East",
+     "time": "",
+     "note": "Al Olama opens summit citing a $42 trillion global AI infrastructure opportunity."
+    },
+    {
+     "title": "Emaar, Alibaba Cloud partner at GITEX Global 2026 to accelerate agentic AI adoption",
+     "url": "https://economymiddleeast.com/news/emaar-alibaba-cloud-partner-at-gitex-global-2026-to-accelerate-agentic-ai-adoption-cloud-integration-and-workplace-transformation/?utm_source=rss&utm_medium=rss&utm_campaign=emaar-alibaba-cloud-partner-at-gitex-global-2026-to-accelerate-agentic-ai-adoption-cloud-integration-and-workplace-transformation",
+     "source": "Economy Middle East",
+     "time": "",
+     "note": "Multiyear strategic agreement for productivity and digital modernization."
+    },
+    {
+     "title": "Core42 unveils Compass One, folding AI into a single sovereign intelligence platform",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOW00OGk1RlNuUDA2NkR1ajJnZHlYdGE0SDJCTHVOUGJNNXpHZlp2OFdZd1oteGNoTXRPZHY1aHh2bFVhdVJyUXRrMWpsTEJ3dk10Z05vRW5sZFhXeF9HdTdDWGg1eVVfWl9xTkpCQjJaVVZnTk43V2dMVkJCbWVNZ0xFemNQRXVrTVhTSWZUcnlMWFd3XzBCY2NoSnZ3anhEVjJLbmpTQkZhVTlCanlMclo5eUdleFlIbzRXbUlpNFgtTmRMbFJVemh6em90b3NFSG41UkIwVGVoZjRNcmc?oc=5",
+     "source": "Zawya",
+     "time": "",
+     "note": "G42 unit previews sovereign AI platform at Gitex Global.",
+     "via_gn": true
+    },
+    {
+     "title": "G42 CEO says AI deployment will require more data centers",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qQ014MWVCZFQzMU9YeDNjU2U3UHJ4SkhKQk9seDZENHJLVnE0MWhHUnF4bmZxMXlBQWR1eUhhZm5icmp0LTctcnM5Ni1DVFdXTnFxaGxTbDYzNXVPY0hnYk13RW1oVEwwOG41aHBsYkN5OUdPS0h6LVd30gGOAUFVX3lxTE9ydDNzWWxtU3ZBcWtXSUNTYmtBNUQ1SktjUUtSa1JydXB1RkFmX2xVb0hwLU5TY1ZUSTg3Z05lS2I0ejhoRnkxT2ZhcEFXR0w0RGlCVDJIZm9qeVJ3SnB1U1ZFOF9Xc2pONGZxUXZlWTlHRDlNU2FHdXVBWUdDWHRWcGRhWUR0WnNyeVZNMlE?oc=5",
+     "source": "Chosunbiz",
+     "time": "",
+     "note": "Peng Xiao ties AI deployment to infrastructure buildout.",
+     "via_gn": true
+    },
+    {
+     "title": "Tech leaders forecast AI investment growth and warn of risks at Dubai summit",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JaWRTY3RiRHRqWk0zRDdSLTZ2Q2cxTmpjRVJWQnZhd0YtWllUQWpCemVsMUpjaWNaRzQyY3dtSDFKMHlPSURwY2hXYmo1M1lncFVrLWVuWUt5N1hJSHBVVlVqTE9rUkotRVVCWXJjcHFrOEhadklUejVn0gGOAUFVX3lxTFAtNVhJU2FQaXBmeEI3bVBiZUFSWEN1bGZ5V2JGNnVuc3BBZG1URzNKNWw4R01qdHhmQXZNdmNROWttTFMyRW9pSV9RdVFUbEljNEdrUGxzNjVqazQwalZLb1RIY2l1WlFjMkxKWlRaZURfUmlXUjJKeEVJNTFWT1lUekN2dVY2OHhteDN6ZkE?oc=5",
+     "source": "Chosunbiz",
+     "time": "",
+     "note": "Dubai summit attendees bullish on investment, wary of risk.",
+     "via_gn": true
+    },
+    {
+     "title": "Gitex Dubai: AI moves from experimentation to real-world government services",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcExkODhnOWhvZmtIbFVudVNMZjNLaTVENzFaU29RX2FWSUZPZ3R2RTBvQVNkZmVGWjRoN0lhLUhKTS13b2U4T3ZIU25vUlptam5ma1c1RE5SQ3cwUlY4bExlOFZiLXBFTHktMjd3YVZTdU9GOXc2a1ZrbDk4ODMtU3I0NHRCR09vMFRpSDFTQ25SUFdmTzBrcDRMNVpKU2p6c2JiRkREamQ4MWNJMlRRcEczR04tQmhKd0xEeXlB?oc=5",
+     "source": "Computer Weekly",
+     "time": "",
+     "note": "Government-services AI adoption highlighted at Gitex.",
+     "via_gn": true
+    }
+   ]
+  },
+  {
+   "title": "Agentic AI reaches finance and commerce",
+   "signal": 80,
+   "summary": "Agents moved deeper into money: JPMorgan is in talks to let personal agents initiate card payments, private-capital software Capsa launched 'Juniors' agents for dealflow and due diligence, and Clerent launched a governed AI platform in DIFC for UAE wealth managers.",
+   "angle": "The agentic layer is heading for rails that move money — governance will decide who wins.",
+   "items": [
+    {
+     "title": "JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQandxQVRmMFBZNnJMZW1KMjVqREt4YlBLdnpOTjVPa0x6eW5nQ2IyOUE0ZHNQMmhBbTNHeUVmbjlRNmZ5ZVpVZXE0Ym9JaVNYSmlxdDFEQlJkRGwyRnRrVV85Sld2bE5FVTNyN2ZERk9vbktUOVQ4RGFsTC0tOXVWcTAzSTdMWHdqSlNuZFF3UWJaV3JsT3NSeHNsQ2tGeVg4bWtkbEZ3?oc=5",
+     "source": "The Information",
+     "time": "",
+     "note": "Bank exploring agent-initiated card payments with AI firms.",
+     "via_gn": true
+    },
+    {
+     "title": "Capsa Launches 'Juniors' AI Agents to Automate Private Capital Dealflow and Due Diligence",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmZUOWxUNGpLZnNtc2dBNnBELUNjaU1kRzFnNXRWQ3g4WVo4Vm9HVGhiaklsU2dLVXRScjJNYnJMVjJhVGpBbzFDSDNFd01JTFBHZTVKQm5RR0Q4ckhJZzRwSkdxNzdmVUNMZkFDN1FmdkVRSmdRNFhkYkZrd0RFNVpOOWpGQ2JHUUxkS3lTd2stMlN6ZnJmeWtab0pNaXNuczVsczY2cWdFdjBLRVhBQVl1Zw?oc=5",
+     "source": "FF News",
+     "time": "",
+     "note": "AI agents aimed at automating private-capital workflows.",
+     "via_gn": true
+    },
+    {
+     "title": "Clerent Launches Governed AI Platform in DIFC for UAE Wealth Managers",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMm5kdUdOb0FxVllsM1hid1lVZFJ0N192a1dFc0lyTkRucFp0M2NGMnMweDA1ZkxrdDZXeWt5Nl80SVpVRkFCZFBOcTBDWHdjSzNBcjhBQnctYWc4eHlzVnFXbUtkMkdRNk1XYXNOdUZoWmRia013X3JyY21id2NOM0VWN0NqbkpPQ0tVWmJsN2dtWE5IWm9sTjEwWUVqX1d5?oc=5",
+     "source": "FF News",
+     "time": "",
+     "note": "Former Barclays banker's governed-AI play targets UAE wealth managers.",
+     "via_gn": true
+    }
+   ]
+  },
+  {
+   "title": "G42 warns of an AI-driven incident 'a matter of time'",
+   "signal": 75,
+   "summary": "G42 CEO Peng Xiao argued at GITEX that global AI rules will arrive too late to stop a major cybersecurity or biotech incident, saying one is a matter of time and could land in 2027.",
+   "angle": "Regional tech leaders are openly front-running global regulators on AI risk.",
+   "items": [
+    {
+     "title": "GITEX 2026: G42 CEO warns AI risks could trigger global cyber, biotech incidents in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMXdScmdUbjNRNzBuR093R0EtMk5qZWtjaHFHZ1lUQndSZUU1NDR5c0d6RlpmUWlNTWUtU0VaZ2Q5allUeGlxeXJGcnVFRVpCT1dNTHNSTWRTV1h0SXNyUThSRHpJN29SSWU3QUxQRE5NenUzVnVFQWV6NC1FZlk2OVl5MXpBMl9fYmlsVFNoNDhoTFBjblg5SEEwdzRxdFZLbnNzVFQ5WllGVmlJLVhOVUl1YzZNeDdKcEJuY3RER1hvRFRia3B5bdIB2wFBVV95cUxONFdVa1JCUWcxV2M4ZXg2aHdlM3d2YnN5UHBOWVpvQkN6bGhHa3hfdVh1elg0RXRXbXpjUjItSDZLX0lJQ0FaRGthTnFmaWhnV0ZYMW9oVGxjZHZydjJ3T2g3N3Uxd1NSMFljTU9PQzdIeXNRbjZRQTZIang3MmVsaHdoSFB4S3JfelZRS2NXa3U1VGJoUjI1WmZYam5GUzBpNjVPcUZFVkVxY1prRlF3ZVU4WGpFTmNIRTdGZGxjOFg4dVdSWU5tUWFIN2JKTXFYMkd4SG5rd0UwWU0?oc=5",
+     "source": "Gulf News",
+     "time": "",
+     "note": "Peng Xiao's timeline warning at GITEX.",
+     "via_gn": true
+    },
+    {
+     "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU09uS1BsSTk5Y2tHYmhycVZQZ0t0d2M0RDZlSXBhMUk3VmVEdzN4QmdBTWxCeWJ3OTZSTHJmSjlQeWN4cU1wZTN6aUxTNGpiZ0h1Z09TN2dVcHNHb3VaRU1tNmFxV2tZZ0sxRk84SUV1THNQTDh1TVFmZkJkQjA1VUo4YnNuUWNmM0tiellZMnJDdF9JdjhqLTBTRkpHa3dXZWd3Y1BlU1BDcHN4VlBjdDRHcU5YakFCNzhGbTJTWnpfeDAxaC1BUl9SVzZfc2dv?oc=5",
+     "source": "The Decoder",
+     "time": "",
+     "note": "Rules lag as incident risk builds, per the Abu Dhabi firm's CEO.",
+     "via_gn": true
+    },
+    {
+     "title": "G42 CEO Warns of AI Cyber or Biotech Incident (Dec 2026)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmdGYWRZQjNLdm00RHl3X0xSSmFDRWxmbmx4eWFtOERmMlBRaTl4Q1BzajNGSG51UXFhYVhpUkdIUFlhT0ExcmtjbXBVUWs3Z29lb1ktRTdzN0lrMHZ1MkJVc3VkdnJ4enZVMXVLZGNfOEJ2UkRFSWxicEdLb1QtV19wejhVbGluYXJFN2VFRld3cjBxTFlPYVZ3SkVLaFprVG1DaGhlbHFFTkpfVmRTUndR?oc=5",
+     "source": "explainx.ai",
+     "time": "",
+     "note": "Third outlet echoing Peng Xiao's GITEX warning.",
+     "via_gn": true
+    }
+   ]
+  },
+  {
+   "title": "White-collar jobs: the 2027 disruption warning",
+   "signal": 72,
+   "summary": "A Google DeepMind director warned AI could drive widespread white-collar layoffs in 2027, while Gulf-specific data shows AI jobs growing as administrative roles decline in Saudi Arabia and the UAE — a split GCC labor market.",
+   "angle": "The Gulf's talent question is not 'if' AI replaces work but who gets reskilled first.",
+   "items": [
+    {
+     "title": "Google DeepMind director warns AI may lead to widespread layoffs in 2027",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ1lhTGlFeGg5U0c5b0lCNzJkVzE1ZlowdmF0TWdhUERaS3JncnVqUFZKWEZkWVVFZlkzdTdpbW5RS2xQYWdKUThlMDdGNHl1Z2dSd2FaWndQejZMdm5VX1RDVEo3Z0lHQnpPQk1sZnRtZ0k2S0h3eG5BRHNHNGY1d1hINGFlQVp2ZGZINmhSWnd1QnpoTkxmS0VsbDNNV1IxYTBDQk1FRGtJUXF0UUR4NHhncElyWnJSdU5SeUxVZmMwY25yUm53SFQ5MXNSSVpPS1N0c2Z30gHbAUFVX3lxTE93MnpSTWllaHJDWVFEdnkybVFlaFl6SG9iVWdMRWlKTjZaV0tIdFFEOFBOSXRyUEFuamo5WlVxYTJ5ZjJfZk9SZFQtaG5oVnI0OThXeVZBUXB2dDl3bDV6ZDg5elZqQ0t4NDdVNmFZQU1zdkpPVW1SVFdBbUN3X1U2OGptWHNoeFBZeEtIeFdJZHN6OFV4c19zWFNoWHpSVkJ3NXpDNWd1ZFQyUXhGU1BRQXBUTGtRYk1PNzYtb084R3p6bUszcUk5X3c2c0NMZEtiNEJBUExaOFhrZw?oc=5",
+     "source": "India Today",
+     "time": "",
+     "note": "Same warning also carried by TechGig per items.json.",
+     "via_gn": true
+    },
+    {
+     "title": "AI jobs grow while administrative roles decline in Saudi Arabia and the UAE",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5sUjVEMy1KYW54dFJvaGMzYVdGU2swVWloaGUtTzQ2dF9aZE5pbnYzc3NkQnJxeU1pdTdvYVNNaw?oc=5",
+     "source": "jawlah.co",
+     "time": "",
+     "note": "Gulf-specific labor-market split documented in new data.",
+     "via_gn": true
+    },
+    {
+     "title": "As AI takes over more work, what will make GCC talent indispensable?",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1hZUHAtTWtyZzBiUjJIV2tLUDlZQjVFNHlJRURnU0lWQ0g4ZFp3dGlycWtjaHhtSV9DN0ZfYXZybkVoeWhwZFNkMk84V2JvSzVVRE55UG56R2YtR2xrNXFkcVF0dUZJb0xTSl9CS29nTTlVSkpIWGd4LUVrQi12aFdnTGZaTmlsRENxRFdGSDlibnAwWG5HRlhNWkQtT1ZLUGNXVFRUYWRhb1Vka2E5Y3lkUEtEZjVuQ0tId2EwSUJPamUwZDdsWFJB?oc=5",
+     "source": "People Matters - HR News",
+     "time": "",
+     "note": "HR-press debate on indispensable GCC skills in an AI economy.",
+     "via_gn": true
+    }
+   ]
+  },
+  {
+   "title": "DeepMind opens science: 28,000 papers and CellGemma",
+   "signal": 70,
+   "summary": "Google DeepMind open-sourced formalized code for nearly 28,000 papers and flagged 1,109 with key conclusions AI has deemed disproven, and separately released CellGemma, a small model predicting cell drug response.",
+   "angle": "Open-sourced verification turns literature review itself into an AI-native workflow.",
+   "items": [
+    {
+     "title": "Google DeepMind Open-Sources Formalized Code for Nearly 28,000 Papers; AI Flags 1,109 as Having \"Key Conclusions Disproven\"",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RWE1SYjI0ZWxLWWdMQk9EVFRZMUFpMEYyUHNGNHhnOHY3VmpOMWlzbTl5OHdVYTRSWGNuOVlKYnZQTDFwUE15TGYtblJtcFVUcmk4VTMxM05nNFlkZTl1dXVYZ09PTnV5VUEyQ1MtQmtRNWh0WUE?oc=5",
+     "source": "BigGo Finance",
+     "time": "",
+     "note": "28k papers formalized; 1,109 flagged as key-conclusion disproven.",
+     "via_gn": true
+    },
+    {
+     "title": "DeepMind turned 28,000 papers into code",
+     "url": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Newsletter framing of the formalization release.",
+     "via_gn": false
+    },
+    {
+     "title": "Google DeepMind open-sources CellGemma, a small AI model that predicts how cells respond to drugs",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVXJEYl84WU94NmlCQzlhRUJIZHZpRkpKdmJIZWc1V0lTWlEweTIwQVc2cFh3Uk5uWURYT2xnQ0hvT0QzMWJLMEVYY2ZwcUxwbkJBMkJhOTdVc3lDYlFEQjVGQ2ktckNLa2JfWG41dmZTTi01UzU5dklDRDR1STFWS08ycFJUc0hnajhCSElHZnFPRU0?oc=5",
+     "source": "CEO Economy",
+     "time": "",
+     "note": "Small open model aimed at drug-response prediction.",
+     "via_gn": true
+    }
+   ]
+  },
+  {
+   "title": "GCC capital and enterprise AI moves",
+   "signal": 65,
+   "summary": "MENA startup funding rebounded to $681m across 55 deals in November (deal volume up 72%), ADGM extended its regional lead on strong Q3 growth, PIF launched a $13.3bn global ports and logistics company, and Workday expanded in Saudi Arabia for enterprise AI adoption.",
+   "angle": "State capital and enterprise software vendors are both scaling AI-adjacent footprints in the Gulf.",
+   "items": [
+    {
+     "title": "MENA startup funding surges to $681 million in November 2026 as deal volume rises 72 percent",
+     "url": "https://economymiddleeast.com/news/mena-startup-funding-surges-to-681-million-november-2026-deal-volume-rises-72-percent/?utm_source=rss&utm_medium=rss&utm_campaign=mena-startup-funding-surges-to-681-million-november-2026-deal-volume-rises-72-percent",
+     "source": "Economy Middle East",
+     "time": "",
+     "note": "$681.1m raised via 55 deals, ~17x October's $40m.",
+     "via_gn": false
+    },
+    {
+     "title": "[PRNewswire] ADGM Extends Regional Lead on Strong Q3 Growth",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IdnlXUVJtZzhqR1RFT3I2cDR6ejBiME9XenhXWkxmRTBYTlRKN1RoaG9SdVBjQUhYYkVFeEVlU2M2Z1l6M0xmRFBJdUgtcGRTZUdvTjVXVXdmTXBYdm5YSzRpWkxqYzNpb01QcGJqazgzOXd2REFMYWJGZjJNdFE?oc=5",
+     "source": "Yonhap News Agency",
+     "time": "",
+     "note": "ADGM press release on Q3 momentum ahead of Abu Dhabi Finance Week.",
+     "via_gn": true
+    },
+    {
+     "title": "Saudi PIF launches global ports and logistics company targeting $13.2bn in investments",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVFlmMTJWZ19hVjBSYVluWExRS0JYbldfME51MzJyTnhtdy1rdm45UlhaTHZlTEg3c3RXN0ZxVzlhd21EUmhpM3NMWERYMkVWRXJ2d1JidkZDN3g4OUZ6Y3JjZHZKYjItM3p6TWJUTDJBNlN6S2liR0ZoVldGZEE0TFpWX1hzeVd0Nlo4alR0T2JpUzhZWWNRZmxXd0NZVU9YYzJIeWVkR3UxUzNxbzh0SjRzVlBhYXA5WVQwUEZ0NjZEb2FlZjV4UlNYYTQ3eGJubUE?oc=5",
+     "source": "Arabian Business",
+     "time": "",
+     "note": "Economy Middle East adds $6.7bn GDP-contribution target.",
+     "via_gn": true
+    },
+    {
+     "title": "Workday expands in Saudi Arabia, appoints Feras Nagadi to lead next phase of growth and enterprise AI adoption",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQY2Q1N2RodlZnODJzT284TWpEWDM2alcyWEdORDBocG5RcGJjazJ0UU5CaHFLNXhheUlYdTVObkhVeUptWmRyTnBQRjd1c19sS0g5bkpNUkhGMlJOSElSZ1dLMjF2VF9NbHh6R21iOEN5Y09WSF9nMV8xXzhIWVdUNS1fdGwxMjdsT0p0ZVk1RGo1ZUxaYk9xYzlDZ1ZuNXJYd0UwWkZyVzlVS1hJclVBcWprMU43YnV5aVRfUk5ZVXd1Qk5OaTdhZThNWmdiY2FtRU5lVV9VaS1pTjd2VGcyblBkU0M3NjFBeFg5V3dOaUJUQzItQmtVVmlPVzY5MVc4?oc=5",
+     "source": "Zawya",
+     "time": "",
+     "note": "Enterprise-AI push into Saudi led by new country manager.",
+     "via_gn": true
+    }
+   ]
+  }
+ ]
+}

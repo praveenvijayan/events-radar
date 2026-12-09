@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T02:00:22.467829+00:00",
+ "themes": [
+  {
+   "title": "UAE enacts AI law, targets 50% agentic government",
+   "signal": 85,
+   "summary": "The UAE issued a Federal Decree-Law governing AI use by federal entities, alongside an explicit target of moving half of federal government operations onto agentic AI. Public-facing tools like Mira Lab and AI runs in courts and government services show the shift is operational, not just legislative.",
+   "angle": "The clearest sovereign commitment yet to agentic AI as a state operating model - a blueprint for GCC peers.",
+   "items": [
+    {
+     "title": "UAE issues new AI law as it targets transition of 50 percent of government operations to agentic AI",
+     "url": "https://economymiddleeast.com/news/uae-issues-new-ai-law-as-it-targets-transition-of-50-percent-of-government-operations-to-agentic-ai/?utm_source=rss&utm_medium=rss&utm_campaign=uae-issues-new-ai-law-as-it-targets-transition-of-50-percent-of-government-operations-to-agentic-ai",
+     "source": "Economy Middle East",
+     "time": "",
+     "note": "Decree-Law targets moving 50% of federal government operations to agentic AI."
+    },
+    {
+     "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities - www.wam.ae",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
+     "source": "www.wam.ae",
+     "time": "",
+     "note": "Federal Decree-Law issued regulating AI systems used by UAE federal entities (WAM)."
+    },
+    {
+     "title": "UAE issues new rules for AI use in federal government - The National",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXZaeV9CY2xnaUw2VEZqdWM4LWJPSzdseEhFMm92U2Vxek1YQ3lqUUhpemZNNUhYY1JrSnYyb1phelV4YmxiaDllY1A1VEtuYWdMYzBybzNXTmJfLVNuS28xVVFlV1EtNjFhRUZhTXFLVjhXMDd5NlJDX3BzbkZ1bzlQNU1vaGhFa2UtRnkyekxSRE4xdzBrZHBKVWMyRXZrWkN6TW8xWmpFQQ?oc=5",
+     "source": "The National",
+     "time": "",
+     "note": "New rules cover how federal agencies may use AI (The National)."
+    },
+    {
+     "title": "GITEX GLOBAL 2026: UAE launches Mira Lab, invites public to help shape AI-powered government services",
+     "url": "https://economymiddleeast.com/news/gitex-global-2026-uae-launches-mira-lab-invites-public-to-help-shape-ai-powered-government-services/?utm_source=rss&utm_medium=rss&utm_campaign=gitex-global-2026-uae-launches-mira-lab-invites-public-to-help-shape-ai-powered-government-services",
+     "source": "Economy Middle East",
+     "time": "",
+     "note": "Mira Lab invites the public to help shape AI-powered UAE government services at GITEX."
+    },
+    {
+     "title": "UAE joins global effort to standardise AI-powered cybersecurity - AI News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON1NjQUVBa3BGQ3N0by1XeVJiNnI5LXByUTlaNVlIYkVvMEVqUVJ6cE02emxzTXhGY2txYWM4djBkTk9weGtlUzdFQTlIRWxIR3pnbDhtekgtSmxCWWJUNFlLN2g4emZuYW9kNDJySlZHUjBkTFhINHR5WE15RWdsa29pSHlRZ3ZUMi1nU0JCQUhJQQ?oc=5",
+     "source": "AI News",
+     "time": "",
+     "note": "UAE joined a global initiative to standardise AI-powered cybersecurity."
+    },
+    {
+     "title": "UAE is ‘one of the central players’ in global AI race, says OpenAI executive George Osborne - Magzter",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRGdyUWl4enp6MHFhckM4aW9WU1NGa01hQ1NnaUlldXB1S0tWeXhPTXFlZlFkS1RIYXBpVXlvZVg1d3l3SVRLWFV1VW05UWZJaVA2WUlEeF95N2E3b3dMWU12QVRaejBLbzBXbjEtSU5jYkRoNjZPZi05T1kzVnk0R3ZtdDFTeERLT2ZVYm1uanhsd2pLLUNVM2J3c19JUUlucW9wMWExUGljbkxUUUw5NllNVHBDNVlzUE53M3huQnhSTDBTYm1tU2VFU0F0aVJ6YzlteVZfblV5eXFT?oc=5",
+     "source": "Magzter",
+     "time": "",
+     "note": "OpenAI exec George Osborne calls UAE 'one of the central players' in the global AI race."
+    }
+   ]
+  },
+  {
+   "title": "AI labs move to restrict cryptography work",
+   "signal": 78,
+   "summary": "Anthropic and OpenAI issued a joint statement on advances in AI-driven cryptography, and Anthropic restricted Claude's use for cryptographic work - framing the question of when AI can break widely deployed encryption. The post-quantum transition is now an enterprise security timeline, not a distant scenario.",
+   "angle": "AI labs self-limiting their own capabilities is the contrarian signal boards should read: encryption assumptions are on a clock.",
+   "items": [
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Joint Anthropic-OpenAI statement on recent advances in cryptography."
+    },
+    {
+     "title": "AI is telling us the truth about cryptography",
+     "url": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
+     "source": "FT Technology",
+     "time": "",
+     "note": "FT column on what AI says about the condition of cryptography."
+    },
+    {
+     "title": "Anthropic Bans Claude Use For Cryptography",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-09/anthropic-bans-claude-use-for-cryptography-video",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "Bloomberg video: Anthropic bans Claude for cryptography work."
+    },
+    {
+     "title": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5",
+     "source": "Bloomberg.com",
+     "time": "",
+     "note": "Analysis: AI is shaking the technology that protects state secrets (Bloomberg)."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Joint statement from Anthropic and OpenAI urging movement to post-quantum cryptography."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia probes widen: DOJ, smuggling, stock slide",
+   "signal": 72,
+   "summary": "US regulators are deepening scrutiny of Nvidia: the DOJ case now focuses on what the company knew about 'Beautiful Boss' GPU servers, and federal charges link alleged chip smuggling to a Super Micro executive. Nvidia shares fell further as a stock rebound fizzled.",
+   "angle": "Export-control and antitrust risk on the critical supplier every AI build depends on.",
+   "items": [
+    {
+     "title": "DOJ Case Ups Focus on What Nvidia Knew About ‘Beautiful Boss’",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/doj-case-increases-focus-on-what-nvidia-knew-about-beautiful-boss",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "DOJ case now focuses on what Nvidia knew about 'Beautiful Boss' GPU servers."
+    },
+    {
+     "title": "FirstFT: US charges Chinese businessman in Nvidia chip-smuggling probe",
+     "url": "https://www.ft.com/content/37086e32-a3ba-4c95-96b4-7b2fee6cec4e?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "US charges a Chinese businessman in an Nvidia chip-smuggling probe (FT FirstFT)."
+    },
+    {
+     "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "Charges link Megaspeed's alleged Nvidia chip smuggling to a Super Micro executive."
+    },
+    {
+     "title": "US stock rebound fizzles as Nvidia falls further",
+     "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "US stock rebound fizzles as Nvidia shares fall further (FT)."
+    }
+   ]
+  },
+  {
+   "title": "UAE-US AI campus hits 200MW milestone",
+   "signal": 70,
+   "summary": "G42 and partners crossed a major construction milestone at the UAE-US AI Campus: two completed buildings designed for 200 megawatts of capacity. Microsoft is also building three data-centre zones in Abu Dhabi, deepening US capital in Gulf compute.",
+   "angle": "Proof point for sovereign AI capacity - and for the UAE-US 'AI corridor' as a geopolitical bridge.",
+   "items": [
+    {
+     "title": "G42 hits milestone in UAE-US AI campus buildout - Semafor",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjZRZmVMbHhMQlA3UzZ0U09lTmhyaXlETmJXRXVselR0NXB6QUw4M0ZxSU1wOWp2VGd6NVc1RG5ZRkNLYjJ6czh0R3hXdkZOU0xCT3J6ODBKaERxWXloWlotTkM1NU1CMW5HWmZ3M2tTN1pQMlpwaHctMG8zdTVvQ3djWnNEanN6SHR2MFpxS2lwdDcyTlFZUHRiQ01EQU1OaGdRS1JIYlQzTkdoTlFCcXFudFg?oc=5",
+     "source": "Semafor",
+     "time": "",
+     "note": "G42 reports milestone in UAE-US AI campus buildout (Semafor)."
+    },
+    {
+     "title": "G42 completes major construction milestone at UAE-US AI Campus | Emirates News Agency - www.wam.ae",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUZoX240SWFvVGt0bjAxZ1dTTGpVNlhJQUNkTDN3ZTNCVjBjdjd3LThFRHBIdjg2QzZCdzE0ZzM0Rm9XRk1TTVk3aE5wUjhsMUcyS0hkVUFBSXRKazA2eXVXZWlVNXF5NWxhVkFVOEFZVi12ejNnbGU4Z3lhZFgxV1pqdmJjeWg4YzJYSHZXeDE?oc=5",
+     "source": "www.wam.ae",
+     "time": "",
+     "note": "G42 completes a major construction milestone at the UAE-US AI Campus (WAM)."
+    },
+    {
+     "title": "UAE–US AI Campus: Two completed buildings to generate 200 megawatts - The National",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGFxNUhEdktzX19ta2pHRnlZc2lXaWdjbHBVSm9qNE5lUU9PM1dRLW9EV3dpM0VUN200eU5LVEo5aUxjMG9ZRTFiM0hDUHlYU1AyRG8wc2lnYkxXVlc4cjNlT3lVVnMzTE5uM1JwVnBuSDg2LWhpNXVfVTcxRGx2MEhwV3ZOVWE0aTFFZUtGUlZJZ3ZFaHplWThPSFg3bGtjOXpGa1B6OUdnNEFKQ1ZZWDRpczdPUWVfTi1LVi1XZ1JPa2s?oc=5",
+     "source": "The National",
+     "time": "",
+     "note": "Two completed campus buildings to generate 200 MW (The National)."
+    },
+    {
+     "title": "Khazna Completes Construction of First 200MW at UAE-US AI Campus - SaudiGulf Projects",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWJiNTU0eDZyNnJpQVMzeEFFRGVkRFpZTkd3NGZiNmlXVld5cWJyQnRpNFF1dy0yWUtCU0xkMHdPMEM4R3p0Q1BmbE1BTlpsbFlOU2F1aks4VHpmalhXc2dUQlpQVXhjR2VpQUNpNTFxTXVDVWtXYlJPNDkxem1lbF9SUjhuY29UZ1JuZDRIOENqZw?oc=5",
+     "source": "SaudiGulf Projects",
+     "time": "",
+     "note": "Khazna completes construction of the first 200 MW at the UAE-US AI Campus."
+    },
+    {
+     "title": "Why Microsoft is building three new datacentre zones in Abu Dhabi - Absolute Geeks",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTNrcU9KMXpibkNEaEg3OVlDZGpMeU96QVhWSlhlUGhwdG83RHEtc3RuUFlwUjJlZ3A2Z0pJejNpYTVsazJxMVBsNFRSZW1KU0dGSHBBQVVNd0lNelFVTHFZVFJyM0dBOHJ0NHFhWlp6Zkd3el9PWldKYWgxdDZ4czJvdWpObkF1OURHcmVSa3NRU0xhUmdENWhmVC1kYzQ3TG8xQV91Rm1GQQ?oc=5",
+     "source": "Absolute Geeks",
+     "time": "",
+     "note": "Microsoft is building three new data-centre zones in Abu Dhabi."
+    }
+   ]
+  },
+  {
+   "title": "AI hardware shakeout: Samsung, SK Hynix, memory",
+   "signal": 65,
+   "summary": "Samsung is buying Modexus for USD 14.5bn to strengthen data-centre offerings, cracks in the memory supercycle are widening, and SK Hynix is reviewing its China packaging plant. AWS executives flag the CPU and memory crunch as the next constraint on AI buildout.",
+   "angle": "Capex is consolidating toward the memory and power layer - expect margin pressure and supplier concentration.",
+   "items": [
+    {
+     "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "Samsung to buy Modexus for USD 14.5bn to bolster its data-centre push."
+    },
+    {
+     "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "Cracks emerge in the memory supercycle amid threats to AI demand (Bloomberg)."
+    },
+    {
+     "title": "SK Hynix to Keep China Plant as It Reviews Packaging Operations",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations",
+     "source": "Bloomberg Technology",
+     "time": "",
+     "note": "SK Hynix to keep its China plant while reviewing packaging operations."
+    },
+    {
+     "title": "AWS’ Dave Treadwell on the Memory and CPU Crunch - The Information",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQmtkMm5LZmpUV0dqMFhEXzhBS3ZKOXBrRTlESzV3UlliVmdqQXJ5YjhESUtIOFFtbzhSWlFNcEtMeW1NWVRaRjF2S1hYRlFsWVBxUnpmUjlKWldUeWktY1ZlQ0NSY0JhdFFjQTRnelQ4TnpRY2ktcnUwa0lrLXVWRktVTHJFQll0N1dxclV1MkgtbGdV?oc=5",
+     "source": "The Information",
+     "time": "",
+     "note": "AWS' Dave Treadwell on the memory and CPU crunch facing AI (The Information)."
+    }
+   ]
+  },
+  {
+   "title": "Enterprise adoption: funds, Codex, Anthropic IPO",
+   "signal": 62,
+   "summary": "Hedge fund Millennium is expanding access to OpenAI models, Perplexity says it secured AI search with Codex and Daybreak, Anthropic closed its initial public offering, and the NYT is suing SpaceX's AI unit over copyright. Enterprise procurement and IP litigation are converging as AI scales.",
+   "angle": "The adoption story is now market structure: public listings, procurement deals, and first-wave IP damages.",
+   "items": [
+    {
+     "title": "Millennium expands access to OpenAI models and expertise",
+     "url": "https://openai.com/index/millennium-expands-openai-access",
+     "source": "OpenAI News",
+     "time": "",
+     "note": "Millennium expands access to OpenAI models and expertise."
+    },
+    {
+     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+     "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+     "source": "OpenAI News",
+     "time": "",
+     "note": "Perplexity built and secured AI search using Codex and Daybreak (OpenAI)."
+    },
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic announces closing of its IPO including full exercise of the underwriters' option."
+    },
+    {
+     "title": "NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement - The Information",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUpDb2MtNnV1b0RoemtaVlE2Q2p1T0h6SEpOUENVS3BNNFFNN3Z5cEhkQ0VPV0g5Zk96UHFaR2xfS3NQaE1rY3VHemFOVm9wNzV6M1pXMnpOenQ5emJZeXVOY3RTNnZWb2hBZG50dWpBWHc1dm16NmVKWnhSU2dBcXdaNDlvdHFSakg1dnhfUVp2a05SbnRZNWVZWjQ?oc=5",
+     "source": "The Information",
+     "time": "",
+     "note": "NY Times Co. sues SpaceX's AI unit for copyright infringement."
+    }
+   ]
+  },
+  {
+   "title": "Gulf capital pivots: PIF logistics, gaming, data centres",
+   "signal": 58,
+   "summary": "Saudi Arabia's PIF launched a global ports and logistics company targeting USD 13.2bn of investment, is near a deal to combine EA and Savvy Games, and Saudi data-centre operators prioritise AI capacity. The UAE launched a free AI-powered investment platform and Dubai firms are shipping AI wealth tools.",
+   "angle": "GCC sovereign money is attaching AI to physical and financial infrastructure, not just buying GPUs.",
+   "items": [
+    {
+     "title": "PIF Launches Global Ports and Logistics Company to Strengthen Saudi Arabia’s Global Position - ASHARQ AL-AWSAT English",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOUcyZ2g2aHZmVUdKNFBybkJtekJLZG1TVFdMSGZYeGRJa1huck1GTmlnRURGTHgzTW5oSWlsSUhPaV9aSmcwWUdLY3RKMGpVOHBVQXJ6aGt2cVdVQUEwUHQzN2JGLWlKVFBGTnBORzFlRGNBV0hyXzMxUkFsOFc0alJjTFpFeWpRUldJbll4RnpORF9ldEp4RnFEdEVkdDUtOUNHd3pRZVgwMnFOSmRoQkFaSVdBdlgtVElPeV96ekRuUjliejNHY21rSjc?oc=5",
+     "source": "ASHARQ AL-AWSAT English",
+     "time": "",
+     "note": "PIF launches a global ports and logistics company (GPLC) to strengthen Saudi position."
+    },
+    {
+     "title": "Saudi Arabia nears deal to combine EA and Savvy Games",
+     "url": "https://www.ft.com/content/b91adad7-1ab5-43fd-909b-de193e12491c?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "",
+     "note": "Saudi Arabia nears a deal to combine EA and Savvy Games (FT)."
+    },
+    {
+     "title": "Saudi data centre executives prioritise AI capacity amid rising demand - Arab News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdU1HeDFLS3lMX0Z4aUZpWlNPR2xRTlhqSDVXMl8xSmdtT1o2b1BjQmhDdTM5ZzE1SW9BMWF2VXZscnRLQnVOWTRzR1h2UG5pWVh4R1FUQVp4SW1nU1dkTjZ1dkZqdDQteTh3T3EzZS1LdUdiaHQwdVVGaTUyeG9yakJjX3RVX2lNSUJpcGREZUhCQ1o0TGFXZ2RfU0Q2UndtbTg3OEFucXN4YjlLbHhINGhn?oc=5",
+     "source": "Arab News",
+     "time": "",
+     "note": "Saudi data-centre executives prioritise AI capacity amid rising demand (Arab News)."
+    },
+    {
+     "title": "UAE launches free AI-powered investment platform for international investors - Arabian Business",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTZUVG5FV1BTMWFKaXpnbThWNFctRU0yRWtuZnhGUk5DSnFyVTRNaHM3RDZ5OU9BY2hMR2lhclBNOWpRNTQ4SWltODFEOHlEWjlDNllfX20tLVFzLVBPZnRSU2wwNVh5LWx3YWZKeFAzUERsaHNxLU95elhfOVFMUDhmSnZ1cmsyRzhlS3c4MFFoYVZjaVFHMWJ4aE0?oc=5",
+     "source": "Arabian Business",
+     "time": "",
+     "note": "UAE launches a free AI-powered investment platform for international investors (Arabian Business)."
+    },
+    {
+     "title": "Clerent Launches AI Platform for Wealth Managers in Dubai - Hubbis",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1dIMnprcXhjdXByZ3FLMjNlaGxPNFZDNXJkTnFQclBIZXRPU3Q0VVc4U1NETWxQMlVrTWJ3X2hjcUhYNVEwNmNrYVBfYmdjZXdKNzRFRDNQWjV4cmZBa0hTdkw2a2NXLUhUaGFEWFVyQUtSU2ZQdlR5aU9vcWVmX1h1cXVIZ2Ji?oc=5",
+     "source": "Hubbis",
+     "time": "",
+     "note": "Clerent launches an AI platform for wealth managers in Dubai (Hubbis)."
+    }
+   ]
+  },
+  {
+   "title": "Open science and the model release cadence",
+   "signal": 52,
+   "summary": "Google DeepMind open-sourced CellGemma, a biological foundation model for gene-expression prediction, and shipped Nano Banana 3 for enterprise image generation. Anthropic rolled out Claude Opus 5.5 and Haiku 5.5, with Opus 5.5 touting 40% lower cost - further evidence inference prices keep falling.",
+   "angle": "Open-weight science models plus cheaper inference means quiet disruption in enterprise IT and biology.",
+   "items": [
+    {
+     "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses - infoq.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DVjRhR1ktWmRtYndlM0pUQjBSMFQ3MUpTTVZlMF9ZYlY1NExpSGJEeHN3UTVHaFZVNURNRXMzS3czVGlMN3VGaG5DTmtYV3ZKZFlTVEllNXNWUWtKZGtYcUttYmNPS09oMUFaNS13?oc=5",
+     "source": "infoq.com",
+     "time": "",
+     "note": "Google DeepMind open-sources CellGemma, a biological foundation model for gene-expression prediction."
+    },
+    {
+     "title": "Nano Banana 3 brings precise creative control to your images - blog.google",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
+     "source": "blog.google",
+     "time": "",
+     "note": "Nano Banana 3 brings precise creative control to image generation (Google)."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claude Opus 5.5 leads agentic coding and costs 40% less to run (Anthropic)."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claude Haiku 5.5: fastest, most capable small model for high-volume workloads (Anthropic)."
+    }
+   ]
+  }
+ ]
+}

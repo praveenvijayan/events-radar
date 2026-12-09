@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T03:41:20+00:00",
+  "lead": "ESMA has put AI use in investment services directly into its 2027 supervisory work, including client-facing assistants, investment decision support, governance, staff training and oversight of third-party tools. That makes evidence of ownership, approvals and ongoing monitoring more than internal good practice for firms in scope. On the engineering side, AWS and Microsoft describe practical boundaries for agent permissions and outbound calls, while Snowflake’s finance workflow illustrates a useful separation: deterministic SQL for figures, AI only for narrative, and human sign-off.",
+  "items": [
+    {
+      "title": "ESMA and national authorities to examine the use of AI in investment services",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+      "also": [],
+      "source": "ESMA",
+      "tier": 1,
+      "published": "2026-12-09",
+      "track": "regulation",
+      "decision": "regulation",
+      "signal": 94,
+      "summary": "ESMA says it and national competent authorities will run a Common Supervisory Action during 2027 on firms’ use of AI and other innovative technologies in investment services. Its stated scope includes chatbots and virtual assistants, investment or portfolio decision tools, governance and oversight, approval and monitoring, staff training, third-party tools and investor safeguards under MiFID II.",
+      "so_what": "For investment-services deployments, prepare to evidence who owns each AI use, how it is approved and monitored, and how client-facing or decision-support outputs are controlled; the notice does not prescribe a new technical standard.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
+      "also": [],
+      "source": "AWS Machine Learning Blog",
+      "tier": 1,
+      "published": "2026-12-08",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 92,
+      "summary": "AWS describes deploying an agent inside Strands Box, within an AgentCore session microVM, with Dogwood policies controlling files, commands, HTTP requests and MCP calls; an external gateway holds tool credentials, and an optional private VPC removes public internet routes. The post documents local-to-cloud policy parity and audit logging, but also states that Box alone enforces its policies and an agent escaping the Box is no longer bound by them; costs vary, with the example private VPC estimated at about $88 per month for the stated container template, excluding other charges.",
+      "so_what": "Trial the layered boundary against your current agent sandbox, especially the credential separation and escape case; verify the limits of policy enforcement, sensitive gateway logs, DNS controls and full deployment cost before adopting it.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/path-to-production-for-agents-a-practical-framework-for-scaling/ba-p/4578678",
+      "also": [],
+      "source": "Azure Architecture Blog",
+      "tier": 1,
+      "published": "2026-12-08",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 88,
+      "summary": "Microsoft’s framework organises production agent work into six pillars: AI centre of excellence, governance, landing zones, security and trust, AgentOps, and solution optimisation. It calls for named ownership, least privilege, adversarial testing, evaluation gates, rollback paths and measurement such as cost per successful outcome; the post is a framework overview, with its promised implementation masterclasses still forthcoming.",
+      "so_what": "Adopt the six-pillar checklist as a gap review for your existing Azure delivery path, but treat it as an organising framework rather than implementation evidence until the detailed scenarios and controls are available.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "How Snowflake Cut Variance Commentary to Minutes with AI",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-variance-commentary",
+      "also": [],
+      "source": "Snowflake Blog",
+      "tier": 1,
+      "published": "2026-12-08",
+      "track": "decisions",
+      "decision": "evaluation",
+      "signal": 86,
+      "summary": "Snowflake says its accounting team now generates first-draft variance commentary in under five minutes per account, down from two to four hours, across more than 450 ledger accounts in its October 2026 close run. Rules-based SQL determines thresholds, drivers and calculations; AI writes only the narrative, accountants review and sign off every commentary, and the company reports an estimated 60% reduction in end-to-end commentary time.",
+      "so_what": "Use the split between deterministic financial calculations and AI-authored explanation as a candidate pattern for controlled finance workflows, but validate the time saving and review burden on your own close process before building a business case.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
+      "also": [],
+      "source": "Semantic Kernel DevBlog",
+      "tier": 1,
+      "published": "2026-12-08",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 84,
+      "summary": "Microsoft says Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools, while .NET 1.29.0 adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. The release guidance calls for updating handler setup when upgrading; the post does not state pricing or service-region availability.",
+      "so_what": "Trial the host-allowlist change as a concrete SSRF and outbound-authority boundary, and include handler configuration and regression tests in upgrade review for declarative workflows that call HTTP or MCP endpoints.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "dotnet-1.29.0",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0",
+      "also": [],
+      "source": "Microsoft Agent Framework releases",
+      "tier": 1,
+      "published": "2026-12-08T13:31:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 81,
+      "summary": "Microsoft Agent Framework .NET 1.29.0 removes .NET 8 and .NET 9 assets and makes the A2A client package a release candidate, alongside breaking changes to A2A host validation and Foundry hosting. The migration notes require explicit allowed hosts for A2A clients and recommend HTTPS; `null` permits any host and an empty list permits none, while several package and hosting APIs also require code changes.",
+      "so_what": "If you run this framework, trial the upgrade in a compatibility branch and review the A2A allowed-host policy before deployment; the host-validation boundary is useful, but the release has material migration work and is not a drop-in update.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Release v0.35.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "also": [],
+      "source": "vLLM releases",
+      "tier": 1,
+      "published": "2026-12-08T11:07:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 76,
+      "summary": "vLLM 0.35.0 includes support for additional model families and serving paths, plus API and engine changes including a health-generation readiness endpoint and multiple structured-output backends on one server. The release changes default container images from Python 3.12 to Python 3.14 and the default CUDA build to 13.2.1; listed performance figures are hardware- and workload-specific release benchmarks, not general service guarantees.",
+      "so_what": "Benchmark this release against your pinned serving stack only if its model or structured-output support is relevant, and first check Python, CUDA, driver and extension compatibility because the container defaults have moved.",
+      "verify": false,
+      "off_list": null
+    }
+  ],
+  "watch": [
+    {
+      "title": "SMB Leaders Say AI Helps Them Stay Competitive and Lean, Even as 54% Lack In-House Agent-Building Expertise",
+      "url": "https://www.salesforce.com/news/stories/smb-ai-trends",
+      "source": "Salesforce News",
+      "note": "Salesforce’s survey of 3,100 SMB leaders across 18 markets is useful context on adoption and skills gaps, but self-reported SMB findings do not establish enterprise value or causal impact."
+    }
+  ],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]
+  },
+  "candidates_seen": 238
+}

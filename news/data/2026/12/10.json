@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T02:00:56.598202+00:00",
+ "themes": [
+  {
+   "title": "AI and cryptography: post-quantum urgency reaches the labs",
+   "signal": 72,
+   "summary": "Anthropic and OpenAI issued a joint statement on advances in cryptography and the transition to post-quantum encryption, while the Federal Reserve's Kevin Warsh flagged AI-linked attacks on the financial system as a live concern and lawmakers heard from cybersecurity executives on AI-based attack readiness. The sector is moving from theoretical risk to board-level planning around AI breaking or defending encryption.",
+   "angle": "Encryption is the next AI risk line item execs will budget for.",
+   "items": [
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and OpenAI jointly addressed recent cryptography advances, an unusual lab-level agreement."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "The pair backed a coordinated move to post-quantum cryptography standards."
+    },
+    {
+     "title": "What happens if AI cracks encryption? You asked, we answered",
+     "url": "https://www.ft.com/content/608e1729-05e2-4d06-aa8c-43ff3c371557?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "14:00",
+     "note": "FT answers practical questions on what it means if AI cracks encryption."
+    },
+    {
+     "title": "Warsh says Fed ‘alert’ to risks of AI-linked attacks on financial system - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFZzdk9WbkRYUjRERU5MX2laTkJHVXB3MVVlUlNROVAxTXM5bFZBVU1yUmtINXhKNEdNWHJuVi1ydzcyNmcwQWdPSWV2X2hjblM2clhFeTd1WjRyZnZwSTk5M01GTzVTRXJ1anJ4UEFLVHlKemxTc0xaRW9SWmU3eDFybGlpa19UblHSAY8BQVVfeXFMTUpKNklMdGtGcEZtbFR0WXhOWFl4RFM4azNneWNSZEtKbWRnMTVFeG9yZENIU2VBQVZHbjFuajJqUG96c3FQNG9lV2NCMURWMVJuSmpsbm9pS25OLUtnWEFCWDQxUVoyN3dqcnpJYy1BRWx2TVN4SHY4SkZONzI4amZNdWdWaWFlT1pSRUM5bUE?oc=5",
+     "source": "The Hill",
+     "time": "22:39",
+     "note": "A Fed governor says the central bank is alert to AI-linked attacks on the financial system."
+    },
+    {
+     "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
+     "source": "C-SPAN",
+     "time": "23:13",
+     "note": "C-SPAN coverage of cybersecurity leaders testifying on US readiness for AI-based attacks."
+    }
+   ]
+  },
+  {
+   "title": "UAE agentic government: 1,000 specialists and GovIQ at GITEX",
+   "signal": 70,
+   "summary": "The UAE launched an agentic-AI program to train 1,000 specialists as part of a 50 percent government-transformation target, and Abu Dhabi's TAMM GovIQ app passed five million users at GITEX Global 2026. The country also claims leadership across 147 economies in AI adoption. Agentic AI is being turned into a national capability program, not a pilot.",
+   "angle": "Agentic government is the UAE's moat — a procurement and policy lane US firms should watch.",
+   "items": [
+    {
+     "title": "UAE launches agentic AI program for 1,000 specialists as government targets 50 percent transformation",
+     "url": "https://economymiddleeast.com/news/uae-launches-agentic-ai-program-for-1000-specialists-as-government-targets-50-percent-transformation/?utm_source=rss&utm_medium=rss&utm_campaign=uae-launches-agentic-ai-program-for-1000-specialists-as-government-targets-50-percent-transformation",
+     "source": "Economy Middle East",
+     "time": "15:24",
+     "note": "UAE government program targets 1,000 agentic-AI specialists and 50% transformation."
+    },
+    {
+     "title": "TAMM launches GovIQ at GITEX Global 2026, as Abu Dhabi Government’s agentic AI app passes five million users",
+     "url": "https://economymiddleeast.com/news/tamm-launches-goviq-at-gitex-global-2026-as-abu-dhabi-governments-agentic-ai-app-passes-five-million-users/?utm_source=rss&utm_medium=rss&utm_campaign=tamm-launches-goviq-at-gitex-global-2026-as-abu-dhabi-governments-agentic-ai-app-passes-five-million-users",
+     "source": "Economy Middle East",
+     "time": "16:57",
+     "note": "Abu Dhabi's agentic AI app GovIQ passed 5 million users at GITEX Global 2026."
+    },
+    {
+     "title": "UAE leads 147 economies globally in AI adoption as artificial intelligence becomes a key driver of investment, economic growth",
+     "url": "https://economymiddleeast.com/news/uae-leads-147-economies-globally-in-ai-adoption-as-artificial-intelligence-becomes-a-key-driver-of-investment-economic-growth/?utm_source=rss&utm_medium=rss&utm_campaign=uae-leads-147-economies-globally-in-ai-adoption-as-artificial-intelligence-becomes-a-key-driver-of-investment-economic-growth",
+     "source": "Economy Middle East",
+     "time": "14:41",
+     "note": "UAE says it leads 147 economies in AI adoption as AI becomes a key investment driver."
+    },
+    {
+     "title": "GITEX GLOBAL 2026 Opens in Dubai, Bringing Together Global Tech Leaders - The Astana Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORks5RTFETFM3and0WDRlRFREZlprckVmbnVycDRZSWJvRnA4VUhJTHVUWWdEYjJrUU41VjgyVldUakR1SlZmNThaWXlhb3ZBVWtfNkI0VXV3S1RzUVVKZjZ4b1J2NlE3ZWtMM1ZPbEFueUwzWEEzZTNRNVpXV3JuOXhGNG03NHNlSWt4bWJlYWViUGkzMXZlZkx0bUkzTHZWSlA2Vy1B?oc=5",
+     "source": "The Astana Times",
+     "time": "07:28",
+     "note": "GITEX Global 2026 opens in Dubai, convening global tech leaders during the show week."
+    }
+   ]
+  },
+  {
+   "title": "AI-infra financing hits a wall: Nscale halts the $45bn build",
+   "signal": 68,
+   "summary": "Nscale halted construction on its $45bn UK data centre for Anthropic and dropped a $1.65bn Anyscale acquisition as it scrambles to secure financing, and Apollo's chief warned that Nvidia turmoil could undermine the AI investment boom. The Information asks whether the AI chip boom is slowing. The capex supercycle is meeting the cost of capital.",
+   "angle": "Financing stress, not demand, is now the AI-infrastructure risk to model.",
+   "items": [
+    {
+     "title": "Nscale halts construction of $45bn Anthropic data centre",
+     "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "01:44",
+     "note": "FT: Nscale paused its $45bn Anthropic data-centre build to race for financing."
+    },
+    {
+     "title": "Nscale Pauses Construction on Huge Data Center for Anthropic",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+     "source": "Bloomberg Technology",
+     "time": "23:29",
+     "note": "Bloomberg confirms the pause on Nscale's huge Anthropic data centre."
+    },
+    {
+     "title": "Nscale Faces Cash Crunch, Axes $1.65 Billion Anyscale Deal",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+     "source": "Bloomberg Technology",
+     "time": "09:24",
+     "note": "Bloomberg: Nscale axed a $1.65bn Anyscale deal amid a cash crunch."
+    },
+    {
+     "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+     "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "17:39",
+     "note": "Apollo's chief says Nvidia turmoil could undermine the AI investment boom."
+    },
+    {
+     "title": "Is the AI Chip Boom Slowing Down? - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYakx6NEMwTXdrNmtZd2IwNlAyckJLd1p6dVhmMzhZbWlKME9RT2VDYnA0dlRnLW11ZWJOUmNfeVBKUjBDSGp3cGk2TXpUQmFqaWtvZngwWlMyS2Raa2t4eHlXS21oRGdMcTlEeEdYMWRBT0VCcUFLWGdn?oc=5",
+     "source": "The Information",
+     "time": "20:26",
+     "note": "The Information: is the AI chip boom slowing? — the question behind the wobble."
+    }
+   ]
+  },
+  {
+   "title": "Broadcom beats Q4 and takes share from Nvidia",
+   "signal": 66,
+   "summary": "Broadcom posted better-than-projected Q4 growth and touted gains against Nvidia in its AI chip outlook, and The Information analysed what the fast-growing custom-silicon business means for Nvidia. Custom accelerators are becoming a credible second lane of the AI compute market, pressuring the incumbents' pricing power.",
+   "angle": "Custom silicon is quietly redividing the AI compute P&L.",
+   "items": [
+    {
+     "title": "Broadcom Touts Gains Against Nvidia Chips in Upbeat AI Outlook",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+     "source": "Bloomberg Technology",
+     "time": "21:18",
+     "note": "Bloomberg: Broadcom touted AI chip share gains vs Nvidia in an upbeat outlook."
+    },
+    {
+     "title": "Broadcom Posts Better Than Projected Q4 Growth - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTzl6SUZwRk9rZjZGd0IxTXNqOURYcVhvME5zb2lEbnZ3Mm5lU3lPdXdsUEdzaE9BcVJtaEJ5dWdoSzlRU0ZxUU9jaWtRNWUyUWNhT1lpSWhIcUhHalNCN3dRZS10WmFORjBmSTB3bW1jTm80ZzVIN3ZDMk0wZTFENUhGYjE3ZFpDSVE?oc=5",
+     "source": "The Information",
+     "time": "21:30",
+     "note": "The Information: Broadcom's Q4 growth beat projections."
+    },
+    {
+     "title": "What Broadcom’s Fast-Growing AI Chip Business Means for Nvidia - The Information",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2pCRE5FRVRWOUZKNl9wdnpxQnhZSWp3cTRIYjlkSU0xSUx6V0duYmtHOFVtZWphdHdsTFlmU2dUTW5zZlFhSERuVFlEUG5Zd0hLV0s0MktuaDFpSzJZY3FoeEIxYXlVMFFncF80OFRhNVZOR0kwNDVWVlVRUzNpX05CN1dRUEg0aENkLUlkVjBwTEFNMDNWT0E1ODV3RzJZdXZhYXpaTFNIakRM?oc=5",
+     "source": "The Information",
+     "time": "01:01",
+     "note": "The Information: what Broadcom's fast-growing AI chip business means for Nvidia."
+    }
+   ]
+  },
+  {
+   "title": "Gulf enterprise AI: 72% adoption, weaker transformation",
+   "signal": 65,
+   "summary": "AWS data cited by Gulf Business shows UAE AI adoption at 72 percent, yet fewer than a third of organisations see meaningful transformation; Abu Dhabi's ADGM published a discussion paper on AI-firm governance; and health-AI firm Huma extended UAE partnerships, invested in an MBZUAI venture and plans an ADGM headquarters. The Gulf's enterprise gap is governance and delivery, not adoption.",
+   "angle": "Adoption is not transformation — the gap is where GCC boardroom work begins.",
+   "items": [
+    {
+     "title": "UAE AI adoption hits 72%, but fewer than a third see meaningful transformation: AWS - Gulf Business",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY2JfWE5fWUJzdlotNHp6Qjc4M3gwRll4M1V0TFRSb3FrejhOOWE4d2VDOE9CdTFlRlM1UUljUU1renNTVkdZVUtITmZzMmVtajQzcXpMTzhuS25nLVpoWHBTSDNJdzRlQjBia2tjdnVaU0NFU0U1bGxCT2RhZVJzRUJGRHRlUlUycGd4dVZMRjl2aGl0Z0pPQkdTc2YtTnVySFRPSldnQlVsN0FMa1FyeWNHSDJUdy02Q1dyQUNRc1pPcU5mX0E?oc=5",
+     "source": "Gulf Business",
+     "time": "08:49",
+     "note": "Gulf Business/AWS: UAE AI adoption is 72% but under a third see meaningful transformation."
+    },
+    {
+     "title": "ADGM publishes Discussion Paper on AI firms governance - TradeArabia",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM055R2hLSnd5R1FQQTZEY0ttN2FNYW1hTVhMM05ObEN6X1ljdllrTVhtQTA4anM1R2twLVJYWWhsLVRIVWFJX1ZLOUEtazRGdVJxWWdGNUNaUUVvVlp2UEZtck53dDBHN2hMb0JMc08tekZwVDlnaWNieTZFQkpPcC0zR0Rsb1otZ3BlZlM2MzJieFI0bzNVWFFn?oc=5",
+     "source": "TradeArabia",
+     "time": "08:25",
+     "note": "ADGM published a discussion paper on governance of AI firms."
+    },
+    {
+     "title": "Huma Expands UAE Partnerships, Invests in MBZUAI Venture and Plans International Headquarters in ADGM - The National Law Review",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGRXZVRnSDJhZEtNMkktUVpNRGs2RnJYQUdoQ0VuOEFaSXhRRFV3MmdJT2pjRE1fbFp5NnVYaVNVNUUwejM1aG55YnRPdkRqRnAtQ2xpUDVJc1g1QWJtR0JHYmE2MnZ0dWlKTmtVdmhMMmhzeGtuRUVfbkl2dVhVYWJpekRCRmVWdnRzdmhweEIyTG8xX3c5TkxIaW8xZ0FPbEdyVnpXUHQtX2NnZ3lKWGNrblZxcjQ?oc=5",
+     "source": "The National Law Review",
+     "time": "13:19",
+     "note": "Huma"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic goes public: IPO priced and closed",
+   "signal": 62,
+   "summary": "Anthropic announced the closing of its initial public offering, saying the Class A common stock was priced and the underwriters' option was fully exercised, after launching its roadshow. A frontline lab is now a public-market benchmark for AI-native equity.",
+   "angle": "The first frontier-lab IPO gives investors a pure-play AI P&L to price against.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic closed its IPO including full exercise of the underwriters' option."
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic, PBC priced Class A common stock in its IPO."
+    },
+    {
+     "title": "Anthropic launches roadshow for proposed initial public offering",
+     "url": "https://www.anthropic.com/news/roadshow-launch",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic launched its IPO roadshow for proposed Class A listing."
+    }
+   ]
+  },
+  {
+   "title": "Inference economics: cheaper models, lower agent costs",
+   "signal": 62,
+   "summary": "Anthropic introduced Claude Opus 5.5 — about 40 percent cheaper to run while leading agentic coding — and Haiku 5.5, its fastest small model, while Google shipped Gemini 4 Live with 0.39-second voice latency. A DeepMind engineer reported halving inference costs by cutting his agent harness. Unit economics of AI are improving faster than headline model news.",
+   "angle": "The real story is the falling cost curve, not the model launch.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claude Opus 5.5 leads agentic coding and costs about 40% less to run."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claude Haiku 5.5 is Anthropic's fastest small model for high-volume work."
+    },
+    {
+     "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Z9IBkgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Zw?oc=5",
+     "source": "MarkTechPost",
+     "time": "11:34",
+     "note": "Google shipped Gemini 4 Live and Live Translate at 0.39s voice latency."
+    },
+    {
+     "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half - The New Stack",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xQXhrdV9FRklnaVYzUGJRVGV4MkdSWGhpSXltd1RzVk9sTU1xQUhwNFpjV3dMSVpoTTlxeXZIcC1vSW1EVFkxQ013NzVFVUFRRnU1NGtDRjlJNVE?oc=5",
+     "source": "The New Stack",
+     "time": "18:45",
+     "note": "A DeepMind engineer cut inference costs in half by deleting 90% of an agent harness."
+    },
+    {
+     "title": "Google’s Nano Banana 3 adds layers and object edits to AI images - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Cc3dMdnN2YlVhUDhYVTVvS3lFa1ZWSlpSZDN2LUNZbnpwMWtBZXNvN3Etak9IUkdsd01zUC1kS3p6aVV0ZVFYRDU0UVhJeGI0R2YxVUNucFVYTkpBX0RRajlrV3RSWnVsTG9vclRQV3ZaN2JxWTFPQ2lSbXg?oc=5",
+     "source": "The Rundown AI",
+     "time": "14:27",
+     "note": "Google's Nano Banana 3 image model adds layers and object edits."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia under pressure: subpoena, Taiwan fines, export cases",
+   "signal": 60,
+   "summary": "Nvidia disclosed a subpoena over 'Megaspeed' in a delayed financial filing and warned of material fines tied to Taiwan chip deliveries, while the US charged a China executive over Nvidia chip smuggling. Regulatory and geopolitical exposure is now a P&L line item for the chip leader.",
+   "angle": "Nvidia's legal and export risk is becoming an investment thesis in itself.",
+   "items": [
+    {
+     "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+     "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:56",
+     "note": "Nvidia says it was subpoenaed over Megaspeed in a delayed financial filing."
+    },
+    {
+     "title": "Nvidia Warns of ‘Material’ Fines Tied to Taiwan Chip Deliveries",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+     "source": "Bloomberg Technology",
+     "time": "21:44",
+     "note": "Nvidia warned of material fines tied to Taiwan chip deliveries."
+    },
+    {
+     "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips",
+     "source": "Bloomberg Technology",
+     "time": "00:44",
+     "note": "A US-charged China executive pivoted a family business from underwear to Nvidia chips."
+    }
+   ]
+  },
+  {
+   "title": "GCC AI infrastructure: Megawatt builds and chipmakers circle",
+   "signal": 56,
+   "summary": "Khazna completed works on 300MW of UAE AI data centres, Nvidia, AMD and Intel are targeting the Middle East AI data-centre boom, Scality won a UAE neocloud deal and expanded its Core42 partnership, and Saudi Arabia's PIF-backed GPLC widened its scope. The Gulf is locking in compute capacity and attracting the supply chain.",
+   "angle": "Compute capacity is the Gulf's new export-class infrastructure.",
+   "items": [
+    {
+     "title": "Khazna completes works on 300MW UAE AI data centres - MEED",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUUlJvU1d2V0pBWGpyYVpqOTRkSnhTbVlmUjhFYUZQMHdOa2VZVm9yUGNMRm50bXdDQ2J3YlNSVThCRE45SGp2T19KMzRkVlVSVjRFT21QT2ZUZV9xdHcxMUVzZGZqV0E0dngteDJiNEJCZUE0anE2NlAwdzY?oc=5",
+     "source": "MEED",
+     "time": "12:03",
+     "note": "MEED: Khazna completed works on 300MW of UAE AI data centres."
+    },
+    {
+     "title": "Nvidia, AMD and Intel target Middle East AI data center boom - Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MVy1lRzYzSHJ4SlFTbU1MOTRHRWFEbnNtaXFBaVlSdWVEcndpSWMxSXJod2h0Y2tCSWVEaGdLMmJvWWV3ZGhNc3p3YzVfcmJzSjdaS1JDYlVkejJxaGoydDZTc1o1dV9qcnM5RFRIa3kzbTYyd1RjeDR30gGOAUFVX3lxTE9zN2tGb2tpTGZkeTJ5S25PUU40VUFoSGFyWG1yblRVUFhZeDFPUlR1aTVDZ3gtMGp2SnZtdEt1U2dHSkNtMnhUM195ZnpOb0hvLTU1bGtkVEpaQmpvT0RnVzdZcVpxb285NGIyeld6VnBtbVVYaGJWY3pMdGJFcThNZ09DMnpweFQ4RE1pQ0E?oc=5",
+     "source": "Chosunbiz",
+     "time": "21:08",
+     "note": "Nvidia, AMD and Intel are chasing the Middle East AI data-centre boom."
+    },
+    {
+     "title": "Scality wins UAE neocloud deal - Blocks & Files",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXk1VUh0TFUtSW5wX2t5VWswbUFLc1hqQ0ZvaWVpV3ZpTFRmU19sclhBaXlZUXJvT2k4aUE5TDVpemxfc0cwcVVtbWRlR2VxeHRYX05HWm5HM3BVTF9La2tJSENvR3N0V2VCUjBEM1RpUXk4U3NoMEVnN0E2UzVpQU9GT1IzNllMaE1BbDNRMFA?oc=5",
+     "source": "Blocks & Files",
+     "time": "18:58",
+     "note": "Scality won a UAE neocloud deal, a regional win for the French storage firm."
+    },
+    {
+     "title": "Gitex 2026: UAE among Scality’s fastest-growing markets as French tech firm expands Core42 partnership - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV2pXX1JuUkQ2cGZVX0lXS0dUYm9RQXRCNGwwWW1hWUJNR2ZhUlFRVmRKa2szN0g4dzFNNzBia3A5dDFpdWlaOW5yTnFaQmowNnVPeWVJa0VTWG54R1hpbUVfVDdWMm1NQVZZa0lfOUtMdTJFcEg0OXIyOXlZbDdVX1ZWdkc3QWt1bl9OdjlXeE96cW5KbkdUM1VCaFlqc294N3k1ZWg3c0J0TFF6N1A5R2ZEN09OVWVPRkJjMHFLXy1sWjFRU0pIcjhJajlmbER2bjRmaXQ4NnI4S0dyOGJrZ1BjUURDcFFDSUHSAeoBQVVfeXFMUFdqV19SblJENnBmVV9JV0tHVGJvUUF0QjRsMFltYVlCTUdmYVJRUVZkSmtrMzdIOHcxTTcwYmtwOXQxaXVpWjluck5xWkJqMDZ1T3llSWtFU1hueEdYaW1FX1Q3VjJtTUFWWWtJXzlLTHUyRXBINDlyMjl5WWw3VV9WVnZHN0FrdW5fTnY5V3hPenFuSm5HVDNVQmhZanNveDd5NWVoN3NCdExRejdQOUdmRDdPTlVlT0ZCYzBxS18tbFoxUVNKSHI4SWo5ZmxEdm40Zml0ODZyOEtHcjhia2dQY1FEQ3BRQ0lB?oc=5",
+     "source": "Gulf News",
+     "time": "12:20",
+     "note": "Gulf News: Scality's Core42 partnership deepens as UAE becomes a fast-growing market."
+    },
+    {
+     "title": "Saudi PIF-backed GPLC to expand partnerships across 8 business areas - Arab News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0Rsd1lSeGxNSnVZUC1uMG8xd2V2MVZGaW9pWWR0TXQ0Y3ZwOS1sU1NUVWttVm1BWmF0YjFSNWN0alJyaW9DTVIzQ3hESVFqNFk0T3dodk9OdjJ1QTZXYjQydDJaMUNrVlpsTXNNamFRbklNQjNjeHZxanVTbXRjM05MdV9JMWprMkRVWTYweHAxLUltdzJ3N0lyX3ZvVEdIM0YtLTQ3dl9CeFNMaWJz?oc=5",
+     "source": "Arab News",
+     "time": "12:08",
+     "note": "Saudi PIF-backed Global Ports and Logistics Co plans eight business-area expansions."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI pushes agentic tooling and safety partnerships",
+   "signal": 44,
+   "summary": "OpenAI is testing the ability for an AI tool to make outbound calls, partnered with Moonshot on earlier interventions to prevent violence-related harm, and worked with Mazda on design with Astra. The lab is expanding agentic surfaces while signalling safety partnerships.",
+   "angle": "Agentic features are shipping; safety is being bundled into the roadmap.",
+   "items": [
+    {
+     "title": "OpenAI Is Testing Ability for AI Tool to Make Outbound Calls",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+     "source": "Bloomberg Technology",
+     "time": "22:41",
+     "note": "Bloomberg: OpenAI is testing outbound-call ability for an AI tool."
+    },
+    {
+     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "source": "OpenAI News",
+     "time": "18:00",
+     "note": "OpenAI and Moonshot will explore earlier interventions to prevent violence-related harm."
+    },
+    {
+     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+     "source": "OpenAI News",
+     "time": "16:00",
+     "note": "Mazda and OpenAI are rethinking automotive design with Astra."
+    }
+   ]
+  }
+ ]
+}

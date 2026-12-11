@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T03:42:52+00:00",
+  "lead": "The clearest production lesson today is that an agent needs an enforceable identity and permission boundary, plus evidence that its behaviour improves the task. A Hyland–AWS prototype checks a signed, approved agent passport before startup and each tool call; a separate permission-model write-up shows why user-delegated access still needs controls on what an agent may disclose to a wider audience. On the evaluation side, the European Commission’s harmful-manipulation report publishes run details and flags gaps in current testing, while Anthropic reports that some inherited harness rules add cost without measurable gains on its tests. For your reviews, keep approvals and hard limits deterministic, and require task-specific evaluations before removing or adding orchestration.",
+  "items": [
+    {
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "also": [], "source": "AWS Machine Learning Blog", "tier": 1,
+      "published": "2026-12-10T19:11:01+00:00", "track": "operations", "decision": "evaluation", "signal": 91,
+      "summary": "AWS describes continuous insights in Bedrock AgentCore, which maintains named, stable-ID failure categories as evaluated sessions arrive instead of independently regrouping each batch. It runs on sessions scored by the built-in Failure Analysis evaluator; the post does not state pricing or regional availability.",
+      "so_what": "Trial the persistent failure taxonomy against your current release-evaluation process, checking whether categories remain stable and whether fixes reduce recurrence rather than only shifting evaluator labels.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
+      "url": "https://www.databricks.com/blog/genie-for-financial-services",
+      "also": [], "source": "Databricks Blog", "tier": 1,
+      "published": "2026-12-10T15:00:33+00:00", "track": "decisions", "decision": "integration", "signal": 90,
+      "summary": "Databricks launched five financial-services Context Engines for credit risk, finance and treasury, anti-money laundering, underwriting and investment research, mapping reference metrics and definitions to each firm’s governed data. The post says experts validate uncertain mappings, benchmark questions are included, and answers run under Unity Catalog permissions with source traceability; pricing and regional availability are not stated.",
+      "so_what": "Trial the ontology-to-governed-data pattern against your current semantic layer, requiring domain-owner approval of mappings and representative benchmark questions before relying on it for consequential workflows.", "verify": false, "off_list": null
+    },
+    {
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
+      "also": [], "source": "AWS Machine Learning Blog", "tier": 1,
+      "published": "2026-12-10T17:02:23+00:00", "track": "security", "decision": "security", "signal": 90,
+      "summary": "Hyland and AWS describe a prototype that gives each agent version a signed passport recording its identity, permissions and approval, with external checks before startup and before every tool call. The prototype supports pause, resume and revocation, and records changes; it is described as a tested prototype, not a production availability announcement, and pricing and regions are not stated.",
+      "so_what": "Adopt the version-bound approval and per-call enforcement pattern in your agent control design, then test revocation, tamper evidence and operator access independently of the agent’s own code.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+      "url": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment",
+      "also": [], "source": "AWS Security Blog", "tier": 1,
+      "published": "2026-12-10T18:30:33+00:00", "track": "security", "decision": "trial", "signal": 89,
+      "summary": "AWS released Security Architect Agent (SA3), an open-source MCP server that assesses an organisation against AWS Security Reference Architecture controls and produces a scoped implementation plan. In an internal test on an organisation of approximately 300 accounts, assessment took about one minute and a prioritised plan arrived in under two minutes; the post says results vary with account count and API throttling, and notes its knowledge base is unavailable in ap-southeast-1 and us-west-1.",
+      "so_what": "Trial SA3 as a read-only architecture-review aid if AWS is in scope, but validate its assumed roles, account coverage, region constraints and generated remediation before treating its plan as an approved control design.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "also": ["https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"], "source": "Hugging Face Blog", "tier": 1,
+      "published": "2026-12-10", "track": "operations", "decision": "evaluation", "signal": 88,
+      "summary": "The European Commission report assesses ten manipulation scenarios and publishes results for GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash; an accompanying community post describes run records for an initial sixteen evaluations in a standardised schema. The Commission identifies limits including short conversations, narrow language coverage, consumer-setting differences and the need to validate automated scoring against user studies; the report page was last updated 9 December 2026.",
+      "so_what": "Adopt the reporting-card approach for evaluation evidence and use the report’s stated gaps to challenge whether your own safety tests reflect real user settings, languages and multi-turn exposure.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "also": [], "source": "Anthropic News", "tier": 1,
+      "published": "2026-12-10", "track": "security", "decision": "security", "signal": 87,
+      "summary": "Anthropic updated its internal assessments, moving catastrophic misalignment risk from “very low” in August to “low” and automated AI R&D risk from “low” to “uncertain”; it says the change reflects greater model capability and security concerns, not a specific alignment incident. The company says its Responsible Scaling Officer must approve assessments before substantially more powerful training or deployment, and that pretraining for its next frontier model is delayed until January while security and alignment work continues.",
+      "so_what": "Use the update as a reason to scrutinise how providers connect capability changes to security controls, evaluation evidence and deployment approval; it is Anthropic’s risk assessment, not an independent sector-wide finding.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin",
+      "also": [], "source": "Google Cloud AI", "tier": 1,
+      "published": "2026-12-10T17:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 87,
+      "summary": "Google says the Looker plugin is generally available in the Antigravity Marketplace, connecting through a managed Looker MCP server and browser OAuth rather than local binaries and static API keys. Queries and LookML operations run under the user’s existing Looker roles, while administrators must enable selected tools; customer-hosted Looker instances require a different connection path, and pricing and regional availability are not stated.",
+      "so_what": "Trial the managed-MCP and user-delegated OAuth pattern against your analytics environment, with administrators explicitly allowlisting tools and testing that semantic-model permissions remain effective for every action.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "also": ["https://www.infoq.com/news/2026/12/anthropic-agent-harnesses"], "source": "InfoQ — AI, ML & Data Engineering", "tier": 2,
+      "published": "2026-12-08", "track": "patterns", "decision": "trial", "signal": 86,
+      "summary": "Anthropic’s playbook documents harness patterns that can add cost without improving measured task performance, including repeated verification, per-tool-call review and forced specialist delegation on its toy support-desk benchmark. It also provides prompt- and harness-audit commands and recommends before/after evaluations; reported cost changes are Anthropic’s results on its stated benchmark, not a general performance guarantee.",
+      "so_what": "Benchmark the audit suggestions against your current harness with fixed task sets, outcome checks and cost per successful task; retain deterministic approvals and hard authority limits even if other prompt scaffolding is removed.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Artificial Intelligence - opportunity, trust and digital sovereignty",
+      "url": "https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty",
+      "also": [], "source": "BIS Central Bank Speeches", "tier": 1,
+      "published": "2026-12-10", "track": "regulation", "decision": "regulation", "signal": 85,
+      "summary": "In a speech delivered on 1 December 2026 and published by BIS on 10 December, Banque de France First Deputy Governor Denis Beau argues that financial institutions remain responsible for AI systems supplied by third parties. He calls for trusted data, testing, meaningful human oversight, proportionate access, clear ownership and the ability to correct or suspend services, while stating that the speech does not prescribe a particular technology.",
+      "so_what": "Use this supervisory perspective to check that outsourced AI deployments retain named ownership, meaningful challenge paths and suspension procedures; it is a speech, not a new binding technical requirement.", "verify": false, "off_list": null
+    },
+    {
+      "title": "UK drives global conversation on AI safety as AISI sets out best practice",
+      "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "also": [], "source": "UK AI Security Institute", "tier": 1,
+      "published": "2026-12-10T13:57:32+00:00", "track": "regulation", "decision": "regulation", "signal": 84,
+      "summary": "The UK AI Security Institute published first drafts of three voluntary technical best practices for frontier AI development, centred on detecting when AI goes wrong and intervening, transparency about development pace, and checking and documenting risks. The government says these drafts create no legal obligations and will be refined after further engagement; pricing and regional availability are not applicable.",
+      "so_what": "Review the draft practices as a governance reference for escalation, incident visibility and risk records, while keeping them separate from binding obligations and existing sector controls.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Why your AI agent permission model might fail, and how we rebuilt ours twice",
+      "url": "https://www.cio.com/article/4258618/why-your-ai-agent-permission-model-might-fail-and-how-we-rebuilt-ours-twice.html",
+      "also": [], "source": "CIO.com", "tier": 2,
+      "published": "2026-12-10T11:03:15+00:00", "track": "security", "decision": "security", "signal": 82,
+      "summary": "The author describes three agent permission designs: per-space access, role-based agents, and a single agent that inherits the requesting user’s access while marking actions as agent-performed. The final design adds a separate check before posting into shared spaces when some recipients could not access the source material; scheduled jobs are treated separately with their own least-privilege identities.",
+      "so_what": "Use the permission-model comparison to distinguish user-delegated assistants from unattended service agents, and add an output-disclosure check where responses reach people with different data access.", "verify": true, "off_list": null
+    },
+    {
+      "title": "Decision models as rerankers in Weaviate",
+      "url": "https://weaviate.io/blog/decision-models-as-rerankers-in-weaviate",
+      "also": [], "source": "Weaviate Blog", "tier": 2,
+      "published": "2026-12-10", "track": "patterns", "decision": "trial", "signal": 78,
+      "summary": "Weaviate demonstrates decision models used as rerankers, including an image-search example where image-based judging puts all ten blue items in the top ten while hybrid and text-only comparisons return seven. Its walkthrough shows integration with Weaviate 1.41 and notes that full latency and cost figures are forthcoming; the example uses a Pokémon dataset and is not an enterprise retrieval benchmark.",
+      "so_what": "Trial decision-model reranking only on retrieval tasks where explicit conditions or visual attributes defeat embeddings, and benchmark relevance, latency and cost against your current reranker before adoption.", "verify": false, "off_list": null
+    }
+  ],
+  "watch": [
+    {"title":"Forrester TEI Model: 190% ROI with Observe by Snowflake","url":"https://www.snowflake.com/content/snowflake-site/global/en/blog/forrester-tei-observe-snowflake-roi","source":"Snowflake Blog","note":"Forrester’s Snowflake-commissioned model reports 190% three-year ROI and $22.4 million NPV for a composite organisation built from interviews at four customers; use the assumptions and local telemetry volumes before applying it to a business case."},
+    {"title":"langgraph-checkpoint-postgres==3.3.0","url":"https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0","source":"LangGraph releases","note":"The release removes Python 3.10 compatibility paths; check runtime support before upgrading, but the remaining notes are dependency and maintenance changes rather than a new production capability."},
+    {"title":"Lens: See how people interact with your agent","url":"https://arize.com/blog/lens-see-how-people-interact-with-your-agent","source":"Arize Blog","note":"Lens auto-categorises production sessions to surface changing use cases, but the post gives limited detail on the category validation and data-handling boundaries; check both before sending sensitive traffic."}
+  ],
+  "post_seed": null,
+  "sources": {"ok": 148, "total": 149, "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]},
+  "candidates_seen": 146
+}

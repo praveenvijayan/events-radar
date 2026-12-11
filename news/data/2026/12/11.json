@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T02:00:31.384589+00:00",
+ "themes": [
+  {
+   "title": "Nvidia pivots to renting chips; becomes AI gatekeeper",
+   "signal": 72,
+   "summary": "Nvidia is pushing a fundamental business-model change—renting access to its chips rather than selling them outright—to clamp down on smuggling and control where its hardware is used. Coverage frames this as Jensen Huang turning Nvidia into the world's gatekeeper of AI computing infrastructure, a structural shift with huge implications for buyers, neoclouds and governments.",
+   "angle": "Watch for how asset-light 'renting' migration reshapes capex exposure across hyperscalers, neoclouds and state buyers.",
+   "items": [
+    {
+     "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+     "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "20:16",
+     "note": "Huang told Congress the model change would have avoided the chip-sampling/smuggling troubles."
+    },
+    {
+     "title": "Huang Is Turning Nvidia Into World's Gatekeeper of AI Computing",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+     "source": "Bloomberg Technology",
+     "time": "18:45",
+     "note": "Retaining ownership and controlling end-use application could make Nvidia a de facto regulator of AI compute."
+    },
+    {
+     "title": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds' Credit Crisis",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcE9UZWNmM3FXTzlQOWxrcWpSM2k4cEtXVVp6cVBZM016MjBqelRzY1VUUEdqbEI0UktYWkVoNGRRTWtEWl83TjNwZGZqR0ZfX0x2WEhIclZhT2VhclJWZ05aN1U2YjcwRXJHczNCc1JqZk94TTNVSzMtTlVqMFYtT0NBSzAtbTdhSThjbkZETlBlS0pCRlFoVDlMMA?oc=5",
+     "source": "The Information",
+     "time": "00:24",
+     "note": "Renting instead of selling could relieve debt-strapped neoclouds' balance-sheet pressure."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic prices landmark frontier-lab IPO",
+   "signal": 68,
+   "summary": "Anthropic ran and then closed its initial public offering on the same window it shipped a batch of new models (Opus 5.5, Haiku 5.5, Fable/Mythos 5.2). As the first frontier AI lab to go public, it marks a pricing milestone for the whole category and a test of how the market values frontier-lab economics.",
+   "angle": "First lab to cross the public-markets threshold—pricing read-through for every other frontier and sovereign player.",
+   "items": [
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO priced; marginal framing of frontier-lab valuation."
+    },
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Closed including full underwriter greenshoe and concurrent private placement."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Ships with the IPO—leads agentic coding; 40% cheaper to run than Opus 5 per Anthropic."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fastest small model, aimed at high-volume summarization, subagents and browser use."
+    }
+   ]
+  },
+  {
+   "title": "AI-assisted cyberattacks surge beyond public disclosures",
+   "signal": 62,
+   "summary": "Axios reports a hidden wave of thousands of AI-assisted cyber intrusions that far exceed what has been publicly disclosed, with one estimate pointing to a 100-fold increase since July. Parallel coverage warns advanced AI models are being developed in loosely secured office buildings that security officials fear are espionage-ready. Australia is living through the fallout, with a federal department breached and Woolworths' crisis entering a fourth day.",
+   "angle": "Quantified agentic-attack scaling is an enterprise board-level security narrative, not just a threat feed item.",
+   "items": [
+    {
+     "title": "Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures",
+     "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
+     "source": "Axios AI+",
+     "time": "10:10",
+     "note": "One estimate puts AI-assisted intrusion scaling at 100x since July, per Axios sources."
+    },
+    {
+     "title": "Behind the Curtain: Unsafe AI houses",
+     "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+     "source": "Axios AI+",
+     "time": "10:45",
+     "note": "Top AI models trained in loosely secured offices that the NSA stress-tests and sometimes slows, per officials."
+    },
+    {
+     "title": "Cyberassault on Australia Worsens as Woolworths Crisis Drags On",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/woolworths-hack-erases-2-3-billion-in-value-as-crisis-drags-on",
+     "source": "Bloomberg Technology",
+     "time": "22:56",
+     "note": "A federal department was breached; Woolworths hack wiped $2.3bn in market value."
+    },
+    {
+     "title": "The true cost of the latest cyber-panic",
+     "url": "https://www.ft.com/content/9700dc68-31a9-4322-a28a-e6820caf1e76?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "20:13",
+     "note": "FT argues alarmism may be the only way to force preemptive action ahead of an AI-era Y2K-style event."
+    }
+   ]
+  },
+  {
+   "title": "Global AI stock rout deepens on rate and financing fears",
+   "signal": 60,
+   "summary": "AI-related equities are selling off hard as financing costs for the AI buildout rise and Fed tightening looms. Japanese chip stocks plunged, Australia's central bank warned an AI selloff could tighten financial conditions, and Texas postponed 18 data-center-related grid projects, feeding fears the buildout is cooling. Data-center financer Nscale is weighing a sale of its flagship West Virginia campus to raise capital.",
+   "angle": "Exec capital-allocation signal: the AI buildout's financing model is cracking at the edges even as demand narratives hold.",
+   "items": [
+    {
+     "title": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade",
+     "source": "Bloomberg Technology",
+     "time": "00:16",
+     "note": "Chip stocks led the fall on rising financing costs and Fed tightening prospects."
+    },
+    {
+     "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/rba-note-warns-of-ai-spillover-as-us-rout-hits-australian-stocks",
+     "source": "Bloomberg Technology",
+     "time": "00:30",
+     "note": "RBA researchers warn a sharp AI-stock selloff could tighten Australian financial conditions."
+    },
+    {
+     "title": "Texas Grid Postpones Projects, Risking Compounding AI Fears",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+     "source": "Bloomberg Technology",
+     "time": "23:11",
+     "note": "18 AI-related developments delayed in a governor-mandated audit, per Bloomberg."
+    },
+    {
+     "title": "Nscale board considers selling off flagship West Virginia site",
+     "url": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:11",
+     "note": "2,250-acre campus sale is one option to raise capital amid financial uncertainty."
+    },
+    {
+     "title": "When Nvidia sneezes, SoftBank catches a cold",
+     "url": "https://www.ft.com/content/a98a4af0-9f26-4fb2-ba76-faa34188b82a",
+     "source": "FT Technology",
+     "time": "16:45",
+     "note": "FT Lex column on the AI infrastructure trade's exposure to Nvidia-led swings."
+    }
+   ]
+  },
+  {
+   "title": "Congress and Europe collide over Chinese access to AI compute",
+   "signal": 58,
+   "summary": "Washington is moving to cut Chinese access to US-based AI compute even as Europe pushes back against the extraterritorial reach of American AI-hardware export controls, with ASML chipmaking-machine sales to China in the crosshairs. The clash sharpens a central governance question: who controls global compute supply chains into 2027.",
+   "angle": "Export-control extraterritoriality is now a live transatlantic dispute—a direct read-across for GCC compute-sovereignty planning.",
+   "items": [
+    {
+     "title": "Congress Moves to Cut Off Chinese Access to U.S.-Based AI Compute",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZy1ZZko4WW1ub0ZIdzlxTERDVGxDME42LTRubU1ITUpXeld6dmxEUG1jWmV2VWxMcTR2NjRiZEptaTB2SjBSZC01cXhBSHNnMFR5RldaMU5HSlhVUzVFZlBzem1FbUdqZEQ5d2thelFqN3Qtalc5VXZXUXlvS3ZsMFhTN1FNU3p1cVFHdy13bllER1I3THJ6UGpB?oc=5",
+     "source": "The Information",
+     "time": "14:00",
+     "note": "Legislation targets Chinese access to compute hosted on US soil, per The Information."
+    },
+    {
+     "title": "Europe seeks to halt global US controls on AI hardware",
+     "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:20",
+     "note": "Proposed US law could block ASML from selling chipmaking machines to China, per FT."
+    }
+   ]
+  },
+  {
+   "title": "GCC rides GITEX 2026; Abu Dhabi unleashes AI ecosystem moves",
+   "signal": 55,
+   "summary": "GITEX Global 2026 in Dubai is drawing a flood of Chinese tech firms while Abu Dhabi launches new AI-enabled initiatives—an AI trade-ecosystem product (CustomsGX) and a Hub71 sandbox for testing emerging tech. Commentary argues the UAE's AI buildout is only accelerating and that businesses across the Gulf stand to gain.",
+   "angle": "GITEX is the moment the GCC's AI supply chain visibly globalizes—Chinese and Western vendors converging on Dubai.",
+   "items": [
+    {
+     "title": "Chinese tech firms flock to GITEX Global 2026 in Dubai",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16TjdzYWctdGhGVU41RVdPU0lRNkpKQ2k3Q3VhLVd3Z2FBQ3poaU44N1J6bkJneGVzdkYwMDBBV29ZMVRNdGdha1MwMl9UOGFjM1lzLW42ejBLWFlxQUpJUWVwYmNvWHFzRnhTTXpfZ3dPOW1ySUNXaGJTY2E?oc=5",
+     "source": "Xinhua",
+     "time": "23:33",
+     "note": "Chinese tech vendors are prominent at GITEX Global 2026 in Dubai, per state-run Xinhua."
+    },
+    {
+     "title": "Abu Dhabi advances AI-enabled trade ecosystem with launch of CustomsGX at GITEX Global 2026",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX0RiTWNvZHFEVVFVU1ZLb09CTS1zV1NXTWFVYTlOQWtfYVJyWUp5NkhvejFnZ09SWFUwSlRmVDhmVFBoVGtXdHl6U1AyYUpQdVZhNldxSUpUZHI5NFRRRnlhTEN4OS0xOEpzY0VVWFZxNS1zSl9jTDYxYmFPazd1NEMxMndUdjJQcjZSRnVSNFMtT1lxelpwNGlLRjdQeTNQZFo1ZTV5WlphOUYwRmduNzQxVU51dDhRNml1ZUxtZ0Ffc1hwUFZnS3NiT2VJU1Q4Y240em5R?oc=5",
+     "source": "Abu Dhabi Media Office",
+     "time": "19:07",
+     "note": "CustomsGX launch ties AI into Abu Dhabi's trade/port ecosystem at GITEX."
+    },
+    {
+     "title": "The UAE's AI gold rush is just getting started: Why businesses across the Gulf stand to win",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmV6WHBjVXloQUxDREVZZF9sdkNSQzdKdjFGdXJIR0g2N0Z0aHgxc0FtQ3Q5enB6U0tCa0c1RllrWDFnM1g5blhkOE5TOFBLRXdBbWZSam1VNDdMRVZlV0NCd3VLSmJZLTdyVllxa2FCZDhuRzlhUW5HMG1MYXdveEJfN1dOQWZqTlRLVFlIZzVXWDluenB3RmV4SEFHNFZDZjUwRVJBS0VDNXlDSmJ1eEpxbS16eFZHbjUyeEtJOHE3XzFLOG1KakFPSTFQak0?oc=5",
+     "source": "Gulf Business",
+     "time": "12:08",
+     "note": "Gulf Business makes the business-case case for Gulf-wide AI adoption upside."
+    },
+    {
+     "title": "Abu Dhabi advances global technology ecosystem with Hub71 Sandbox Program launch",
+     "url": "https://economymiddleeast.com/news/abu-dhabi-advances-global-technology-ecosystem-with-hub71-sandbox-program-launch/?utm_source=rss&utm_medium=rss&utm_campaign=abu-dhabi-advances-global-technology-ecosystem-with-hub71-sandbox-program-launch",
+     "source": "Economy Middle East",
+     "time": "15:24",
+     "note": "Hub71 sandbox lets startups test emerging tech in Abu Dhabi, announced at ADFW."
+    }
+   ]
+  },
+  {
+   "title": "UAE restructures telecom regulator to govern data centers and AI",
+   "signal": 52,
+   "summary": "The UAE renamed its telecom regulator the National Telecommunications Authority and expanded its mandate to cover data-center infrastructure, signaling explicit state governance of the AI compute layer. Confirming the buildout pace, Microsoft is adding three UAE availability zones, Databricks is investing $3B with new offices, and Abu Dhabi reports 100+ government AI tools in production.",
+   "angle": "Abu Dhabi is codifying data centers as regulated national infrastructure—a sovereign-compute policy signal rivals are watching.",
+   "items": [
+    {
+     "title": "UAE renames telecom regulator as National Telecommunications Authority, expands mandate to regulate data centers",
+     "url": "https://economymiddleeast.com/news/uae-renames-telecom-regulator-as-national-telecommunications-authority-expands-mandate-to-regulate-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=uae-renames-telecom-regulator-as-national-telecommunications-authority-expands-mandate-to-regulate-data-centers",
+     "source": "Economy Middle East",
+     "time": "14:05",
+     "note": "Federal Decree-Law restructures telecom law to cover data-center and AI-powered services."
+    },
+    {
+     "title": "Microsoft expands UAE cloud infrastructure with 3 new Availability Zones",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEt3N3poVWxoVnI0QkUwUWFpN29SQ0F6RDgtWl9IaVh4bnoxbkxmT3pRQnR0bVZzTmZ2WkVJb1V5UUtZTE9qVnpGOW52V1JoV2RsZE5QM1pTM1FyeUZ4ajE0emkxUEJ4cURIZHdGX0V2QlB3c0h3WTliVVJDb2MyckloVVE3b2pkeU9naU5CbzFwa2xFY1hLRlVEekI0YWJ3MDIyMW0zbi02ZjRvN1ctX0pJaF9EZw?oc=5",
+     "source": "Telecompaper",
+     "time": "09:30",
+     "note": "Three new UAE availability zones expand Microsoft's regional cloud capacity."
+    },
+    {
+     "title": "Databricks Expands Middle East Footprint with New UAE Offices and $3B Investment",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHlSS2Z6UDhWemxULVFLdUk1aEY3dlJDY0xKTTBMakCiaUVMdkp1bWl4ZjlSams2Mnk2TThzQm1pOE45RE5kU2ZLMExRX2NpRnpGZU5FdEF2RVpVQU41ME0ybGc5V1BiM1JtZnprOHdrT0R5aDVtcTBuNWJLUWFmRU16RHNDdS1KcktpeWlTYVBfdGU0dzh6V1F1cU9Wb09V?oc=5",
+     "source": "FF News",
+     "time": "05:00",
+     "note": "Databricks plans new UAE offices under a $3B regional investment, per FF News."
+    },
+    {
+     "title": "Abu Dhabi now has more than 100 AI tools running across government",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEFVcmU2ZkpUSmNDRDhmT1JmdDZpNnVMU2ppelNpR3BnTFFudFA1c1lReFo1NUNBVnQ4YUVhU1Y5UGp5ZElKVUFXbW9vS2syc1lneXBhR2FlMHVOZTE2Z0dMTWhFSjBsODFkRWFQMVdrOF9ycFRUSlU3dkZwREN3M2xYMHpwMTkyQmk5RHVzWGFKU2w5ZmJKVE93YkltM2t5allNZjlEZ2pydw?oc=5",
+     "source": "EnterpriseAM",
+     "time": "22:00",
+     "note": "More than 100 AI tools are in production across Abu Dhabi government, EnterpriseAM reports."
+    }
+   ]
+  },
+  {
+   "title": "Frontier labs ship new models and science",
+   "signal": 45,
+   "summary": "Beyond the IPO fanfare, frontier labs released a wave of model and research updates: Anthropic's Opus 5.5 and Haiku 5.5, Google DeepMind's two Gemini speech-to-text models and the AlphaFold Kinome cell-signaling map, plus a drug-design model from a DeepMind veteran's Latent Labs tied to an AbbVie partnership. OpenAI also committed up to $100M in housing loans in San Francisco.",
+   "angle": "Model cadence is accelerating again—freshest signal on inference economics and where agentic capabilities are heading.",
+   "items": [
+    {
+     "title": "Google DeepMind Launches Two Gemini Speech-to-Text Models",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSU5VWFU2QjlPS0tuOFdWaGdfSTUybmNrS00wZVBpRzNCXzRTSWxPN0d4OFNKeEN0ekNSMkZacE1saFVrNTNOU3dSRmJkMXhYQTQ3RnFmMExSaGhqR0tNRlZmUlA5emtoNnlOUzVCeC16OWctZDNhZ3VNUHdqeXNZTE5MeDg5VVlCYnhjSEpKV0JZUGRIU2c?oc=5",
+     "source": "The Defiant",
+     "time": "18:31",
+     "note": "DeepMind shipped two new Gemini speech-to-text models."
+    },
+    {
+     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYVlKYklHVU9HX1Jkb1dKRFFLMjJrNlZtcjI5X01HYWFjOW5UMTFDQjdwMDRBNWhTaEJjOXVNbG1jaUZ2bUhzX0kxeWNzOTJidktTVWIyMFMxZU9tSEtQUnhxOEhibmZNLUVYUy1md2l3Z2JzZE1wTnVZVG0tOTQxVjdVaUNWamZxZzZORTdGRQ?oc=5",
+     "source": "Google DeepMind",
+     "time": "13:59",
+     "note": "DeepMind maps cell signaling across six species in a kinome expansion."
+    },
+    {
+     "title": "Google DeepMind veteran's Latent Labs unveils new drug design model, signs AbbVie partnership",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHZ6R1J0N0NQWEUwOGZTS2M3emRjWUlpenFjQWZmTGdhLVU5MjF5bFBaYThmY1N1ejhaRFFLVXN5UDF1b2NJQk1RR1UwQ0h5eE5OMEk2NUwwVEM0WUJWdmVaRGhZS2dJQ1dKcmttTDEtUG5TNUhMcmtLdDRTaHBhTmdTalNaWG9CVUNibG5OaE9PSks1WUVDMjBBUGVBc3VsSXJYYzBXbEdxbHJBN2ZKd2NUdmFxUUVpS1lWbTRUZFlhYb2FIdTNHXzJIMDA?oc=5",
+     "source": "Fortune",
+     "time": "13:00",
+     "note": "Latent Labs' drug-design model ships with an AbbVie partnership, per Fortune."
+    },
+    {
+     "title": "OpenAI is investing in San Francisco",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing",
+     "source": "OpenAI News",
+     "time": "15:00",
+     "note": "OpenAI commits up to $100M in loans to Housing Accelerator Fund to unblock stalled SF projects."
+    }
+   ]
+  }
+ ]
+}

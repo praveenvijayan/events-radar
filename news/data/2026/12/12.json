@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T02:00:08.122602+00:00",
+ "themes": [
+  {
+   "title": "Anthropic goes public",
+   "signal": 70,
+   "summary": "Anthropic closed its initial public offering with the underwriters' option exercised, capping a week in which co-founder Tom Brown announced gifting personal shares to roughly 20 million American children and Dario Amodei was named TIME's 2026 Person of the Year. The frontier lab has moved decisively from private-market darling to a public-market benchmark for the AI trade.",
+   "angle": "A public Anthropic turns AI's soft-power narrative into hard quarterly disclosure - CFOs now get a real price on frontier-lab economics.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "00:00",
+     "note": "IPO closed; underwriters' option fully exercised and concurrent private placement closed."
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "00:00",
+     "note": "Class A common stock priced; opening the books."
+    },
+    {
+     "title": "Anthropic co-founder gifts shares to U.S. children",
+     "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+     "source": "Axios AI+",
+     "time": "15:47",
+     "note": "Co-founder Tom Brown and spouse to gift personal Anthropic shares to some 20 million American children."
+    },
+    {
+     "title": "TIME names Anthropic’s Dario Amodei its 2026 Person of the Year",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pODRhV0tjdW9tU1NFQ0EyN213Z3Z5MlU5NkZwdm9DbEdkVmRIUWpJUUY4OGNZdnRVbU10U1N0WEJyY2ljVDN3bU56LVdvNkhIRTc4aUVSWW5Uc1R6X2pWM1Z2U0I0M2RnZWJsMEpOYmtwTFZqNDg5c0FKSVI?oc=5",
+     "source": "The Rundown AI",
+     "time": "14:13",
+     "note": "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI revenue reality check",
+   "signal": 62,
+   "summary": "Bloomberg, citing the WSJ, reports OpenAI missed its fourth-quarter product revenue goal by 42%, including enterprise sales targets. The miss lands as AI startups line up for $20M-$150M pre-revenue loans, per The Information - debt now funding the gap between model capex and monetisation.",
+   "angle": "The gap between AI hype and top-line dollars is now quantified; enterprise buyers hold pricing leverage into 2027.",
+   "items": [
+    {
+     "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+     "source": "Bloomberg Technology",
+     "time": "23:53",
+     "note": "Bloomberg, citing WSJ: OpenAI missed Q4 product revenue goals by 42%, incl. enterprise sales target."
+    },
+    {
+     "title": "AI startups reportedly seek $20M-$150M loans before revenue: The Information",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVFNNkwwalZmUHhXaml4YXM5eGpLVEM0MWhIYm12QlBZRDJOb3pLelFPYWY4WGRsN01OVlhvVEIzV1FBSkl1NlNabkxKTGswUlBlVWVYNHJJajZIako5QzFXOVp6Ym1rSWR5U1UwYmtjV2pfVDE2UFN4TWcxRnh5emlMUnhLQ2hCa3FyNjZRc1FCbFhCQU9IR1RORC0xelNpOUpB?oc=5",
+     "source": "Crypto Briefing",
+     "time": "20:04",
+     "note": "Per The Information: AI startups reportedly seeking $20M-$150M loans before revenue."
+    }
+   ]
+  },
+  {
+   "title": "GCC enterprise AI goes agentic",
+   "signal": 60,
+   "summary": "Emirates NBD struck a strategic partnership with Anthropic to advance AI-native software engineering across 2,500 engineers and architects - one of the largest enterprise agentic-coding commitments in the region. Microsoft UAE separately said it is targeting integration of humans and AI agents in 2027, and the UAE showcased AI-assisted judicial decision-making at GITEX.",
+   "angle": "GCC banking is leapfrogging into agentic SDLC at enterprise scale - a concrete Gulf deployment signal, not vendor noise.",
+   "items": [
+    {
+     "title": "Emirates NBD partners with Anthropic to advance AI-native software engineering across 2,500 engineers and architects",
+     "url": "https://economymiddleeast.com/news/emirates-nbd-partners-with-anthropic-to-advance-ai-native-software-engineering-across-2500-engineers-and-architects/?utm_source=rss&utm_medium=rss&utm_campaign=emirates-nbd-partners-with-anthropic-to-advance-ai-native-software-engineering-across-2500-engineers-and-architects",
+     "source": "Economy Middle East",
+     "time": "13:57",
+     "note": "Strategic collab to accelerate AI-native software engineering across 2,500 engineers and architects."
+    },
+    {
+     "title": "Microsoft UAE targets integration of humans, AI agents in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakkxaE1rcFRDQzZoOVg4WFpBOUl3YXFOMC16VVA2bUVPcHptdkVNQmVNSXB5UXRoeDM0OG9aSDd2N2h6M1REaXU2Y1lFRUJlRXEzY2FLQlNUc19sejI3c0NPaE5tckpIVGI0WmZpVXFHMm4zOGx4SC0xSlBDRE5xQWdta3R0TXdKbE8wX29lT1JXQTBVa1BBcWUxaDdDanQ4NUpF?oc=5",
+     "source": "https://www.irishsun.com/",
+     "time": "13:10",
+     "note": "Microsoft UAE targets integration of humans and AI agents in 2027."
+    },
+    {
+     "title": "GITEX Global 2026: UAE explores AI-assisted judicial decision-making, showcases eight projects to modernize justice services",
+     "url": "https://economymiddleeast.com/news/gitex-global-2026-uae-explores-ai-assisted-judicial-decision-making-showcases-eight-projects-to-modernize-justice-services/?utm_source=rss&utm_medium=rss&utm_campaign=gitex-global-2026-uae-explores-ai-assisted-judicial-decision-making-showcases-eight-projects-to-modernize-justice-services",
+     "source": "Economy Middle East",
+     "time": "13:47",
+     "note": "UAE explores agentic AI for judicial operations; eight modernisation projects showcased at GITEX."
+    }
+   ]
+  },
+  {
+   "title": "Frontier model wave",
+   "signal": 55,
+   "summary": "A dense release cadence across labs: OpenAI introduced GPT-6.3 Astra as its new flagship, Anthropic shipped Claude Opus 5.5 (claimed 40% cheaper to run than Opus 5), Claude Haiku 5.5 for high-volume agent work, and Claude Fable/Mythos 5.2. Claude Duet also opened to 150+ countries.",
+   "angle": "Frontier supply is expanding faster than enterprise budgets - price-per-watt of capability, not raw quality, decides the winners.",
+   "items": [
+    {
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "source": "OpenAI News",
+     "time": "19:00",
+     "note": "GPT-6.3 Astra unveiled as OpenAI's new flagship for hard tasks."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Opus 5.5 leads agentic coding; claims 40% lower cost than Opus 5 on typical workloads."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fastest small model; aimed at summarisation, subagents, browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "New bar claimed in coding, finance and sciences."
+    },
+    {
+     "title": "Anthropic opens Claude Duet to more than 150 countries",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SVJHUGJFZm1vLTF2MFhGbGZQVzZ1amJ0ZmRJTHZIbnlVWHBFdVBxVld3UlZVZ3hzdEZsS1lfM2lvVTZHM2tNNXJqczQtZE9pN2Z2TU8wdGx6WWoyaFB1cHMwdFlyVlMz?oc=5",
+     "source": "The Rundown AI",
+     "time": "14:12",
+     "note": "Anthropic opens Claude Duet to more than 150 countries."
+    }
+   ]
+  },
+  {
+   "title": "Cyberattacks hit states and finance",
+   "signal": 52,
+   "summary": "A wave of intrusions: Maryland declared a state of emergency after cyberattacks hit unemployment systems, Principal Financial's incident forced 401(k) blackouts at Amex and McCormick, and FT reports 575,000 customers affected across Ryanair, Jet2 and Wizz Air. Cyber-security stocks rallied on AI-amplified threat fears, and Trump signed a memo to boost AI use in federal network defence.",
+   "angle": "Cyber risk is now a board-level P&L item: states, insurers and airlines all took direct hits this week.",
+   "items": [
+    {
+     "title": "Maryland Declares Emergency After Cyberattacks Hit States",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+     "source": "Bloomberg Technology",
+     "time": "20:15",
+     "note": "Maryland emergency after cyberattacks hit states' unemployment systems."
+    },
+    {
+     "title": "Principal Cyberattack Causes 401(k) Blackout at Amex, Others",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick",
+     "source": "Bloomberg Technology",
+     "time": "23:13",
+     "note": "$785B-AUM insurer took systems offline; 401(k) blackouts at Amex, McCormick."
+    },
+    {
+     "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+     "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:28",
+     "note": "At least 575,000 customers affected across three European airlines."
+    },
+    {
+     "title": "Cyber attack at Hargreaves Lansdown prompts rivals to check their security",
+     "url": "https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "11:53",
+     "note": "Wealth managers urged to spend more on cyber defence amid AI threat."
+    },
+    {
+     "title": "Cyber security stocks soar as AI fears mount",
+     "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:00",
+     "note": "Investors pile into cyber sector as AI turbocharges threats."
+    },
+    {
+     "title": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+     "source": "Bloomberg Technology",
+     "time": "21:45",
+     "note": "Memo aims to increase AI use in US federal cyber defences."
+    }
+   ]
+  },
+  {
+   "title": "AI power and grid strain",
+   "signal": 50,
+   "summary": "Texas identified at least $167 billion in planned on-site power projects chasing data-centre demand, while AI buildout forces water-versus-power trade-offs. Google DeepMind released CANOS-PST and CANOS-Switch, models that ease grid congestion decisions in milliseconds; Oklo and Deep Isolation formalised a nuclear-waste partnership.",
+   "angle": "The binding constraint on AI is no longer chips - it is electrons, water and grid physics; power capex is now AI capex.",
+   "items": [
+    {
+     "title": "Texas Survey Identifies $167 Billion of On-Site Power Projects",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-survey-identifies-167-billion-of-on-site-power-projects",
+     "source": "Bloomberg Technology",
+     "time": "23:20",
+     "note": "Texas grid survey: $167B of planned on-site generation in data-centre rush."
+    },
+    {
+     "title": "For Texas Data Centers, Saving Water Means Using More Power",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+     "source": "Bloomberg Technology",
+     "time": "21:49",
+     "note": "Most Texas data-centre plans trade water for extra power to cool."
+    },
+    {
+     "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjdCcktHNGhObmN1UDRaNk10UF9zOGZ3LVRUMzBWUUt3Mlltb2NfMk53N2F5dUNWYWFOMjFrTkllRnRMNG9ZZmVoc1lFWjhIQnJXenl0a1ZYY1JwdDdlelBRRkthYjE3eEVTTzlmYXFjR2RQRkluUFVkUVFmZzE2THlhT0ttOWlGMXdjZjln?oc=5",
+     "source": "Google DeepMind",
+     "time": "15:02",
+     "note": "CANOS-PST & CANOS-Switch target grid bottlenecks in milliseconds."
+    },
+    {
+     "title": "Oklo CEO and Deep Isolation CEO on Nuclear Waste Partnership",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-11/oklo-deep-isolation-ceo-s-on-nuclear-waste-partnership-video",
+     "source": "Bloomberg Technology",
+     "time": "22:23",
+     "note": "Oklo and Deep Isolation CEOs discuss nuclear waste partnership."
+    }
+   ]
+  },
+  {
+   "title": "AI capital markets shift",
+   "signal": 48,
+   "summary": "Capital keeps churning around AI: Iconiq raised a $5.66B flagship fund, The Information reports Nvidia's shift to renting chips could ease neoclouds' credit crisis, Vercel and Plaid took IPO steps, Thinking Machines Lab partnered with Palantir, and Graphcore founder Nigel Toon is raising for AI data-centre networking.",
+   "angle": "Financing structure is migrating up the stack - from equity funding rounds to debt, rentals and IPOs.",
+   "items": [
+    {
+     "title": "Iconiq Raises $5.66 Billion for Its Next Flagship Venture Fund",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+     "source": "Bloomberg Technology",
+     "time": "00:45",
+     "note": "$100B+ AUM firm raises $5.66B for flagship venture fund."
+    },
+    {
+     "title": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcE9UZWNmM3FXTzlQOWxrcWpSM2k4cEtXVVp6cVBZM016MjBqelRzY1VUUEdqbEI0UktYWkVoNGRRTWtEWl83TjNwZGZqR0ZfX0x2WEhIclZhT2VhclJWZ05aN1U2YjcwRXJHczNCc1JqZk94TTNVSzMtTlVqMFYtT0NBSzAtbTdhSThjbkZETlBlS0pCRlFoVDlMMA?oc=5",
+     "source": "The Information",
+     "time": "00:24",
+     "note": "Nvidia renting chips could ease neoclouds' credit crunch."
+    },
+    {
+     "title": "Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&A Process",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTRucU5NSGZHY3lHbkMtcElJWmpVSU5lczU5TGZsY09oQlRSamdaa1FteUNIUmhaZjREaXRoYnhNR3BLbUFlaUlUeEZYQ2FTV00xdUxwY2laZkdqTWtSTkw0UWhlM214SURPTzlsanpudTdhSjlsamNzeGZXV0luMWJvd0NlQ2k5Vnhqa3dWSmtIdENjblQ4OFdnbVBucHkwblNXRThDZlE2VzNPYURjY0VCWF9QUQ?oc=5",
+     "source": "The Information",
+     "time": "00:40",
+     "note": "Vercel and Plaid advance toward listings; Anthropic's culture-fit M&A noted."
+    },
+    {
+     "title": "Thinking Machines Lab Strikes AI Partnership With Palantir",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGVEc09nN3JFSkhKTXFxZzhXc1dKclRERVpDZmVWeDlOeUszREVIMmxUbVNja2kzbVAyRkhJNk9CMXozUHF3NjBHSkhmYUxjY1FSYk1ZOXRIS0VIMUI5MUxRc2I2dnE0a095RktJcDUwbWN3UnJ6T1BzUVNSbEsxZFFnLXk2aU1mLUFQUmR5TWFjampX?oc=5",
+     "source": "The Information",
+     "time": "23:44",
+     "note": "Thinking Machines Lab strikes AI partnership with Palantir."
+    },
+    {
+     "title": "UK chip entrepreneur behind Graphcore launches new venture",
+     "url": "https://www.ft.com/content/e0a6405f-105a-43d4-bb88-d8de8ac66708?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "11:00",
+     "note": "Nigel Toon seeks hundreds of millions for AI data-centre networking tech."
+    }
+   ]
+  },
+  {
+   "title": "GCC capital and AI deal flow",
+   "signal": 45,
+   "summary": "Abu Dhabi is positioned for a windfall from the IPO of Huawei's xFusion AI-server spinoff (valuation target up to $12B), with a UAE fund's stake potentially worth $500M. PIF launched a global ports and logistics company; Middle East sovereign funds are shifting from investors to business builders as global sovereign assets head toward $22.4T by 2030.",
+   "angle": "Gulf capital is now directly underwriting - and profiting from - AI supply-chain listings, not just buying stakes.",
+   "items": [
+    {
+     "title": "Abu Dhabi Fund Set for Windfall From IPO of Huawei’s $12 Billion AI Server Spinoff",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTNkWnhWeGUwcXY3a20xRHJqUkh6UnJnSmlxRi1Hem5MUENQOGQtNkFFSzU0QUZxXzFxb0pObmlORkYxVklVTUNNY2k1XzAyTGdoeDYwY1FINmZ4djRlZThlTEstWncyRVNMbDR5S2ROV21pUXJ1ZjlqdGp6ZGVqWDdDWXNqNjU3amYwMUNScW03LVQ4YVVod3M0QXIwVmlOZVdkcEFhVC0taG0wWndGY3dMaEFNcHZfTVZpMHhFcmF6cGhnU1Rnc2Zn?oc=5",
+     "source": "Bloomberg",
+     "time": "01:54",
+     "note": "UAE fund's xFusion stake could be worth ~$500M at IPO (Huawei AI-server spinoff)."
+    },
+    {
+     "title": "xFusion Plans Listing Targeting Valuation of Up to $12bn, Bloomberg Reports",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWjJyWFhEU0JtTzRHVHVtZTF0QVdPX1FXV2ZDTk1CYUdkbVFKY0lZTlFDYnhDOEdUTlYtTzdONGdhdFlHRGRwMVBYMTdjb1NPYU95VlpZakl4UzRuNTJ5aExyWUJ0U0VYV0x2VW9WS3pBN21NUnB2MU9ET3BkeW84V241QQ?oc=5",
+     "source": "Wisevoter",
+     "time": "11:14",
+     "note": "xFusion listing target: valuation up to $12bn, per Bloomberg report."
+    },
+    {
+     "title": "PIF Launches Global Ports and Logistics Company to Strengthen Saudi Arabia’s Logistics Sector",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbmJSRG5Pc1pKYW5YWDUwMkVmTzhDa243enhwa0pzM2ViODVSQ1JuMG9MeUNHY0dwYXVBbzhSNHJmcGpFVUFoVTFiS2xoMGJSSGdkN3NTQ2FBcWxHQi03ZXlGSm9md2owcURkN1ZWS0JQMHpSWnQ0YV9tMWdRMnNaWkt5YjNLa3FSMHZUSVdvbnAtNmtVeExVY1ZRb0lMcENxZjFfX0ZBMEtXdkstM3F1UGI5bGZ0dmFnX3kybG9VakJqdjloTF9SVng5OHo4RTNNTEhrNDNwSQ?oc=5",
+     "source": "EME Outlook Magazine",
+     "time": "09:10",
+     "note": "PIF launches global ports and logistics company for Saudi logistics sector."
+    },
+    {
+     "title": "Middle East sovereign wealth funds shift from investors to global business builders as global sovereign assets head towards $22.4 trillion by 2030",
+     "url": "https://economymiddleeast.com/news/middle-east-sovereign-wealth-funds-shift-from-investors-to-global-business-builders-as-global-sovereign-assets-head-towards-22-4-trillion-by-2030/?utm_source=rss&utm_medium=rss&utm_campaign=middle-east-sovereign-wealth-funds-shift-from-investors-to-global-business-builders-as-global-sovereign-assets-head-towards-22-4-trillion-by-2030",
+     "source": "Economy Middle East",
+     "time": "11:59",
+     "note": "ME sovereign funds become business builders; global sovereign assets toward $22.4T by 2030."
+    }
+   ]
+  },
+  {
+   "title": "GITEX Global 2026 wrap",
+   "signal": 42,
+   "summary": "GITEX Global 2026 closed with the UAE doubling down on physical AI: Sheikh Mohammed directed the launch of GITEX Robotics and GITEX Space for 2027 after 15% visitor growth, Abu Dhabi Government showcased AI-powered investor, patient and mobility services, and Dubai Land Department signed smart real-estate partnerships.",
+   "angle": "The GCC is turning AI events into procurement pipelines - physical AI and robotics are the next market the Gulf wants to own.",
+   "items": [
+    {
+     "title": "Sheikh Mohammed announces GITEX Robotics, GITEX Space as event eyes four new markets in 2027 following 15 percent visitor growth",
+     "url": "https://economymiddleeast.com/news/sheikh-mohammed-announces-gitex-robotics-gitex-space-as-event-eyes-four-new-markets-in-2027-following-15-percent-visitor-growth/?utm_source=rss&utm_medium=rss&utm_campaign=sheikh-mohammed-announces-gitex-robotics-gitex-space-as-event-eyes-four-new-markets-in-2027-following-15-percent-visitor-growth",
+     "source": "Economy Middle East",
+     "time": "15:31",
+     "note": "GITEX Robotics and GITEX Space join the calendar for 2027 after 15% visitor growth."
+    },
+    {
+     "title": "From autonomous Cities To Industrial Humanoids, GITEX GLOBAL 2026 Explores The Next Frontier Of Physical Artificial Intelligence (AI).",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZW5LaFJfVnJSZkNFRXhzOG1UTXJYa09LZlZhUzFvS3cxRjhyWmRYRFJTQUxzNm1Bb0UtWFF6VC1hNUd1NXo3MV9MNnFhdkl6d3BHSUxhYmN3ZTlZNkt3Y2dvQ2FyR1VDTkZUM001SjA0Q2pFWlFDTExpMlh4d1Fvd0tYYW1mWVRFeFBTb1FSSm9KaDB1dnRLemRHR29fSWstQTViSGlQUmxTR2Z0X3A3c2pKaUloOEtSem51TjA1S00wZE4wNk9jSjVXSU1SVnh4M1dfMEw2TjBEX28zYnIwSFJrZUZuOU9zamxtWHpSQThrbmZ5a1E?oc=5",
+     "source": "TRIPURA STAR NEWS",
+     "time": "18:00",
+     "note": "GITEX explores physical AI: autonomous cities to industrial humanoids."
+    },
+    {
+     "title": "GITEX GLOBAL 2026: Abu Dhabi Government showcases AI-powered services for investors, businesses, patients and mobility",
+     "url": "https://economymiddleeast.com/news/gitex-global-2026-abu-dhabi-government-showcases-ai-powered-services-for-investors-businesses-patients-and-mobility/?utm_source=rss&utm_medium=rss&utm_campaign=gitex-global-2026-abu-dhabi-government-showcases-ai-powered-services-for-investors-businesses-patients-and-mobility",
+     "source": "Economy Middle East",
+     "time": "13:15",
+     "note": "Abu Dhabi govt shows AI services for investors, businesses, patients, mobility."
+    },
+    {
+     "title": "DLD concludes GITEX GLOBAL 2026 participation with strategic partnerships, smart real estate solutions",
+     "url": "https://economymiddleeast.com/news/dld-concludes-gitex-global-2026-participation-with-strategic-partnerships-smart-real-estate-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=dld-concludes-gitex-global-2026-participation-with-strategic-partnerships-smart-real-estate-solutions",
+     "source": "Economy Middle East",
+     "time": "14:00",
+     "note": "Dubai Land Department wraps GITEX with strategic partnerships and smart real estate."
+    }
+   ]
+  },
+  {
+   "title": "Crypto surprises and research wins",
+   "signal": 40,
+   "summary": "Chinese lab MiniMax restricted one of its models after it showed unexpected strength in cryptography, per FT - following warnings from Anthropic and OpenAI, who also issued joint statements on the transition to post-quantum cryptography. Meanwhile Google DeepMind released AlphaFold Kinome (150M free predictions) and OpenAI's GPT-6 Cyber helped Mozilla find 146 Firefox bugs in three weeks.",
+   "angle": "Capability surprises - not just safety theory - are now driving real restrictions and post-quantum urgency in the industry.",
+   "items": [
+    {
+     "title": "Chinese lab restricts AI model after unexpected strength in cryptography",
+     "url": "https://www.ft.com/content/da2dd63d-b656-4a22-80c3-26290bfcb209?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "08:14",
+     "note": "MiniMax restricts model after unexpected cryptography strength; follows lab warnings."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Joint Anthropic/OpenAI statement on recent cryptography advances."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Joint statement on the transition to post-quantum cryptography."
+    },
+    {
+     "title": "Google DeepMind Unveils AlphaFold Kinome, Cracking Cell Signaling Networks and Releasing 150 Million Predictions for Free",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52am9OOU9lV01Gend4MGpJOG13cFdIbWF5VGpuSFZXLXEyTVMxMzlnYzkwMUtIU21KSlJHZzVXNmZpNWFtOGdxZDRCd0t3X3FNTzhjVk52TENabk13N0MwM0Q3cEs3dlVaQXpBSEt4ZXlDdnZYdUE?oc=5",
+     "source": "BigGo Finance",
+     "time": "12:25",
+     "note": "AlphaFold Kinome maps cell signalling; 150M predictions released free."
+    },
+    {
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "source": "OpenAI News",
+     "time": "00:00",
+     "note": "Mozilla found 146 Firefox bugs in ~3 weeks with GPT-6 Cyber."
+    }
+   ]
+  }
+ ]
+}

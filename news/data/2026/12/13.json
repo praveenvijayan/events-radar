@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T02:00:42.946338+00:00",
+ "themes": [
+  {
+   "title": "Anthropic: record IPO and new model lineup",
+   "signal": 92,
+   "summary": "Anthropic's initial public offering is fully closed: 1.127 billion Class A shares priced at $83, gross proceeds near $93.5 billion, and a concurrent $26 billion private placement of Class N shares to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC. Shares trade on Nasdaq under ANT. The company simultaneously refreshed its lineup with Opus 5.5 (reportedly 40% cheaper to run than Opus 5), Haiku 5.5 and the Fable/Mythos 5.2 pair.",
+   "angle": "Hyperscalers opted to buy equity in a frontier lab rather than just rent its models — a structural signal for AI capex and inference economics.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO closed: 1.127B shares at $83; ~$93.5B gross; ANT trades on Nasdaq (per Anthropic News)."
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO priced at $83.00 per Class A share; full underwriter option exercised."
+    },
+    {
+     "title": "Anthropic launches roadshow for proposed initial public offering",
+     "url": "https://www.anthropic.com/news/roadshow-launch",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Roadshow preceded pricing; offering led by Goldman Sachs and Morgan Stanley."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Opus 5.5 leads in agentic coding; company says 40% lower cost to run vs Opus 5."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fast, small model aimed at high-volume summarization, subagents and browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "New flagship pair pitched at coding, finance and the sciences."
+    }
+   ]
+  },
+  {
+   "title": "AI-era cyber crisis hits airlines, retailers, grids",
+   "signal": 86,
+   "summary": "A breach at aviation payments processor Apexx cascaded through European carriers: at least 575,000 customers of Ryanair, Jet2 and Wizz Air affected, with Virgin Atlantic also drawn in. Separately, the UK Atomic Energy Authority suffered a suspected incident, Woolworths shelves thinned ahead of Christmas in Australia, and LA's utility restricted online bill pay after 'malicious' activity. FT and Axios frame it as AI-amplified offensive capability driving a new normal of tech-induced chaos, with cyber-security stocks rallying.",
+   "angle": "Board-level risk: third-party payment processors are the new single point of failure, and the market is pricing cyber resilience up.",
+   "items": [
+    {
+     "title": "Ryanair, Jet2 and Wizz Air suffer data breaches",
+     "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:28",
+     "note": "At least 575,000 customers hit via payment processor Apexx breach (per FT)."
+    },
+    {
+     "title": "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
+     "source": "Bloomberg Technology",
+     "time": "10:32",
+     "note": "Jet2 says ~75,000 of its customers affected by the same third-party platform (per Bloomberg)."
+    },
+    {
+     "title": "Virgin Atlantic latest airline snared in data breach",
+     "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "13:58",
+     "note": "Carrier says some data was affected in the Apexx attack (per FT)."
+    },
+    {
+     "title": "UK Atomic Energy Authority hit by cyber incident",
+     "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "12:35",
+     "note": "Fusion research body joins the list of suspected cyber victims (per FT)."
+    },
+    {
+     "title": "Woolworths Shelves Empty as Stores Feel Cyberattack Impact",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects",
+     "source": "Bloomberg Technology",
+     "time": "02:44",
+     "note": "Australian grocer sees supply shortfalls in stores after last week's cyberattacks (per Bloomberg)."
+    },
+    {
+     "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+     "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "11:00",
+     "note": "Panic-buying and flight cancellations reported after weeks of computer outages (per FT)."
+    },
+    {
+     "title": "AI-fueled chaos marches into everyday life",
+     "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+     "source": "Axios AI+",
+     "time": "11:00",
+     "note": "Axios: steady drumbeat of hacks and outages is the new normal as AI weapons grow."
+    },
+    {
+     "title": "Cyber security stocks soar as AI fears mount",
+     "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:00",
+     "note": "Investors pour into cyber names as AI threatens to turbocharge threats (per FT)."
+    }
+   ]
+  },
+  {
+   "title": "Compute geopolitics: Huawei, Nvidia, export controls",
+   "signal": 80,
+   "summary": "Huawei says shipments of its Ascend AI products exceeded 1 million units in 2026, beating expectations, with rotating chairman Eric Xu predicting sales will grow tenfold over five years while supply stays the binding constraint. Bloomberg reports Nvidia is weighing retaining ownership of chips sold to regional cloud providers to prevent diversion to China, while Axios notes bipartisan US export-control safeguards are stalled in Congress and Europe builds AI centres that Washington may gate.",
+   "angle": "A second, China-led compute ecosystem is now measured in seven figures; export control is becoming a supply-chain planning input for every AI buyer.",
+   "items": [
+    {
+     "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+     "source": "Bloomberg Technology",
+     "time": "04:21",
+     "note": "Ascend shipments exceeded 1M in 2026; chairman sees 10x sales growth in five years (per Bloomberg)."
+    },
+    {
+     "title": "Nvidia’s Business Model Faces Major Overhaul",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
+     "source": "Bloomberg Technology",
+     "time": "12:53",
+     "note": "Nvidia may keep ownership of chips for regional clouds to stop diversion to China (per Bloomberg)."
+    },
+    {
+     "title": "Europe is building artificial intelligence centres, and America will decide who may use them - Tomorrow's Affairs",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGJpdUk2RDBCVjgwZGFIVUhlQW1OWkNSMlRpQ3huTDN0d3c4TnpTQXBfZElwZjl5b0paMEVNSzhUVkgxMk9qcTU5cnhQbnB1VzVRZ2lBLXNrcURuWXJod0QxZ19iZnJ0RkRETDlGUndza2dWTW1VdV9YUm5HOUZhU1JyaVloQ2Y3Z1pSN3VlYmVlZWFjM0cxeGt1SFlZZE5Iam5RNFhiMjRhYUZGV2ZTc2NmWDNHSTRxcVUtLQ?oc=5",
+     "source": "Tomorrow's Affairs",
+     "time": "20:08",
+     "note": "US could decide which parties may use European AI centres (per Tomorrow's Affairs)."
+    },
+    {
+     "title": "Bipartisan AI safeguards jammed by Congress",
+     "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+     "source": "Axios AI+",
+     "time": "20:37",
+     "note": "Senators worry AI national-security chip measures may slip past the NDAA (per Axios)."
+    }
+   ]
+  },
+  {
+   "title": "GCC: AI-powered government and enterprise push",
+   "signal": 76,
+   "summary": "The UAE will roll out AI-powered industrial permits and renewals from March 2027, per Arabian Business, and its AI minister used IGF UAE 2026 to frame AI's next leap into the physical world alongside ethical governance. du launched a new data-centre sub-brand at GITEX Global, Microsoft UAE is expanding cloud and cybersecurity plays, non-financial free zones can now adopt DIFC/ADGM-style common law, and Trinidad & Tobago signed a $2.2 billion digital transformation deal with the UAE.",
+   "angle": "The Gulf is industrialising government-as-a-platform and exporting its digital-governance model — a fast-follower playbook for regional CIOs.",
+   "items": [
+    {
+     "title": "UAE to roll out AI-powered industrial permits and renewals from March 2027 - Arabian Business",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMWlhNXUza0E1SXEwVFVySUpKSE1jcjJqSjl3M1Y4Vmg5LXJROUdIaDhOc3dnUE81N3dZdEJQcVZaMkVyWVAxZFdXMGpXSFcwU2hjWHp2cG1DdjF5VkEzUm1ROXdTalBCZFNiTkVWT09EUzVhb29rRV9NckJxWlNZalhmb1lYZmxkNVJTOXdGZk1wMHNTZGY0d3JFdG51aU5jQVVXM2J2djV5aVFab0N3U0k0N0E3VmNvTF90al8zZHI1ZTdO?oc=5",
+     "source": "Arabian Business",
+     "time": "20:00",
+     "note": "AI-driven industrial permits and renewals start March 2027 (per Arabian Business)."
+    },
+    {
+     "title": "Du wraps GITEX GLOBAL 2026 with new data centres sub-brand and AI-powered strategic partnerships to fuel UAE’s future - Zawya",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRDdQdng2QmlRdnhxQ2JOVUtwN2M2aGhvaXV1Mzd6UW0zcXR1bUFrTW9OeTdDLTlBa19PcVdwVllZU0JpYldUbTM2U2lFUDQ3SHRHaUVIcFpUVWYyMmExQ3RPdHcxRzRwYzJIM0ZVcm10Z1ZyU0cwWkczakFRd1c0UUJjOWplN1l5Wm1lc25pQS0zUk15MWYteHZ3cDdaaVR1WXRkdXVrdzlwdXFwci1DaTJiU01BU2hZaWw5TE13anVyMi1HNXBremFEOG8zYmdoaXZSOVJ5cDF4TnJJeXlYZUtkVHJqSUNkdG9DZmlFbGtiOUJVWFF3aktxaXpDLTc3LS1nUHMxcUthUQ?oc=5",
+     "source": "Zawya",
+     "time": "12:00",
+     "note": "du unveils data-centre sub-brand and AI partnerships after GITEX (per Zawya)."
+    },
+    {
+     "title": "Microsoft UAE: AI transformation, cloud expansion and cybersecurity plans - News and Statistics - IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeUpTWEVEYU9HOF9YV1lWVVk2aDJWOTJ4YjFFZnUxeVVrZnJ0RUFzdDBDUW1lMlRlSTR4dnZxSnZoaEt3YjRYcUd4SkJlSk5GTFZVTEl4dlhyOWxrNTMxNnBYcFY5Z0VUNDJsVTZWbE1yZ0NEZDdobTZBUmhJNkRjd080aThYcUZSLVFSMFlvbFlFcXVNanJjLVFMckwwanlsQlA4LU5iM3p1VE80aWFremNtaHJpdkk?oc=5",
+     "source": "IndexBox",
+     "time": "14:11",
+     "note": "Microsoft UAE outlines AI transformation, cloud expansion, cybersecurity plans (per IndexBox)."
+    },
+    {
+     "title": "T&T signs $2.2 billion digital transformation deal with UAE - WINNFM 98.9",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYklQSmVGdkVqMTZiNHFBbTlUYVRHQ08tRTlUc0Y0cTIyR0hWeUVJbHFVZXpyMUNyX0RHTV9RdkNZVk1EekRFNzBIYkxKcm9MWDdMQmY5LUlZeTRSOTV5ZjhRbnpydDFBbGpSdi1FbE5ZSGtQQzZ2TUxVQmtBLWFOdDhzNEtsYUZZckU3Vm01WXI?oc=5",
+     "source": "WINNFM 98.9",
+     "time": "13:55",
+     "note": "Trinidad & Tobago signs $2.2B digital transformation deal with UAE (per WINNFM 98.9)."
+    },
+    {
+     "title": "'From AI's Next Leap into the Physical World to the Need for Ethical Governance,' UAE AI Minister Outlines the Future at IGF UAE 2026 - Press Trust of India",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOa29oa05rTWJuQ0hrX1J2RGRqMzFGRDExTjJqcExfR01FYldxR3BrbXdwTmtQRGRsbmFVVFZwTDE3NDVFNTJVa1ZNeV9MX3dpU1JoUFBPdWl1MzF6RDRGNEV3d0pqM2VyS0RjWHBEVnBqSTdfSm1VUU1fa3lXYmVsN0duRUQ0aTRHV3VHOXBiVE8wOHBJRTZoeFo1TWo3akxVNXAxY2haOW9LTjd1akVpTnJTT19jTm1oZjVGcGwwc2h3bkp2TGZiWjY3RHh4ZEVqdjYzOVZPU2lQYWFFWnN2bVB4QXczbGxGZ29UMkdsWUFXa2tfQ2s0ME5PVmN2cEtnR2t0NHBfZw?oc=5",
+     "source": "Press Trust of India",
+     "time": "07:08",
+     "note": "UAE AI minister: AI's next leap into physical world plus governance (per PTI)."
+    },
+    {
+     "title": "UAE Lets Non-Financial Free Zones Adopt DIFC and ADGM-Style Common Law - أراجيك - Arageek",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEJtaVdEOGJWWk1zVzFkUjJkWFBnVi1xMHF4RUo0QllQZjh4TlYya295WDlfc0E5WjFyczNIQXR2ZjhPOEFzTko5ek1zZVl2d0NEZHZLMXgxTl9INTl3T2hUN2kyZlZvTG9xY2JXOVZBQ1Q3M3RKdjlmOE43QnpLZzVpcXVDU2lGWW9FMi1jWHMybTctZkdkcDJUU19jZw?oc=5",
+     "source": "أراجيك - Arageek",
+     "time": "20:21",
+     "note": "Non-financial free zones can now adopt DIFC/ADGM-style common law (per Arageek)."
+    },
+    {
+     "title": "Dubai's Slate X Opens Early Access to an AI Platform That Turns a Plain-Language Description into a Working App - TechBullion",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTVNkbFo3NXhLbWt3cGNvUm40eDFlZ3laMFd5RlFYN1hSaVR5WUlZRGlrR1ZhVk9BWUVSQ21YWjROdGpWdzJnaG9KZTM2RWVxX25uS3VaSWE4UFF3V3lSX2dwV1QzUm9YeUVvQTJ1OWluVWc2RkJoZ0tEYWFMUWxkanJVZ3pqeGw5WEt5T2YwaWRhcncxM3J1VnRWS3hneGFKQ3A3b2h2aURGeHBRVHV6dUl4eklOeDhvYnRzTl9KTHdvU25SX1NUTldMYWhZRnRs?oc=5",
+     "source": "TechBullion",
+     "time": "20:45",
+     "note": "Dubai's Slate X: plain-language to working-app platform opens early access (per TechBullion)."
+    }
+   ]
+  },
+  {
+   "title": "Policy & leadership: Vance, investors, AI safeguards",
+   "signal": 72,
+   "summary": "Vice President Vance will tell top CEOs they must share AI gains with workers or risk a 'revolution' against American wealth and power, per Axios. Anthropic's earliest investor, Jaan Tallinn, tells the FT labs are 'walking off the cliff' on safety, Trump signed a memorandum using AI to bolster cybersecurity, and Exponential View frames the period as AI's 'bad news years'.",
+   "angle": "The political economy of AI — distribution of gains and safety — is now being argued from the White House and the investor suite, not just labs.",
+   "items": [
+    {
+     "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+     "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+     "source": "Axios AI+",
+     "time": "13:43",
+     "note": "Vance to CEOs: share AI gains or risk revolution; 'super intelligence' to explode productivity (per Axios)."
+    },
+    {
+     "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+     "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Jaan Tallinn says AI companies put profits over safety (per FT)."
+    },
+    {
+     "title": "Trump signs memorandum to bolster cybersecurity with artificial intelligence - SC Media",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSldHVUVpdVJaaFRNb3o0Z1hwaTZ5ckJza3J1LUtQQ2lpZUtmOVFuaWpsTE0tRkZycjI0YjQ2WHp6akxBWUgwZkUxdDNPQWdVaUh5OHZlY2RybkRkLUdvWWZaQnY3djBIa0tyanFXeEFMa3ctdmd3Z25WYkhPYjBxdkdwRmN2QVBZN1hOdEhqc3VjVTdOOTRsdkhVamZCMkNqdUttTGtHOS1VQQ?oc=5",
+     "source": "SC Media",
+     "time": "20:28",
+     "note": "Trump signs memorandum to bolster cybersecurity with AI (per SC Media)."
+    },
+    {
+     "title": "🔥 The bad news years of artificial intelligence - Exponential View | Azeem Azhar",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FeEU1TzVVU1pYZzREcTZNSXJ2d1hLYVI2RVctcHBJLWpkQjZCU0VjUEpHSzNNV00tWmw4VXhQWDZZeWdkMWtjMGlRdEZLRzNVRVpDV21BYUoxQm9rNENkZWhzQXBCemVVcHdzbGRNelA0OEN0aXJV?oc=5",
+     "source": "Exponential View | Azeem Azhar",
+     "time": "05:14",
+     "note": "Azeem Azhar frames coming period as AI's 'bad news years'."
+    }
+   ]
+  },
+  {
+   "title": "Frontier science: DeepMind biology, OpenAI math",
+   "signal": 58,
+   "summary": "Google DeepMind released an AI model that maps cellular signalling networks and will fund a postdoc applying AI to Glasgow cancer data; a DeepMind 'viral agent clusters' paper is drawing praise as a standout 2026 result. OpenAI posted 12 math preprints, including one touching the Riemann hypothesis, per The Defiant.",
+   "angle": "Frontier value is moving from chat interfaces into biology and mathematics — with agent-cluster research hinting at emergent teamwork between AIs.",
+   "items": [
+    {
+     "title": "Google DeepMind launches AI model to map cellular signalling networks - ET Enterprise AI",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbFY2NnctaG4zel9PVzFRWnhtN1RkbUZXMVJZQm5UWjlOeUlsa0ZaazE5b2l3QzhTa2ZLaHp1TEZNcUZUUnAwRjRaMHFWS1l6RTg1cEVNeHBXT09xenItREptamxUREdyZHNPZmtieHU3c1cwTEZUQW1qc2FySWtWNU9YeVNJbjc3Z1lSZVM1bVk3dmMza3diWHJLQmFaRDE0ZnV4LWpyMDlwSW85VDhXakc5eElzcU4yY2syWVRYZlB2c09YYmZWZm5XMlJEbFI2UUVlR20tWWJUczDSAeABQVVfeXFMTjVkQkM1UWltMVUtUkNhd2hfTXZwLXg1SjdPTTIxRWExcWpOdG9JS0RUMHRGY3QweXZsQ0NWTjA1TGlwbVpYdUpfNk1vTEpzZUZCMlFEdExoR2FOLUJBeDlMUWZmZVJad0g5UVN4UkJPdVZYaU1lcUp1bXFjZGUyejAxZjdUdlp4OW9wRUxmUHhLZkxOVzNHUHAxaUoxN2FzUFYyaEFISEw5Tm5NQ1dJUEc2bDZOYmZnWmEyaDEzUkdxNHp2MWFaTkpnZ3RrY2FheTI5TTJKb0Nic0ViN3hRRDc?oc=5",
+     "source": "ET Enterprise AI",
+     "time": "09:26",
+     "note": "DeepMind model maps cellular signalling networks (per ET Enterprise AI)."
+    },
+    {
+     "title": "Google DeepMind will pay for one AI postdoc to untangle Glasgow's cancer data - RuntimeWire",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVhlaV9yckhaZy1fU0NEN3A2Q2RPSVNPUHlhZTh4RmxaWXB3STRhak5INkhPOHpXdUphVV9ucDFIVTlBN0NRSVhRd0JHSmRkQmt2cVppR3dkVG1SREJIVG9UclkyOFR2NzQ4dUtTVUloNGNUd0ZhM3VWQmtqTWJEVmg3dmkyOVllQXFpT3pVR3NaUjF1Z0xqYUk4S3lpb2pCUkotTTBUTWFpZ01iN0E?oc=5",
+     "source": "RuntimeWire",
+     "time": "20:14",
+     "note": "DeepMind funds postdoc to apply AI to Glasgow's cancer datasets (per RuntimeWire)."
+    },
+    {
+     "title": "OpenAI Posts 12 Math Preprints, Including a Riemann Claim - The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaDdObFpYUjF4WGFwRy1OdTZRb195YnpvWnhWWmhUVkdaZzZnaHQ3dmo1R0N3UFNvMERMazJ5WHZHeUxJLUNLdGtfZ3ZUb1Bhbk5PZzFaYmFIOG1YSGdINlFMamhoR0ZIZUItNVhVdHY2aW5oQS1icURNX3hEcW1YYU44cE5yalk0clkzeEE4NW9fLWdM?oc=5",
+     "source": "The Defiant",
+     "time": "20:12",
+     "note": "OpenAI publishes 12 math preprints incl. a Riemann-related claim (per The Defiant)."
+    },
+    {
+     "title": "Google DeepMind Viral Agent Clusters Paper: One of the Coolest Research Works of the Year - 36氪",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNm94UEF0NXloMWo5MkdzYWdwcl9VcXZ5bFhweVhFVlQ5S3pRN21QTDBHV3d5d01OY242VW1HSGI1bGVXR1pGdXpFVW5pS3ZWd1Nz?oc=5",
+     "source": "36氪",
+     "time": "04:12",
+     "note": "DeepMind agent-clusters paper called a coolest-results-of-the-year candidate (per 36Kr)."
+    }
+   ]
+  },
+  {
+   "title": "Enterprise AI economics: where value accrues",
+   "signal": 52,
+   "summary": "McKinsey's MGI puts AI-driven value creation at up to $12 trillion by 2035 while warning value will shift between players; fresh McKinsey briefs cover AI infrastructure's next phase (space data centres, advanced cooling, nuclear) and Salesforce's venture-style AI Labs. a16z led a $660 million equity round for aerospace supplier Amca.",
+   "angle": "For CFOs: the value pool is enormous but the winners are not predetermined — infrastructure and distribution capture outsized share.",
+   "items": [
+    {
+     "title": "Business value and disruption from AI",
+     "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "MGI: up to $12T at stake by 2035; value will also shift between players (per McKinsey)."
+    },
+    {
+     "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
+     "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "Future AI infrastructure: space data centres, advanced cooling, nuclear (per McKinsey)."
+    },
+    {
+     "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+     "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "Salesforce's AI Labs runs like an internal venture firm (per McKinsey)."
+    },
+    {
+     "title": "Why OpenAI’s chief economist is bullish on humans",
+     "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "OpenAI's chief economist: human judgment converts AI investment to growth (per McKinsey)."
+    },
+    {
+     "title": "a16z leads $660m equity round for aerospace supplier Amca - Alternatives Watch",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0Y3S0pRc0k2UW5uNzFGT01WbERFbWNyWmRrdVZ3aHd6YWtTQXd6QlFXeTE1dDVUWUdZRi0ybjlONHc5d29raUxRdERDZ1VJSkNaSlhiQlkyWkZHUVQxeG9wdGV2MG53R2VNZkVxRjhmWEY3Rnlrb0E1OGZZRl9XT0ZMYmFaOWFpaE5Gd0N2ZnpPQ0RJMjdzWDU0TXplRElrMWt1MA?oc=5",
+     "source": "Alternatives Watch",
+     "time": "20:24",
+     "note": "a16z leads $660M equity round for aerospace supplier Amca (per Alternatives Watch)."
+    }
+   ]
+  }
+ ]
+}

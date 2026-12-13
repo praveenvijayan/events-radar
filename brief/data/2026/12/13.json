@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T03:43:55+00:00",
+  "lead": "The UAE has demonstrated an AI assistant issuing an industrial registration and permit, with the service set scheduled to expand in March 2027; the available account does not describe its approval controls or audit trail. That makes authority boundaries and human review the immediate design questions, not conversational polish. For Azure planning, Microsoft’s multi-region pattern offers a useful counterweight to building a full second platform by default: qualify regions against workload and data requirements, then enable only what is needed.",
+  "items": [
+    {
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex",
+      "also": [],
+      "source": "Microsoft Security Blog",
+      "tier": 1,
+      "published": "2026-12-12T03:20:24+00:00",
+      "track": "security",
+      "decision": "security",
+      "signal": 94,
+      "summary": "Microsoft reports that attackers using ARTEX and similar agentic offensive frameworks exploited critical ASP.NET and IIS vulnerabilities, and says one campaign moved from initial targeting to highly privileged cloud access in under three hours. It advises applying both security updates, then investigating for persistence and rotating potentially compromised machine keys and application secrets because patching alone may not remove access.",
+      "so_what": "Add agent-accelerated exploitation to incident exercises and verify the recovery runbook covers credential and key rotation after patching, not just vulnerability closure.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Design an Adaptable Multi-Region Azure Platform",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+      "also": [],
+      "source": "Azure Architecture Blog",
+      "tier": 1,
+      "published": "2026-12-11T16:55:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 89,
+      "summary": "Microsoft proposes extending an existing Azure landing zone by qualifying candidate regions against business value, mandatory data/compliance/policy requirements, workload needs and platform readiness. The design reuses governance, identity, policy, automation and monitoring; two of its four platform-service profiles need no local platform resources, and enabling a region does not itself move workloads.",
+      "so_what": "Trial its region-qualification and service-profile decision trees in the next Azure residency review, benchmarking them against your current landing-zone and disaster-recovery assumptions.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "arize-phoenix-evals: v5.0.0",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.0.0",
+      "also": [],
+      "source": "Arize Phoenix releases",
+      "tier": 1,
+      "published": "2026-12-12T10:47:19+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 84,
+      "summary": "Phoenix Evals 5.0.0, released on 12 December, adds online project evaluations and marks the change as a breaking change. The release notes do not specify migration steps or further operational details.",
+      "so_what": "Trial the new online evaluation path in a non-production project and review the breaking change against the Phoenix Evals 4.x setup before planning an upgrade.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "UAE to roll out AI-powered industrial permits and renewals from March 2027",
+      "url": "https://www.arabianbusiness.com/business/industries/uae-to-roll-out-ai-powered-industrial-permits-and-renewals-from-march-2027",
+      "also": [],
+      "source": "Arabian Business",
+      "tier": 2,
+      "published": "2026-12-12T20:00:59+00:00",
+      "track": "decisions",
+      "decision": "integration",
+      "signal": 80,
+      "summary": "Arabian Business reports that the UAE Ministry of Industry and Advanced Technology issued an industrial registration and permit through Mira Lab, part of the government’s Mira assistant platform. The ministry says industrial investor services—including permits and production-permit certificate issuance, renewal and amendment—are planned to be fully available through Mira from March 2027; the report gives no service-level or approval-control details.",
+      "so_what": "Use this as a concrete regional service-design case, but do not assume autonomous approval: ask what identity, human sign-off, audit, exception handling and appeal boundaries apply before using it as an operating model.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "also": ["https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"],
+      "source": "OpenAI News",
+      "tier": 1,
+      "published": "2026-12-09T00:00:00+00:00",
+      "track": "operations",
+      "decision": "cost",
+      "signal": 78,
+      "summary": "OpenAI estimates query-level resource use from July 2026 using a 0.1% sample of requests and data from three cloud providers covering more than a quarter of its inference capacity; it reports median electricity use of 0.33 watt-hours and median onsite water use of 0.002 millilitres per query. Its separate U.S.-site estimate for water consumed to generate electricity is a median 0.91 millilitres per query, and it also reports average and 90th-percentile figures.",
+      "so_what": "Use the report’s query definition and global-versus-U.S. boundary as a checklist when comparing provider sustainability claims; do not treat these medians as a workload cost without your own task mix and regional data.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "v3.68.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+      "also": [],
+      "source": "OpenAI Python SDK releases",
+      "tier": 1,
+      "published": "2026-12-12T04:27:21+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 70,
+      "summary": "OpenAI Python SDK v3.68.0 adds support for agent session expiration. The release notes do not state the expiration controls, timing or deployment availability.",
+      "so_what": "Trial the SDK change against your existing session lifecycle and cleanup tests before adopting it; the release note alone is not enough to set retention or expiry policy.",
+      "verify": false,
+      "off_list": null
+    }
+  ],
+  "watch": [
+    {
+      "title": ".NET MAUI - Simple Chat Client - Code Samples",
+      "url": "https://learn.microsoft.com/en-us/samples/dotnet/maui-samples/simple-chat-client",
+      "source": "Azure AI Foundry Docs (search)",
+      "note": "A minimal Microsoft.Extensions.AI client wires Azure AI Foundry into a MAUI chat UI; useful as a UI integration sketch, but inspect authentication, secret handling and failure paths before reuse."
+    }
+  ],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI"]
+  },
+  "candidates_seen": 25
+}

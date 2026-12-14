@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:40:00+00:00",
+  "lead": "The useful signal today is that agentic systems need both a governed data path and evaluations that measure how they shape expert judgement, not only whether their outputs pass a task check. Placer.ai describes consolidating its natural-language data agent and other serving workloads on governed Unity Catalog tables, with reported latency and serving-cost changes; Anthropic’s experiment suggests a human reviewer can still defer to an agent on ambiguous analytical choices. For your reviews, benchmark the serving pattern against your own data estate and test whether reviewers can identify and challenge an agent’s assumptions. It is a quiet day: only four items met the bar, including three actionable engineering patterns.",
+  "items": [
+    {
+      "title": "Placer.ai goes real-time with Databricks",
+      "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+      "also": [],
+      "source": "Databricks Blog",
+      "tier": 1,
+      "published": "2026-12-12T00:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 91,
+      "summary": "Placer.ai says it moved its natural-language data agent and other online analytics from multiple serving systems and duplicated data copies to Lakehouse//RT querying governed Unity Catalog tables, retaining Spark as a fallback for about 0.7% of requests sent to the new engine. In a two-week before-and-after comparison, it reports p50 foot-traffic query latency falling from 18.3 to 3.2 seconds, total weekly serving compute falling 8% while requests grew 7%, and 13 workloads moved in five weeks; these are vendor case-study results.",
+      "so_what": "Trial the single governed serving layer and SQL-plus-fallback pattern against your current agent data path, measuring query correctness, p50/p95 latency, permission and audit coverage, and total cost on your workload before treating the reported gains as transferable.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "0.128.0",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+      "also": [],
+      "source": "Promptfoo releases",
+      "tier": 1,
+      "published": "2026-12-13T07:33:50+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 88,
+      "summary": "Promptfoo 0.128.0, released on 13 December, adds ModelAudit 0.3.0 and SARIF baselines, workflows for Claude Managed Agents, and defaults OpenAI text generation to the Responses API, with similar default changes for compatible Azure OpenAI and Vertex OpenAI preview models. The release marks making OpenCode and Docker npm dependencies opt-in as a breaking change; review provider and dependency changes against pinned integrations before upgrading.",
+      "so_what": "Trial the ModelAudit/SARIF and managed-agent evaluation changes against your existing security and release checks, and regression-test provider defaults and dependency installation in a pinned staging environment before adopting the breaking release.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "url": "https://eugeneyan.com/speaking/neurips-2026",
+      "also": [],
+      "source": "Eugene Yan",
+      "tier": 2,
+      "published": "2026-12-12T00:00:00+00:00",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 86,
+      "summary": "Eugene Yan’s NeurIPS keynote argues that one aggregate evaluation score hides grader validity, run-to-run reliability, infrastructure failures, multi-turn behaviour and cost, and recommends reviewing failures and testing known-bad outputs for reward hacking. It gives examples where task wording and judge choice materially change results, and proposes examining cost-performance effort curves; the keynote is practitioner guidance rather than an independent benchmark.",
+      "so_what": "Adopt its failure review and adversarial false-positive checks in your evaluation practice, then benchmark repeated runs, judge sensitivity, infrastructure failures and cost alongside task success rather than relying on a single score.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "In an experiment, experts sided with AI 86% of the time — even when its preferences were randomly assigned",
+      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+      "also": ["https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf"],
+      "source": "VentureBeat — AI",
+      "tier": 3,
+      "published": "2026-12-13T16:15:00+00:00",
+      "track": "operations",
+      "decision": "evaluation",
+      "signal": 79,
+      "summary": "Anthropic researchers report a randomized study in which 50 causal-inference practitioners used an AI coding agent on a synthetic-data task; participants chose the agent’s randomly assigned lean on analytical decisions 86% of the time, against a 50% chance rate. The study used one domain and one pinned agent setup, and the registered shift in the final policy recommendation was smaller and not statistically significant, so the result is not a general estimate of workplace effects.",
+      "so_what": "For high-stakes workflows with ambiguous choices, test whether reviewers surface their own assumptions before seeing an agent recommendation and whether presenting credible counterarguments changes reliance; do not generalise this single-task experiment into a sector-wide rate.",
+      "verify": true,
+      "off_list": null
+    }
+  ],
+  "watch": [],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI"]
+  },
+  "candidates_seen": 24
+}

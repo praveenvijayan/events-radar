@@ -58,7 +58,7 @@
       "track": "operations",
       "decision": "evaluation",
       "signal": 79,
-      "summary": "Anthropic researchers report a randomized study in which 50 causal-inference practitioners used an AI coding agent on a synthetic-data task; participants chose the agent’s randomly assigned lean on analytical decisions 86% of the time, against a 50% chance rate. The study used one domain and one pinned agent setup, and the registered shift in the final policy recommendation was smaller and not statistically significant, so the result is not a general estimate of workplace effects.",
+      "summary": "Anthropic’s randomized study analysed 50 causal-inference practitioners using Claude Code on an observational-data task; across four analytical decisions, participants chose the agent’s randomly assigned lean 86% of the time, against 50% by chance, and an exploratory analysis found the assigned leans predicted 82% of final recommendations against a 61% majority baseline. The study uses one task and one model-and-agent setup, so it does not estimate deference across other work contexts.",
       "so_what": "For high-stakes workflows with ambiguous choices, test whether reviewers surface their own assumptions before seeing an agent recommendation and whether presenting credible counterarguments changes reliance; do not generalise this single-task experiment into a sector-wide rate.",
       "verify": true,
       "off_list": null

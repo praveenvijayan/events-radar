@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T02:00:18.900976+00:00",
+ "themes": [
+  {
+   "title": "Frontier lab goes public: Anthropic IPO closes",
+   "signal": 78,
+   "summary": "Anthropic completed its IPO, closing with full exercise of the underwriters' overallotment and a concurrent private placement, after a roadshow and public pricing. The listing turns frontier-lab pre-IPO financing into a public-market benchmark for AI company value. Axios ties the moment to a growing debate over whether superintelligence could or should rest with a single company.",
+   "angle": "Public markets now price frontier AI; watch how GCC sovereign capital responds to liquid AI equity.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO closed; underwriters' option to buy additional shares fully exercised, with a concurrent private placement."
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Pricing day marks Anthropic's debut as a public company."
+    },
+    {
+     "title": "The AI race's ultimate endgame: One company",
+     "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
+     "source": "Axios AI+",
+     "time": "13:53",
+     "note": "Axios: the superintelligence race could end in single-company control, with Anthropic in the lead."
+    },
+    {
+     "title": "Anthropic launches roadshow for proposed initial public offering",
+     "url": "https://www.anthropic.com/news/roadshow-launch",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic launched its IPO roadshow ahead of pricing."
+    }
+   ]
+  },
+  {
+   "title": "GCC buildout: Dubai record budget, Abu Dhabi data centres",
+   "signal": 75,
+   "summary": "The region's AI buildout is accelerating and being quantified: Dubai approved its largest-ever budget (AED403.5bn, $109.85bn for 2027-2029, spending up 33.3%), Microsoft is adding three data-centre zones in Abu Dhabi, and India-UAE electronics exports reached $5.28bn. The counterpoint: investors are reportedly wary of Saudi data-centre plans due to the Houthi missile threat.",
+   "angle": "Dubai's record budget and Abu Dhabi's data-centre pipeline give the state's AI bet hard numbers global newsletters skip.",
+   "items": [
+    {
+     "title": "Sheikh Mohammed approves Dubai’s largest-ever budget as planned spending rises 33.3 percent to $109.85 billion for 2027–2029",
+     "url": "https://economymiddleeast.com/news/sheikh-mohammed-approves-dubais-largest-ever-budget-as-planned-spending-rises-33-3-percent-to-109-85-billion-for-2027-2029/?utm_source=rss&utm_medium=rss&utm_campaign=sheikh-mohammed-approves-dubais-largest-ever-budget-as-planned-spending-rises-33-3-percent-to-109-85-billion-for-2027-2029",
+     "source": "Economy Middle East",
+     "time": "13:48",
+     "note": "Dubai's biggest-ever budget: AED403.493bn (~$109.85bn) for 2027-2029, spending up 33.3%; corroborated by The Arab Weekly."
+    },
+    {
+     "title": "Microsoft to Add Three Data Centre Zones in Abu Dhabi - CairoScene",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOWNhMHpqRGFSY2pXNl9QYmF0bmxicC1rdGZ6bjMtNFdDVTJhcFNSQ1VwNDBHc2RuYzVGWndtTXo0cFZvREI0LVZmdUNxcUhMOV85a2xId3N5U1Y2U2RnNVNSLVJsVlFRd1VOcWFXakhvU3R5UHgzaThwRjA5ekhpdHhEUG1VbkEzZUNadE9n?oc=5",
+     "source": "CairoScene",
+     "time": "10:36",
+     "note": "Microsoft adding three data-centre zones in Abu Dhabi."
+    },
+    {
+     "title": "Threat of Houthi missiles makes Saudi data dream a hard sell for investors - The Observer",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORnR1ekJxM0RfQjRWbklHS1VMVzVxSFVBeklDLXRCSW5PMFByWTdJVU9NUWZZZnJ5MXBzQTVtUXFaY3JmbVVwQkNEMGN0aUZtemZuWm56Zk9zZ19DRmpxSVZDa1FsdkxDcFNwZ0tfSzh4SXNkQVdaUm5FNkdPR0NXRWZfbVZVY0JuQXJiZ1RGZW1zM2pCeWZmZGUzRGk1b0xzalo4MEdhWTZIVFhhdW5mRDkyTjBDUmFEWUxZ?oc=5",
+     "source": "The Observer",
+     "time": "06:32",
+     "note": "The Observer: Houthi missile threat makes Saudi data-centre buildout a hard sell for investors."
+    },
+    {
+     "title": "UAE’s pace of AI adoption is ‘second to none’ - Gulf Today",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGNvQVN4QjB4Mlk4bmNfSDhWYUZoWkpZdFBJWUhyeXpKZWcxWlV2STJCbDQ3dWtERWxHc3BDdjVCUGU0SlNyaGNtb0xBY2ZkaFFXWl9FUU82dzRhVHQxSG5pNm1mRkdtWksxRm1QWUQyVEF1TGFMX1JSS0RhWWRQSk5IWEV5akxWYUcw?oc=5",
+     "source": "Gulf Today",
+     "time": "15:22",
+     "note": "Gulf Today: UAE AI adoption pace touted as among the fastest anywhere."
+    },
+    {
+     "title": "India-UAE tech trade grows as electronics exports reach $5.28 billion - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOam5qY3VBV0VZdWhvZHRER21NeGRLQkt1dmFDSTNJd3ZjSHN1S1pVTk05XzlXWjN2aUJ6TVNYbzZDUjVlSEd5cmRaemNudmFYclRONk9wOWRuYTE2MVBWSnBkN3dYSUpER1lCMWlQTmNYQ3JQTUtJYzl5Q1psUk5IQ1JoS1pWZnliVDQ4bVhtenRDOXp2VmdUVXVfUE90QzRucUlhb0hDdG15SUxic3BF0gG_AUFVX3lxTE9tUTZTVW5kR1J1R2Fpb1JmSl9wVXBfWFo0bV9rclg4MkRlTU1ON0trTUdjdFZlRFdDU21vbnpQU25WTjlzUnRmVkJpX0JZYVI4VmxTSF9lUFJnSG5DOXZ4SWZIOUFIcjc1RnlialdDYktWQ0tnVDdIWF9NOE1KZ2x3YllHQjgycFN2NVNvSmhJOWVBcE1Ta1czUnhPZzlCSVBubFRFcm5LYmNkTFpVNDM1TWowdDJxckptVUl6Zjhr?oc=5",
+     "source": "Gulf News",
+     "time": "11:06",
+     "note": "India-UAE electronics exports hit $5.28bn as tech trade deepens."
+    },
+    {
+     "title": "Over 12 Days.. Startup Investments Rise to $47.2 Million with Artificial Intelligence in the Spotlight - entARABI",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM01Ya3A0dWEwNUNXdGVWa3ZrT0xndm5xQWxGZ3lCWWxiNFl6ZEJBaXNmMS00am1iMkU5Q1lFbkdkTy1GSkRuSXM4VER4Y0dDMlNtemVobnlRWUhuMWF0MG1QQ2FqdjVSVjRwSXJfZFAtT0dRNjE4SGdmQjljQ2NWeWhqTkc5NWE0amNqa2k4MzFELXpXZFUxbW9VYjJNLWxtZHE5VkJ6cWo?oc=5",
+     "source": "entARABI",
+     "time": "15:19",
+     "note": "MENA startup investments reached $47.2M over a 12-day stretch, AI in the spotlight."
+    },
+    {
+     "title": "Neurovia AI, Cross Point Partner for UAE Rollout - Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUFmZXBzcWJQaWRPVlg4SXhwUmNXS2Vha2tUYVJxTzUyYk54QnFxRWVnXzA2Mm9YY2JzVmpMd3dhQlBIc0NoYWZ3TTVvbDlydFF1RFphYnd1bWo5WGhqMnB5QlBSczd2V3lHZ1puTnNoSUVwTU83MHFELU5laEtRRWc1ZkRzWmVBQ2lqQzhHU1dsZw?oc=5",
+     "source": "Briefs Finance",
+     "time": "11:00",
+     "note": "Neurovia AI and Cross Point partner for a UAE rollout."
+    }
+   ]
+  },
+  {
+   "title": "AI capex becomes a credit story: $200bn chip debt",
+   "signal": 72,
+   "summary": "AI capex is increasingly financed by debt secured against chips: FT reports chip-backed AI loans have passed $200bn, an asset class set to outpace data-centre debt, with lenders exposed to chip depreciation. The boom is also lifting computer prices at more than twice headline inflation in the US, Eurozone, Canada and UK. Nvidia's shift to renting out chips (The Information) and open-weight models taking 62% of AI traffic (The Neuron) both point to a maturing, cost-driven market.",
+   "angle": "The $200bn chip-backed debt market is AI's hidden leverage point - a CFO- and lender-grade story.",
+   "items": [
+    {
+     "title": "Chip-backed AI debt deals surpass $200bn",
+     "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:00",
+     "note": "Chip-secured AI loans now exceed $200bn; may outpace data-centre debt; lenders face chip-depreciation risk."
+    },
+    {
+     "title": "AI boom drives record rise in computer prices",
+     "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Computer prices rising at over twice headline inflation in US, Eurozone, Canada, UK."
+    },
+    {
+     "title": "Nvidia’s Shift to Renting Out Chips Could Slow Neocloud Shakeout - The Information",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOURFYmxCNnZKd2d5UXBYTVlPaVotVko3ZnRlY19kaGNsNkwyaWxMdGxwRERqUmRWd3NWT19LeW5YMnJ5ZERPajVFX3JIVDBRSHhySXRib3Uwb1pCem5vQ2NEVFkwRDloWU1xaFBJMXl6R09FcU1Zc0dFdWFnWW5KNGhVZTBlNlZ0cnBtZmkxeWEzajh0N0haX3NPOU1kRjV3N0tUbGstVjlkcy04dmprWg?oc=5",
+     "source": "The Information",
+     "time": "17:31",
+     "note": "Nvidia renting out chips could slow the neocloud shakeout."
+    },
+    {
+     "title": "7 hours ago 😺 Open-weight models took 62% of AI traffic PLUS: How DoorDash, Zapier, and Airbnb decide which jobs need a pricier model.",
+     "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Open-weight models carried 62% of AI traffic; firms weigh when pricier models are worth it."
+    }
+   ]
+  },
+  {
+   "title": "Policy divergence: US push, Beijing caution, UN and AU",
+   "signal": 68,
+   "summary": "Washington and Beijing are diverging: Microsoft's Brad Smith urges the incoming Congress to legislate AI guardrails faster, while Bloomberg reports Xi's government flagging AI-bust risk amid the US standoff. Progressives (per Axios) are challenging the AI-arms-race consensus with China. A UN report outlines AI risks to children, and Australia's PM urges human control of AI amid a wave of cyberattacks.",
+   "angle": "US bullish vs Beijing cautious on AI risk is an under-covered geopolitical signal for GCC sourcing decisions.",
+   "items": [
+    {
+     "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+     "source": "Bloomberg Technology",
+     "time": "18:25",
+     "note": "Microsoft President Brad Smith urges incoming Democratic-led Congress to speed up AI regulation."
+    },
+    {
+     "title": "AI Crash Risk Gets Xi’s Attention as China Faces Off With US",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+     "source": "Bloomberg Technology",
+     "time": "05:00",
+     "note": "Bloomberg: Xi's government signals caution on AI-bust risk while US stays bullish."
+    },
+    {
+     "title": "The left wants AI to reshape America's national security agenda",
+     "url": "https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren",
+     "source": "Axios AI+",
+     "time": "13:20",
+     "note": "Axios: progressives challenge the idea US security depends on winning the AI arms race with China."
+    },
+    {
+     "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Vbi0td25ha05yNnhOQl9JTzN0ZEdZV0YyZzRlcXN1bjVXLXlfYzB1RXI3ZW5nX1p5UGRzMjJIOXZQaGUyd3BlM2V1SDBWZFhnUjZOOUpFVnQxZWt1M1Z1TUZNbk90SE41eVBFQ2Y0QUlWcHM?oc=5",
+     "source": "The New York Times",
+     "time": "00:00",
+     "note": "UN report outlines AI's potential for child harm."
+    },
+    {
+     "title": "Australian prime minister urges human control of AI amid wave of cyberattacks - Modesto Bee",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80SGhEMDhPaFVGRWNvSnFJSXNXM2w5ZGlNLVYxaW5kNzgzRWplMTlpTkowcTFJaWVkdndGMjlVeG1Ec1ROZHA4NHg1bzJyMkpEdk1YTDNrY3V6d3V0TG9KTzJkV3k0Y0FzS1E?oc=5",
+     "source": "Modesto Bee",
+     "time": "23:38",
+     "note": "Australian PM urges human control of AI amid a wave of cyberattacks."
+    }
+   ]
+  },
+  {
+   "title": "Frontier model wave: Opus 5.5, Haiku 5.5, AlphaFold Kinome",
+   "signal": 62,
+   "summary": "Anthropic shipped a full model refresh: Opus 5.5 leads agentic coding and costs 40% less to run than Opus 5, with Haiku 5.5 for high-volume work and Fable/Mythos 5.2 for coding, finance and sciences. Google DeepMind released AlphaFold Kinome (154M kinase predictions across six species), and OpenAI drew attention with an extended Riemann hypothesis proof. Capability advances keep arriving at falling cost.",
+   "angle": "Model launches are being priced per task, not per capability - the Opus 5.5 pricing cut is the tell.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Opus 5.5 leads agentic coding and knowledge work; 40% cheaper to run than Opus 5."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Haiku 5.5: fastest, most capable small model, built for summarization, subagents, browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fable 5.2 and Mythos 5.2 set a new bar in coding, finance, and the sciences."
+    },
+    {
+     "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species - MarkTechPost",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNdIBpAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNQ?oc=5",
+     "source": "MarkTechPost",
+     "time": "10:25",
+     "note": "DeepMind's AlphaFold Kinome: 154M kinase predictions across 6 species."
+    },
+    {
+     "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5",
+     "source": "The Decoder",
+     "time": "11:22",
+     "note": "Math professor calls OpenAI's extended Riemann proof 'a psychedelic dream conjured up by a superhuman AI'."
+    },
+    {
+     "title": "Google DeepMind will pay for one AI postdoc to untangle Glasgow's cancer data - RuntimeWire",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWVhlaV9yckhaZy1fU0NEN3A2Q2RPSVNPUHlhZTh4RmxaWXB3STRhak5INkhPOHpXdUphVV9ucDFIVTlBN0NRSVhRd0JHSmRkQmt2cVppR3dkVG1SREJIVG9UclkyOFR2NzQ4dUtTVUloNGNUd0ZhM3VWQmtqTWJEVmg3dmkyOVllQXFpT3pVR3NaUjF1Z0xqYUk4S3lpb2pCUkotTTBUTWFpZ01iN0E?oc=5",
+     "source": "RuntimeWire",
+     "time": "20:14",
+     "note": "Google DeepMind to fund one AI postdoc to untangle Glasgow's cancer data."
+    }
+   ]
+  },
+  {
+   "title": "Markets: AI-trade doubt, chip M&A, family-office moves",
+   "signal": 52,
+   "summary": "Markets are repricing AI risk: year-end equity sentiment is soft and Treasury demand is rising on AI-trade doubts (Bloomberg). Capital still flows into chips - Samsung is weighing a ~$226M stake in Korean designer Rebellions - while Azim Premji's family office diversifies into infrastructure. In Washington, a lawmaker wants an intelligence assessment of alleged Nvidia chip diversion to China.",
+   "angle": "",
+   "items": [
+    {
+     "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video",
+     "source": "Bloomberg Technology",
+     "time": "01:09",
+     "note": "AI-trade doubts and Fed uncertainty boost Treasury demand as growth cools."
+    },
+    {
+     "title": "Tycoon Premji’s Family Office Bets on Infrastructure Assets",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/tycoon-premji-s-family-office-bets-on-infrastructure-assets",
+     "source": "Bloomberg Technology",
+     "time": "00:30",
+     "note": "Azim Premji's ~$20bn family office steps up infrastructure bets beyond equities."
+    },
+    {
+     "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
+     "source": "Bloomberg Technology",
+     "time": "06:45",
+     "note": "Samsung mulls ~300bn won ($226M) equity stake in AI chip designer Rebellions."
+    },
+    {
+     "title": "Rep Quigley Seeks Nvidia National Security Assessment",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+     "source": "Bloomberg Technology",
+     "time": "15:44",
+     "note": "Lawmaker seeks independent Nvidia national-security assessment over alleged chip diversion to China."
+    }
+   ]
+  },
+  {
+   "title": "Cyber resilience: Australia attack wave, HK AI scans",
+   "signal": 45,
+   "summary": "Australia's cyberattack wave escalated: Woolworths can't give a timeline for resuming online shopping, fertility-clinic patient data was published, and Origin Energy joined the list of breached companies (Bloomberg). Hong Kong is responding with AI security scans of nearly 600 firms. Governments are converging on AI-enabled defense even as they spar over model rules.",
+   "angle": "",
+   "items": [
+    {
+     "title": "Australia Cyberassault Escalates With Origin Hack, Leaks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers",
+     "source": "Bloomberg Technology",
+     "time": "21:19",
+     "note": "Bloomberg: Australia attacks escalate - Woolworths outage, Monash IVF leak, Origin breach."
+    },
+    {
+     "title": "Origin Energy Investigates Cyber Breach at 1Bill Subsidiary",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary",
+     "source": "Bloomberg Technology",
+     "time": "22:22",
+     "note": "Origin Energy probes unauthorized access at its 1Bill billing subsidiary."
+    },
+    {
+     "title": "Hong Kong government launches AI security scans for nearly 600 firms - China Labour Bulletin",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNalRTNm9FMGg1emFWXzluNlZNOHpFc0VyWDJYTktiazRmQ2ZpZUtGeHZEaEdyc3FaNHUzdGFzd1ZOSVRaNC00QXMyMGxnaDlia3ZGeDhYdnUzZ1hWcUpOVjBEanpCNlBhaDdRc3BZQ1hRWWZFLV80cnZ0UlRsbkJxTEpwNUNQYjBzMm5EOUxjVDZMRFV3MkhJRHlpY0dxejVqcEtOaDNfVVh6MnV1a05JNDhiYw?oc=5",
+     "source": "China Labour Bulletin",
+     "time": "13:26",
+     "note": "Hong Kong launches AI security scans for nearly 600 firms."
+    }
+   ]
+  }
+ ]
+}

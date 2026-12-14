@@ -13,7 +13,7 @@
       "track": "patterns",
       "decision": "trial",
       "signal": 91,
-      "summary": "Placer.ai says it moved its natural-language data agent and other online analytics from multiple serving systems and duplicated data copies to Lakehouse//RT querying governed Unity Catalog tables, retaining Spark as a fallback for about 0.7% of requests sent to the new engine. In a two-week before-and-after comparison, it reports p50 foot-traffic query latency falling from 18.3 to 3.2 seconds, total weekly serving compute falling 8% while requests grew 7%, and 13 workloads moved in five weeks; these are vendor case-study results.",
+      "summary": "Placer.ai says it moved its natural-language data agent and other online analytics from multiple serving systems and duplicated data copies to Lakehouse//RT querying governed Unity Catalog tables, retaining Spark as a fallback for about 0.7% of requests sent to the new engine. It reports foot-traffic query p50 latency falling from 18.3 to 3.2 seconds, total weekly serving compute falling 8% while requests grew 7% on average, and about 13 workloads moved in five weeks; these are vendor case-study results.",
       "so_what": "Trial the single governed serving layer and SQL-plus-fallback pattern against your current agent data path, measuring query correctness, p50/p95 latency, permission and audit coverage, and total cost on your workload before treating the reported gains as transferable.",
       "verify": false,
       "off_list": null

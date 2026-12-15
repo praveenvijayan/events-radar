@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T02:00:16.900076+00:00",
+ "themes": [
+  {
+   "title": "Anthropic goes public, banks pile in with Buy calls",
+   "signal": 85,
+   "summary": "Anthropic closed its initial public offering with the underwriters option fully exercised and a concurrent private placement, becoming the first frontier lab to hit public markets. Wall Street responded by opening coverage with 46 of 50 lenders and research groups issuing Buy ratings once the quiet period ended.",
+   "angle": "First frontier-lab IPO resets how the sector is valued and disclosed.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO closed with full exercise of underwriters option plus a private placement"
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic PBC priced its Class A common stock"
+    },
+    {
+     "title": "Wall Street banks bullish on Anthropic as quiet period ends",
+     "url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "18:30",
+     "note": "46 of 50 analysts opened coverage with Buy ratings"
+    }
+   ]
+  },
+  {
+   "title": "Model wave: agentic coding, desktop agents, small models",
+   "signal": 78,
+   "summary": "Anthropic shipped Opus 5.5, Haiku 5.5 and the Fable/Mythos 5.2 pair, positioning them for agentic coding and high-volume subagent work; Opus 5.5 runs 40 percent cheaper than Opus 5. OpenAI countered with Skydive, which lets ChatGPT see and operate a Mac in real time, and DeepMind showed video models can learn visual tasks from a few examples.",
+   "angle": "Inference cost and agentic capability are the new model battleground.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Leads agentic coding and knowledge work; 40 percent cheaper than Opus 5"
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fast small model aimed at summarization, subagents, browser use"
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "New bar claimed in coding, finance and sciences"
+    },
+    {
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "source": "OpenAI News",
+     "time": "18:00",
+     "note": "ChatGPT sees and operates a Mac in real time via typed or voice instructions"
+    },
+    {
+     "title": "Google DeepMind finds video models can learn visual tasks from a few prompt examples - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3dXRfcUVibTlPQXpGMmpDSXpDZ2l3VVlOeV9fclJLSWlEeFl4eHE0a1VkcWhRcHpKd19UUjRWb3VzOG1DOXp0YVBITVpvWVBfNUwzblFxZ21aLVdaY0lnRDkyeEJsZkcxUllLV2ExRTczV3R4UXBQRQ?oc=5",
+     "source": "Crypto Briefing",
+     "time": "01:21",
+     "note": "DeepMind finds few-shot visual task learning in video models"
+    },
+    {
+     "title": "Dec 13, 2026 😺 Open-weight models took 62% of AI traffic PLUS: How DoorDash, Zapier, and Airbnb decide which jobs need a pricier model.",
+     "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Per The Neuron: open-weight models took 62 percent of AI traffic"
+    }
+   ]
+  },
+  {
+   "title": "Frontier labs flag encryption break, push post-quantum",
+   "signal": 76,
+   "summary": "Anthropic and OpenAI published joint statements on advances in cryptography and on transition to post-quantum cryptography, warning that AI-accelerated cryptanalysis threatens current encryption. Axios reports the NSA coordinated the disclosures, delaying industry briefings by roughly six to seven weeks, and the UAE has begun its own national PQC migration.",
+   "angle": "Quantum-era encryption risk is now a C-suite and sovereign agenda item.",
+   "items": [
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "OpenAI and Anthropic warn on recent advances in cryptography"
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Paired statement urges transition to post-quantum cryptography"
+    },
+    {
+     "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+     "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+     "source": "Axios AI+",
+     "time": "10:00",
+     "note": "Per Axios: NSA coordination delayed briefings by up to seven weeks"
+    },
+    {
+     "title": "UAE accelerates national post-quantum migration with new strategic collaboration",
+     "url": "https://economymiddleeast.com/news/uae-accelerates-national-post-quantum-migration-with-new-strategic-collaboration/?utm_source=rss&utm_medium=rss&utm_campaign=uae-accelerates-national-post-quantum-migration-with-new-strategic-collaboration",
+     "source": "Economy Middle East",
+     "time": "15:59",
+     "note": "UAE Cyber Security Council, QuantumGate and CPX collaboration on PQC"
+    }
+   ]
+  },
+  {
+   "title": "Gulf AI infrastructure build-out accelerates",
+   "signal": 74,
+   "summary": "Microsoft added three Abu Dhabi data-centre zones, doubling its UAE footprint to six, while an Omantel-led consortium plans a 1.5 billion dollar Nvidia-based AI data centre. The UAE also moved data-centre licensing to the National Telecommunications Authority, signalling a more consolidated sovereign-cloud posture.",
+   "angle": "Hyperscaler capacity is flowing into the Gulf; licensing is tightening.",
+   "items": [
+    {
+     "title": "Microsoft Adds Three Abu Dhabi Data Centre Zones, Doubling Its UAE Footprint to Six - أراجيك - Arageek",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1IzMlZveE5WVG9hdFdGN0toOXpET1VPM0ViTGdleVlMMmRQTmQ0U1d3WVpSSzVpU0pQQTNpWGxDSGxXdm95MVZiVDRmdTh4Nm1HeTdNZ1AzUXY3QnllaTFRRk5kVXN0UVRqYjhCTENVaDRXU2hUak92d1hneHhDNGRtZ0ZTa3dDTXg4Q0puWGMzNndSajdnWVVUZFl5dDc2dEdvbEJlX3NVUlpIUnc?oc=5",
+     "source": "أراجيك - Arageek",
+     "time": "13:55",
+     "note": "Microsoft doubles UAE data-centre footprint to six zones"
+    },
+    {
+     "title": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report - Forbes Middle East",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN2hadzNQRkRIWDEyOGc2TGRMdDZMNjhYU1JoVHhKN2QwSWtGVkpmNDVBVUNPZ21Ta2tqSkY0ZlZIOVlaNVpRd0g1OVQyUkpLeGtuT3lEYmJ5b3pfY0JGLVNoSEFTdzE4ZU9sanNmUVNuaFgzU3o4aXRlWml4U3lzWDBfbU9tblo1ZlA4eHNpSGdEMWJVaHV3VU9QMWJiTlhMRjZDYjRLTnd5bFJmLWJvYTJ4VVhlWlJMLWxzY2lhaFdXcjkxZ2FvdmZ2eWpmVG9aNHgyMjNsNDFIb1poUlhwZHJsUXNfeC1Qdl8tN25mb1pWblFQQ0hRc2ZBSnJqUQ?oc=5",
+     "source": "Forbes Middle East",
+     "time": "10:19",
+     "note": "Per Forbes ME: 1.5 billion dollar Nvidia-based AI data centre planned"
+    },
+    {
+     "title": "UAE moves data center licensing to National Telecommunications Authority - W.Media",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdU5SQ28zRjJrVXNPZ3ZkcUkzS1lWQm1OeXN3TzBVdkFBT1l4OE9iZEJka0JQSVFMNFhTLW43bTZobDRUNUVNb2FYQ2xOVl9rckZuTGl1NVJZVlpUSkR5emRmc0RMbVBHRGFTUHdGak0tZjY1NlpaMkZXU0hPUzlIeU9wZTV6YlJzWm1yLUR6WTBMYUE?oc=5",
+     "source": "W.Media",
+     "time": "09:59",
+     "note": "Licensing moves to the National Telecommunications Authority"
+    },
+    {
+     "title": "Abu Dhabi's $10 billion hunt turns to India: Which sectors are attracting the big money? - The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd0F1ME1iUWY4ZER2WDhqNDliNVpHUkUwUG42NTdmX2s0WVA4cVVBZkZKZ0FfVkxHampiZ0k4SktDaG9NQXhRN1gxUkktZ1lKNmtSNExQTE5lMDhmZjN5NTNwYlI3WlZkbmotZzR1NG1BY3JManBhckJkSzdWQXNBc2Z6RGRyTVZkc2U2SklvNWJsUm1TeVdrR2Z6c21oaDBZUjlqZmxhOTB5d2w4RXZYZUp4N19pVVdoN3R3Rzk4U0RJaGxPTHVzS0RVN0lhZVNDWnB3amlXdzNPbkdwdEpfVGdKREpGN3pRcWJhX25lZkEzNHPSAfgBQVVfeXFMTjU3TnljdGZFWWYtNUpFX19IdTJxMkc0VngwVXBDYzdRekJhNUMtVWxaSldqUUhHUEVDb1F1cDM0UFM1Y3lpUVo2WTBoR1ZGMGdnT0UtYTdXLVFRQnZNUGxsRGJmOW9GeHlkajd1Vk9adEZ2ZXE3NTA0S08weHh6c0R5NWlLMnN5R2d4LTVZSWlfaDRHdU5SWmd6dGlWMmFzZ21SSTd2SnZBQWJkNDdEVHFDN0EzOGZ6WnJGMWNFMzM0dk9uTjk1cTFub09XN2ZmZkJQX3ZtdWFoNFlZME9qQVc5Y0RablRuRkFEdGljZGQxeXBEM3B4YnU?oc=5",
+     "source": "The Economic Times",
+     "time": "09:08",
+     "note": "Per Economic Times: Abu Dhabi 10 billion dollar investment push targets India"
+    },
+    {
+     "title": "UAE ambassador says $1.4 trillion deal with US exceeded targets — The National - UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOExDSWhzT3hxZnFLRUZYSTJiclFWMkFqek5DYXBaWnR5WXRPMWhpMGlUbkVQMWJ0R1Y3RDEyc2kzWWN4Q0gwandWOUk1VnpNQlFjNGZqVm83OG83NVhFdkNYdHdieWtsWHd4VWJHMGFXeTRSM3JrZldxcHluOWFOUEI5MDBmbkdPSl90QUNrM2ptbzdEYjZ1MjcyOGFQdXA1RTNlOXdUT0FoYnIzNGgxR2w4RzlPMXc?oc=5",
+     "source": "UA.NEWS",
+     "time": "15:52",
+     "note": "UAE ambassador says US deal beat its targets"
+    }
+   ]
+  },
+  {
+   "title": "G20 turns to AI governance; UAE at the table",
+   "signal": 70,
+   "summary": "At the Miami G20, European leaders sought China's Xi Jinping on AI risk even as Washington-Beijing dialogue stalled over chip-export rules, and UK PM Andy Burnham warned a dangerous AI incident could be weeks away. The Crown Prince of Abu Dhabi delivered the UAE address at the opening session, keeping Gulf states inside the governance conversation.",
+   "angle": "AI governance is now a top-table geopolitical file, Gulf voices included.",
+   "items": [
+    {
+     "title": "Europe Looks to China’s Xi to Manage Global AI Risks Together",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand",
+     "source": "Bloomberg Technology",
+     "time": "20:11",
+     "note": "Per Bloomberg: EU leaders court Xi on AI risk at Miami G20"
+    },
+    {
+     "title": "Burnham Urges Trump, Xi to Embrace ‘AI for Good’ Approach",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/burnham-courts-xi-ai-bosses-in-delicate-bid-for-safety-accord",
+     "source": "Bloomberg Technology",
+     "time": "17:00",
+     "note": "Per Bloomberg: UK PM warns dangerous AI incident could be weeks away"
+    },
+    {
+     "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+     "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "10:32",
+     "note": "Per FT: chip rules complicate US-China AI talks"
+    },
+    {
+     "title": "Crown Prince of Abu Dhabi delivers UAE address at opening session of G20 Summit in Miami - مكتب أبوظبي الإعلامي",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTlZKSVVxOW5kbmtiZmxIZ0wxZWxBclVmUjlwSEVHQTREZHBBMGFiUG1adkhhdEhRXzBiSVVvbVNKQWsyeEJrTFpfOXJaT2IwS1g3T1JWMHIxQU5uVWlBMjkzSFRfWVFBdkFaRk4yd3lZek9LblMwR0g1TUdsRVNYNXQ0cGJvZ3pWOVFrMVZ4LTRKdHVRNUpnNVNqZ1E5bHFZUFpsdmVzS3FVUVlneGRMbFNDdXJObk5YbUprVzRFMDd6aVVHRGpVMUR3VVAtNkwzRWNhWE9Zc2FIN0U?oc=5",
+     "source": "مكتب أبوظبي الإعلامي",
+     "time": "18:49",
+     "note": "UAE address delivered at G20 opening session in Miami"
+    }
+   ]
+  },
+  {
+   "title": "AI-powered cyberattacks surge, boards on alert",
+   "signal": 62,
+   "summary": "Executives describe an AI-amplified wave of attacks beginning in November as just the prelude; Australia's biggest retailer took a 117 million dollar sales hit and UK platform AJ Bell was breached days after a rival. OpenAI pledged help for Australian defences as governments weigh AI's dual-use security role.",
+   "angle": "AI tools are cheapening offensive cyber; incident response is a board issue.",
+   "items": [
+    {
+     "title": "AI-powered hacking tools behind recent surge in attacks",
+     "url": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "13:15",
+     "note": "Per FT: execs call the November attack wave just the prelude"
+    },
+    {
+     "title": "Australia’s biggest retailer takes $117mn sales hit from cyber attacks",
+     "url": "https://www.ft.com/content/82fca8ee-ecdf-4170-a78f-896cda73e5d0?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "06:03",
+     "note": "Per FT: 117 million dollar sales hit for Australias largest retailer"
+    },
+    {
+     "title": "OpenAI Vows to Help Australia’s Defenses as Cyberattacks Drag On",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-vows-to-help-australia-s-defenses-as-cyberattacks-drag-on",
+     "source": "Bloomberg Technology",
+     "time": "01:55",
+     "note": "Per Bloomberg: OpenAI reviews how its models were exploited by hackers"
+    },
+    {
+     "title": "AJ Bell hit by cyber attack",
+     "url": "https://www.ft.com/content/36fb060d-0837-4387-87a8-8ddd108de413?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "16:06",
+     "note": "Per FT: breach follows hack at rival Hargreaves Lansdown"
+    }
+   ]
+  },
+  {
+   "title": "AI capex and credit: debt stacks, cloud doubles",
+   "signal": 58,
+   "summary": "Chip-backed AI debt deals have surpassed 200 billion dollars as a new asset class that could outpace data-centre debt, while Oracle more than doubled cloud revenue on AI demand and said it completed its OpenAI project early. AI expansion is even reshaping dollar flows, with Bloomberg coining a technodollar for Asia's AI riches.",
+   "angle": "The financing layer of AI is maturing and with it new risks.",
+   "items": [
+    {
+     "title": "Chip-backed AI debt deals surpass $200bn",
+     "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "19:09",
+     "note": "Per FT: over 200 billion dollars; lenders exposed to depreciation risk"
+    },
+    {
+     "title": "AI Boom Turns the US Currency Into ‘Technodollar’ With New Risks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+     "source": "Bloomberg Technology",
+     "time": "23:30",
+     "note": "Per Bloomberg: AI boom creates a technodollar dynamic and new currency risk"
+    },
+    {
+     "title": "Oracle says it completed OpenAI project early, boosting investor outlook",
+     "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:34",
+     "note": "Per FT: Oracle says OpenAI project delivered early, boosting investor outlook"
+    },
+    {
+     "title": "SmartNews Drops on Tokyo Debut After Its IPO Cuts 80% Valuation",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/smartnews-drops-on-tokyo-debut-after-its-ipo-cuts-80-valuation",
+     "source": "Bloomberg Technology",
+     "time": "00:20",
+     "note": "Per Bloomberg: AI news app IPO cut 80 percent off peak valuation"
+    }
+   ]
+  },
+  {
+   "title": "US Congress moves on AI guardrails",
+   "signal": 56,
+   "summary": "Senators introduced a bipartisan bill to regulate advanced AI while House Democrats face coordinated pressure, including a proposed select committee and lobbying from an AI safety group urging a development freeze; Microsoft's president publicly called for regulation. The regulatory window is opening on both sides of Congress.",
+   "angle": "AI rule-making is moving from debate to legislative drafts.",
+   "items": [
+    {
+     "title": "Senators Introduce Bipartisan Bill to Regulate Advanced AI - The Information",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOWtndk12bFhIRmJYa1pyT2QwTzJ5ODVaVS1jaGg3VVE0QUtJd1ExRFpDSVRValhYNks4MEV0czRta1M2aFBwMzFsTktSaTZUNUZod0lXaXhrX1lvNDBhRHVaeGN0eDUyeDNZMVdsa3FPakV1V2hUeERzb1FVb2p3NTNsaFU5LXQ2SlBnZERUb2wwR0NHLXN4VXFBeXY?oc=5",
+     "source": "The Information",
+     "time": "19:13",
+     "note": "Per The Information: bipartisan advanced-AI regulation bill introduced"
+    },
+    {
+     "title": "Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee",
+     "url": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
+     "source": "Axios AI+",
+     "time": "01:11",
+     "note": "Per Axios: House Democrats lobby Jeffries on Slotkin select committee"
+    },
+    {
+     "title": "Scoop: House Dems hit with early pressure for AI crackdown",
+     "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+     "source": "Axios AI+",
+     "time": "10:00",
+     "note": "Per Axios: safety group runs ads urging freeze on AI development"
+    },
+    {
+     "title": "Microsoft president calls for regulation regarding artificial intelligence - WCHS",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTEVoS2ZTdzdsWW82MUppU2xNdFpNbmNmNWJFQmxqdUtlMlB3LUlaOFIxenJKOElYVHhMdzFFV2w3aHNzZkl3cmRJMXVoTVprSGVZT1owdXM5NHh0QTQxVlBZM18wVkFjR1BJc0MwdWFfdWU2b3ZvcXZEQ0FKZ3RjUHlHNUQ3cndoLTZsUFA4RVVLN0VqZlotTXo3c3N0R3lhandULXFjTlpCTXFEMzdLTEFUaVlZbklkdHh2NmQ3aGNYbm0zRk5feGlFSnplOHdLWW1QMTNrclV2SEFOWDQzcWpmVmlhR1RIZk93MDdsUnR2cVp4WUY4?oc=5",
+     "source": "WCHS",
+     "time": "21:56",
+     "note": "Microsoft president calls for AI regulation"
+    }
+   ]
+  }
+ ]
+}

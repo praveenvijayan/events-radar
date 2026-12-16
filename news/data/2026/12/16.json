@@ -1,0 +1,422 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T02:00:18.510129+00:00",
+ "themes": [
+  {
+   "title": "Anthropic goes public, ships new frontier models",
+   "signal": 85,
+   "summary": "Anthropic announced the close of its IPO, with the underwriters' option fully exercised plus a concurrent private placement, making it the first frontier lab to list publicly. On the same cycle it introduced Opus 5.5, Haiku 5.5, and the Fable 5.2 / Mythos 5.2 pair, with Opus 5.5 positioned for agentic coding at 40% lower run cost than Opus 5. The combo tests whether public markets can carry frontier-lab capex.",
+   "angle": "Watch the ripple on GCC sovereign AI investors who backed Anthropic privately.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "IPO closed with full exercise of underwriters' option and a private placement."
+    },
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Touted for agentic coding; 40% cheaper to run than Opus 5 on typical workloads."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Fastest small model, aimed at summarization, subagents, browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Flagship pair billed strongest for coding, finance, and science."
+    },
+    {
+     "title": "Project Deal: our Claude-run marketplace experiment",
+     "url": "https://www.anthropic.com/features/project-deal",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Experimental Claude-run marketplace to test agentic commerce."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI pushes a new global AI oversight architecture",
+   "signal": 80,
+   "summary": "OpenAI's Sam Altman and Greg Brockman were in Washington pitching a new AI-focused federal agency plus a companion international body, per an Axios exclusive echoed by The Information. The proposal lands amid a messy Democratic fight over who writes US AI rules and a House select-committee push. It signals labs moving from opposing regulation to shaping it.",
+   "angle": "Framing for boards: the AI governance debate is shifting from 'if' to 'who builds the regulator'.",
+   "items": [
+    {
+     "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+     "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+     "source": "Axios AI+",
+     "time": "11:22",
+     "note": "Altman and Brockman pitched a federal AI agency plus an international body in Washington."
+    },
+    {
+     "title": "OpenAI Proposes New Federal Agency to Oversee AI - The Information",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeURNTFI1SmxBU1RHa3d3ZnhVM3pVRWxLbGkxd25nVjBydUU1YVlPLUtvSm1ublcyT2RONm9nTEVUd0MxcUpTSGhZVW0xazhlNzlDV3RCTVhJSHV4MWVsak9vbFVLNzBKQ2pxc3dGWmt0ZUhqYnB2RzdoWnUxV1ZLcnoxYlVBdWxyenNIZllUaw?oc=5",
+     "source": "The Information",
+     "time": "14:55",
+     "note": "The Information independently reported OpenAI's federal-agency proposal."
+    },
+    {
+     "title": "OpenAI gives major warning about a new threat from artificial intelligence - The Independent",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2lsY1hFa29uZFdxdlBnMnVJM183T0s0SjBnRUx1endMTWcwRjBtWE10YVdrOGZacW5DQ0Z3RzZQSC1Jbl9QdkNjSDJCSWl6ckpXdlpVeEhJUmw2LV9YXzJEMXNUYnhkOF80VllhNzdsOGJLcXdjOThUREVHS3cyV2FjVXluY0ZEdXhya1NLeWc0NjJrb1ZhUWZuOURyck0?oc=5",
+     "source": "The Independent",
+     "time": "16:31",
+     "note": "The Independent reported an OpenAI warning about a new AI-driven threat."
+    },
+    {
+     "title": "Scoop: House Democrats lobby Jeffries for Slotkin's proposed AI select committee",
+     "url": "https://www.axios.com/2026/12/15/jeffries-letter-ai-select-committee-slotkin-house",
+     "source": "Axios AI+",
+     "time": "01:11",
+     "note": "House Democrats circulated a letter backing Slotkin's joint select committee."
+    },
+    {
+     "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
+     "url": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
+     "source": "Axios AI+",
+     "time": "00:54",
+     "note": "Faction fight over which committee writes AI rules."
+    }
+   ]
+  },
+  {
+   "title": "Enterprise AI adoption doubles, but the gap between firms widens",
+   "signal": 78,
+   "summary": "OpenAI's enterprise report says AI use more than doubled in 2026 and agents spread across industries, while the spread between frontier adopters and laggards widened. Supporting signals: Meesho automates low-risk code review with GPT-6.1 Sol and Codex, and agent-search vendor Exa doubled monthly revenue. The takeaway for operators is that AI advantage is compounding, not leveling.",
+   "angle": "The real story is the divergence, not the aggregate growth number.",
+   "items": [
+    {
+     "title": "AI use is accelerating. So is the gap between companies.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "source": "OpenAI News",
+     "time": "06:00",
+     "note": "Report: enterprise AI use more than doubled in 2026; agents spread across industries."
+    },
+    {
+     "title": "The judgement bubble",
+     "url": "https://openai.com/index/the-judgement-bubble",
+     "source": "OpenAI News",
+     "time": "18:00",
+     "note": "Essay argues advice costs still leave room for human judgement."
+    },
+    {
+     "title": "How Meesho lets AI clear low-risk pull requests",
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+     "source": "OpenAI News",
+     "time": "08:00",
+     "note": "GPT-6.1 Sol + Codex SDK auto-clear low-risk PRs; humans review risky ones."
+    },
+    {
+     "title": "Exa, a Search Engine for Agents, Doubles Monthly Revenue - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON281UzNtVkthVVIyVnFDM1hGZV9WX2hKMGNOa2JHSXMzbVUyNWdvdTB2Um9ubFFZSDRqaUE5Rks2eFdjUS1PZ3RCNVc3c1Bhdk4wNmh3dU1JOE02aVpUcVY1Y2hyb0FvU0VxNldVcXVUckxiOVVkNk1xZEYyTW5pS003dmJVd0U1dWdiZG1uWHRFRXllLWplS19kQmZjMWoydzF3?oc=5",
+     "source": "The Information",
+     "time": "15:00",
+     "note": "Agent-search vendor Exa says monthly revenue doubled."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia's 50% drawdown, China halt, and governance questions",
+   "signal": 75,
+   "summary": "Nvidia fell 50% from its all-time high as scrutiny of Jensen Huang persisted, and The Information reported Nvidia halted shipments of export-compliant AI chips to China. The FT editorial board argues loose governance at Nvidia should be a warning to founders. Huang is set to appear at CES in January, making it a live test of narrative control.",
+   "angle": "Chip sentiment is the canary for AI capex financing conditions.",
+   "items": [
+    {
+     "title": "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+     "source": "Bloomberg Technology",
+     "time": "11:01",
+     "note": "Stock fell 50% from all-time high amid intense scrutiny of Huang, per Bloomberg."
+    },
+    {
+     "title": "Nvidia halts China shipment of export-compliant AI chips - The Information",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeG16VVVrR0puVFlNbFhfa25sUEdVNVdsNWEzTXNRYkVyZG9QQm05MmJ1QlVIX184anVGdUN3di14X0MtQjJoVG1yNDZQR0NEZnJONk9FdWJMSnI4X3BTSDVJWjg5aWJzZ0VUMjVLTVRRZ3Z0OEptWDNkZFJpbjhRZEdKaGNhQ1FPRVViVlJSanNveDFUU285Zjln?oc=5",
+     "source": "The Information",
+     "time": "10:59",
+     "note": "The Information: Nvidia halted China shipments even of export-compliant chips."
+    },
+    {
+     "title": "Nvidia’s weak governance should act as a warning",
+     "url": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+     "source": "FT Technology",
+     "time": "16:00",
+     "note": "FT editorial: Nvidia's governance should warn founders."
+    },
+    {
+     "title": "Jensen Huang Set to Appear at CES in January - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaXVGQ0s2Tk9PWV94SThFYXI1QUg0T0V1aUtmQTZaY004WjBsY0dkdlA5TVNDLXAtQmlBUEtfSnlsb3hqeUtacVpRdFhsY1dzd0FqUDBCbTAxZ0pZSXFHYVc3NENzWG1TZURmSER2eXBERnF2dDJDM252RGozZUpHS3V3?oc=5",
+     "source": "The Information",
+     "time": "19:45",
+     "note": "The Information: Huang set to appear at CES in January."
+    }
+   ]
+  },
+  {
+   "title": "Chip supply chain reshuffles: Texas, Southeast Asia, Japan",
+   "signal": 70,
+   "summary": "TSMC picked a Texas site for a $22.6 billion plant, while US computer exports to Southeast Asia surged ahead of the latest curbs and Japan chip-gear stocks face risk from the 'Match Act' trade measures. Bankers who rode the Southeast Asian data-center boom are bracing for a slowdown. The physics of AI chips now bends around export policy as much as engineering.",
+   "angle": "Data-center financing and chip flows are the two pressure points to watch.",
+   "items": [
+    {
+     "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/tsmc-picks-site-for-22-6-billion-chipmaking-plant-in-texas",
+     "source": "Bloomberg Technology",
+     "time": "00:07",
+     "note": "TSMC selected a Texas site for a $22.6B plant."
+    },
+    {
+     "title": "US Computer Exports to Southeast Asia Surged Before Latest Curbs",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-computer-exports-to-southeast-asia-surged-before-latest-curbs",
+     "source": "Bloomberg Technology",
+     "time": "22:23",
+     "note": "Server-class computer exports to SE Asia surged before the latest curbs."
+    },
+    {
+     "title": "China-Exposed Japan Chip Stocks at Risk on Match Act",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-exposed-japan-chip-gear-stocks-at-risk-on-us-trade-curbs",
+     "source": "Bloomberg Technology",
+     "time": "23:50",
+     "note": "Japanese chip-equipment stocks exposed to tighter US-China export controls."
+    },
+    {
+     "title": "Asia’s capex supercycle lives on",
+     "url": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:01",
+     "note": "FT: Asia's capex supercycle continues despite softer AI spend."
+    },
+    {
+     "title": "Bankers Who Rode Asia Data Center Boom Brace for Sharp Slowdown",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
+     "source": "Bloomberg Technology",
+     "time": "23:00",
+     "note": "Deal bankers fear slowdown after US chip curbs hit pipelines."
+    }
+   ]
+  },
+  {
+   "title": "GCC AI momentum: Saudi-Canada pact, UAE-UK ties, Abu Dhabi pilots",
+   "signal": 70,
+   "summary": "Saudi Arabia approved an AI pact with Canada (the 50MW data-center deal is separate, per House of Saud), while Investopia London highlighted AI and advanced manufacturing in UAE-UK ties with trade at $32.2 billion. Abu Dhabi keeps piloting frontier use cases - AI exoskeletons, city-management AI - even as analysts find AI behind a third of UAE online fraud. The region is normalizing: big sovereign deals plus real adoption risk.",
+   "angle": "GCC AI is moving from announcements to deployment metrics and fraud exposure.",
+   "items": [
+    {
+     "title": "Saudi Arabia Approves Canada AI Pact. The 50 MW Is a Separate Deal - houseofsaud.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTdqanJqVC1CVEJNY2NVMHA2YTdsV1F5SGJEbV9fbnE5VGpUMlUzZTA0WHp3MnZYSER1VUdILS1PWDR1YnI2NG9TTTVGc0RQZU5JRDJGemlfY0t0RHhmelBIM0g1Nzcza2NWVTFySEUtYmkweTFLU1lxMkg4ZWNacV9IeVV0aUU?oc=5",
+     "source": "houseofsaud.com",
+     "time": "23:11",
+     "note": "Saudi approved an AI pact with Canada; the 50MW deal is separate, per House of Saud."
+    },
+    {
+     "title": "Investopia London 2026 boosts UAE-U.K. investment ties in AI, advanced industries and digital infrastructure as trade hits $32.2 billion",
+     "url": "https://economymiddleeast.com/news/investopia-london-2026-boosts-uae-u-k-investment-ties-in-ai-advanced-industries-and-digital-infrastructure-as-trade-hits-32-2-billion/?utm_source=rss&utm_medium=rss&utm_campaign=investopia-london-2026-boosts-uae-u-k-investment-ties-in-ai-advanced-industries-and-digital-infrastructure-as-trade-hits-32-2-billion",
+     "source": "Economy Middle East",
+     "time": "15:51",
+     "note": "UAE-UK ties deepen in AI and advanced industries; trade at $32.2B."
+    },
+    {
+     "title": "AI used in a third of all UAE online fraud, analysts find - The National",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX1NHTFlfUVc2cFVDUVN2cUZ6S1lON3hnejhKcFU5SVdLOHdiVkppUDZob3VkcVJtazdXWHk2UzIzTE8tUGJUV0hTdEZzV2k1Y2hhREsxenB5Q1BvaHU4aC04eFZMekE0Q3NFV1djbEVCMHhHMlR1ZDFNOFp5THR5MUVOWlFPUjJyRjlERXFHSnpqY3BoTnZJT1RsbUxJMkhNTUhNMXhSTVZKMTA?oc=5",
+     "source": "The National",
+     "time": "11:03",
+     "note": "The National: analysts find AI involved in a third of UAE online fraud."
+    },
+    {
+     "title": "How Abu Dhabi became a testing ground for AI-powered exoskeletons - Fast Company",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPby04ZW5IUURiS0hqSFB1QXkyUWdWSkUtOFZaTE9yMXpMbHNCbkEwOHlmamVtSnBoaXpJQ1dPaUs3UTNMendVSXFKRnVVa2xZQ0d2RGVlNVNWS3lodzlWcm5nR1kxUEpfZWxwTFBRWi1TZjB1bko4NGJTUWRrQVFQaHBlaWYzbFpIV29OY0RXTXZ2Q3h0N19USnVTOXlDUi14YkNBeA?oc=5",
+     "source": "Fast Company",
+     "time": "11:12",
+     "note": "Fast Company: Abu Dhabi is a testbed for AI-powered exoskeletons."
+    },
+    {
+     "title": "UAE-based AI firm to engage up to 60,000 Jordanian workers in $500 million deal - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHFzeDNjQmVhWXVYNlpCRlp5M3ZkUm0wZkhjLXczNHNaZ0VtVHFtd1cyU0N6QU1SWTRUTEVBU0Y1SzJIcV9tSGpaeXZDc2lfWnR5dGVabzg2dVBLM1d3aWdOYVI1QmIyTXdjOGRtQmMyTDFZUDBva1l5SW54NzBYMFdJRHZVeGFrZGdWTjJmbkQ3d1pnUVZWY3RnRUZJMzhIZHRwYnYzNHNfSDNFMW1kLUJSSG9XUmZjNGlr0gHLAUFVX3lxTE1ubkZrWTRsb2ZaVUFON2sydUJhT2Jwd2dBRUoxMWRTTXNWNENsZF93b054TjAzdi1Mb1U5UDdfaFRsUzNRVDMtR0JoNGN6MmlQVmpOYjFwal9NdU9HRjl2U0syaHRCcTExRnZsRWhSaE4tTVoyMWJHdTQxSFBWYi1COU1qTHhVam01d1FhZEdOQUpRWEdPVGVRa1dMMXhla1hZWU9idzJFY1NmQmwtY3BzSEU2YVdmdk1ZME03MDF3dFRobm5PcEd2V21Z?oc=5",
+     "source": "Gulf News",
+     "time": "10:33",
+     "note": "Gulf News: UAE AI firm to engage up to 60,000 Jordanian workers in $500M deal."
+    },
+    {
+     "title": "UAE school reforms: AI lessons, homework changes and new education policies shaping 2027 - Arabian Business",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdUhSQ2xXWHRTUERDOTM1ejBJanFrVWxUazJieFFoNUdPcWJPQU9CTDhnMW82NWhtWTdOYUVUb2dhVGlvbDBCSS12cE0tZTV0c0JCR1YwU3oyVjJsUFU5M2NkUUdWd0xBQmoybjlWUG5CTG1kRk0yNGFaNTZkR0VtZ3lYY2FUYklXd2lTLTVlS1FTbDRHbVJCNlRZX0RNWXBLQ0ZfLVF5UXV1WE1jQ3FSb2NoOE1SU1F0SU1sR2hobXgxb1FWZmxpYkxWUnluOEdIT3dN?oc=5",
+     "source": "Arabian Business",
+     "time": "19:38",
+     "note": "Arabian Business: UAE school reforms add AI lessons for 2027."
+    }
+   ]
+  },
+  {
+   "title": "Inference economics: Gemini Decision 2, DeepSeek Flash, Lyria 4",
+   "signal": 68,
+   "summary": "Google DeepMind shipped Gemini Decision 2 with 120-170ms latency and a 79 Artificial Analysis index score, and launched Lyria 4 for multi-turn music editing. DeepSeek upgraded V4.1 Flash as US Congress weighs checks on model downloads. These releases sharpen the low-latency, low-cost contest where agents and real-time products live.",
+   "angle": "Latency numbers are becoming the new spec-sheet battleground for agents.",
+   "items": [
+    {
+     "title": "Google DeepMind Releases Gemini Decision 2 at 120-170ms Latency, Scoring 79 on Artificial Analysis Index - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZGxjQUt4ajNNdDhGY2JFMmRoWG9jbUdPS3NpRUZBMEQyRHUzRC1QT3c3NHRJSXFyS2VQU0lVejNOTnJWRTBySldjZFRIWFg3alNHaUxrMnA1M0NDZmpYNl9jWHR6T1djYVN1XzN2Z0V4d1FqTURxSGJKSzdYMGVWeW9FYnA3QW5kSDFVWENLeEFOdWVTMGtuMF9hZWpkM0VUTEVOT3lxRWRXMjRZQURISWk3bEFNNHFzbHFjMW9lNkNCZw?oc=5",
+     "source": "MLQ.ai",
+     "time": "22:24",
+     "note": "Gemini Decision 2: 120-170ms latency, 79 Artificial Analysis index, per MLQ.ai."
+    },
+    {
+     "title": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJQ1V3aVNyRjF6WDdsUk5udjczbUtlOVhReFZ5T0sxQms1ZjZ5alhMWmkyaEREclpFUklFLS0wRnVsZy02V2xaV2FKeU1MQVplejRvSm1rdlh6SldHU0lpamdOUklkQ0d2YUJrVEQ1aXVxenAyS2pZ?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:20",
+     "note": "DeepSeek upgraded V4.1 Flash; Congress weighs model-download checks."
+    },
+    {
+     "title": "Lyria 4: Evolving music generation into co-production - blog.google",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5",
+     "source": "blog.google",
+     "time": "18:04",
+     "note": "blog.google: Lyria 4 turns music generation into co-production."
+    },
+    {
+     "title": "AlphaFold Kinome: 154.7M kinase predictions from DeepMind - R&D World",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1g0bHJKU0x5NlZhOUc4ODdMR1FBWXJPRDNPZWY0ckFSY01iNkJONGkxU2lkaE1PTUpZTTF4d052YTRKeDZBOEVCZnBCNndxUURoMEdId2VXYUFLNGs3X1hIWHVpWW83ZVNGR3cxZ3YzaDUtR041RU4ydEZuUlgwZDE2STVTRHlvc2c?oc=5",
+     "source": "R&D World",
+     "time": "23:31",
+     "note": "AlphaFold Kinome: 154.7M kinase predictions from DeepMind, per R&D World."
+    }
+   ]
+  },
+  {
+   "title": "AI-driven cyberattacks hit insurers and retailers",
+   "signal": 62,
+   "summary": "Allstate was hit by suspected AI-driven cyberattacks last month, fresh hacks hit Australia as the Woolworths crisis entered week two, and Aon expects rising attacks to push cyber-insurance premiums up. Anthropic and OpenAI issued joint statements on cryptography advances and post-quantum migration. Boards should treat AI-enabled attacks as a priced, not exceptional, risk.",
+   "angle": "Cyber insurers are repricing AI risk in real time.",
+   "items": [
+    {
+     "title": "Allstate Hit by Suspected AI-Driven Cyberattacks Last Month",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/allstate-hit-by-suspected-ai-driven-cyberattacks-last-month",
+     "source": "Bloomberg Technology",
+     "time": "22:33",
+     "note": "Allstate reports suspected AI-driven attacks last month, per Bloomberg."
+    },
+    {
+     "title": "Aon Expects Rising Hacks to Drive Up Cyber Insurance Premiums - The Information",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3cwSW9BZTlJeHB2ZHNQTWhMYVFraWU5a044a2p4WjVkUEJlTlpSQUYzMHpNa3VDTXp4SlVyN1JMMk5Pc216dWFKMUZhTDFzaGV3cktzcS1wTHpocE9kdjNDWW5pSl9fWWpQNzc4eDEtM2xlSm5sY2VMdjBrZEZFbTlFRlJVMzZFYWl5aElESlg4eExORG1PVDBnTU5wT1ppb0c0QUs5cjA5LXNZeXc?oc=5",
+     "source": "The Information",
+     "time": "18:39",
+     "note": "The Information: Aon expects hacks to push cyber premiums up."
+    },
+    {
+     "title": "New Hacks Hit Australia as Woolworths Crisis Enters Week Two",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/fresh-hacks-hit-australia-as-woolworths-crisis-enters-week-two",
+     "source": "Bloomberg Technology",
+     "time": "22:43",
+     "note": "Origin Energy and NIB hit as Australian hack wave widens."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and OpenAI call for post-quantum migration."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Joint statement on recent advances in cryptography."
+    }
+   ]
+  },
+  {
+   "title": "Policy patchwork: Milei, UK chips, UK defence, Korea's Modu AI",
+   "signal": 60,
+   "summary": "Argentina's Milei said the country will not regulate AI pre-emptively, the UK PM promised chip investment and public-service AI use, and Google DeepMind's chief urged No 10 to expand AI in UK defence. South Korea launched Modu AI as a free ChatGPT rival. The global pattern: laggards deregulate, leaders industrialize.",
+   "angle": "National AI strategy is bifurcating into 'de-risk' and 're-shore' camps.",
+   "items": [
+    {
+     "title": "Milei: Argentina will not regulate artificial intelligence pre-emptively - Buenos Aires Times",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlFhT01YWG00aFY3ZG5UVVZGRzJkMVNtR25OYWdnN0s5dVlWVWR3dDFCdFltNm0yM1hOYkpRa3Exa3dzWEhRS3AxbVZsM2RKMVRUeWVWUVBBVDgxR0o4QVJTbjdwckhNU3VubnE5WlB2NWYwSXkxOXltaHFCWHhjRjM0U2dEMllKcDM2VW9VUWdrN3FQTzdyeUpHLTdNQVRMekNXUWNzeGwwWTB6bXJ6OGNsU3VqZF9aZkVqZNIBwgFBVV95cUxOLTdpQTJBNjhJY3lDdHNYTkNjdDhGR0QyWW8yOFc4c0dwQklvbWk0WXU1ak5fWE1HVFBXMWZ3dzJWdFlRY0lSWV9mejVud3hKYkR4LWY4NDZoWlJObDJwT2Naa1EzZjczSWN1dlkwTHhMbnVXc2xFWjdvTkxPcVJkQVBMUHhZMUlOSnB2aGFWNk5sM1VMWnNaNHF1RVBRODdpT193THF2WEdCRHVMYTE5cUhZelBxMFVXcWN3SHlOcDhrUQ?oc=5",
+     "source": "Buenos Aires Times",
+     "time": "00:51",
+     "note": "Milei: Argentina won't regulate AI pre-emptively, per Buenos Aires Times."
+    },
+    {
+     "title": "Burnham promises chip investment as part of AI plan",
+     "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:44",
+     "note": "UK PM pledges chip investment and AI across public services."
+    },
+    {
+     "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkpaamowMHNnbWxBemRCNWJ3RHlKSWZuVkVCb0JmNzNydGhZcU1FRzFKNVNBVTd3WXBNV1Y1cm94MW1fN2FoLS1VbWZQTGdpVXJoN2EzNXF5Qm5ZRDlOY0hqNURrYWUtc29ZY2o1a2R4dHRZOFpCdUowU2d6dlV6eHFBeDN5VVBPX2hicl9LeWpoUGhxTFp2NVI2d3lNckRMSjFV?oc=5",
+     "source": "The Guardian",
+     "time": "21:22",
+     "note": "The Guardian: DeepMind chief urges UK to expand AI in defence."
+    },
+    {
+     "title": "South Korea takes on ChatGPT with its own free AI service",
+     "url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "07:06",
+     "note": "South Korea launches free Modu AI to rival ChatGPT."
+    },
+    {
+     "title": "Whoever masters AI phobia will succeed Trump",
+     "url": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "12:03",
+     "note": "FT: mastering AI phobia may decide the post-Trump lane."
+    }
+   ]
+  },
+  {
+   "title": "Physical AI and robotics deals accelerate",
+   "signal": 55,
+   "summary": "Black Forest Labs bought Mimic Robotics in a bet on factory robots, Huma invested in Narvo as it moves into physical AI robotics, and Matic teased a clutter-picking home robot while Hyprlabs targeted a 20-cent delivery cost. Hardware AI is consolidating fast as labs and robotics startups pair up.",
+   "angle": "Watch which frontier labs start owning their own robot hardware.",
+   "items": [
+    {
+     "title": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hX3hKbVVFdW5lT1kydlJ6N0xGVUlKdkExejVWdXJlekdiVDdfTF9xRlZEdllpZkZ4S1k0MldQcXh2eU5CX1RHNnlKVGd6Nl8yZU1nRXdPZnpLU3dmTUhXRG5ZQzlITTVhNjlDdFpDQVNLV0pMQ1dIeUhEcDU?oc=5",
+     "source": "The Rundown AI",
+     "time": "16:07",
+     "note": "Black Forest Labs acquired Mimic Robotics for factory-robot push."
+    },
+    {
+     "title": "Huma Invests in Narvo as It Expands Into Physical AI Robotics - TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vdFd5R3B0Ul9TZjJVOHFjVU4wVmQ4UHNodlRBazE2RWFfM2djQXNqTHdtb2xoUGJWTjBsajdvVUNUa2R6RDB4c3pTenRaQkJ1aE1CT3ptUzY?oc=5",
+     "source": "TOKENPOST",
+     "time": "10:34",
+     "note": "Huma invests in Narvo, expands into physical AI robotics."
+    },
+    {
+     "title": "Matic teases Droid, a robot designed to pick up household clutter - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lY1dhVHExWnk3cEduRkp2blp4OHNGLXZsVUF5c0RMWnVHY2oyVEYzZnBabG42b2MxbkRkVURidGwxaEZBS2ZSOFlvX3FEcGQtRV9lUVZHemFuZ292eWFYU19kcEktNk0wdTN6SXVDQU1OcEt3?oc=5",
+     "source": "The Rundown AI",
+     "time": "16:07",
+     "note": "Matic teased Droid, a home robot for clutter pickup."
+    },
+    {
+     "title": "Hyprlabs unveils Roobot with a delivery cost target of 20 cents - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56N0JyNDZ1d2JEY1NUNUZ2a1FuSm5zMWh0bXFmckFyTmpSVlBscFdyM0R0Z3hETks3QTJBOThEQUZVSFREdzBadkJLOUNQVkt1UjBRc2YxcTMydjVxZFpGems1cGE1WS1PejZrRnVB?oc=5",
+     "source": "The Rundown AI",
+     "time": "16:07",
+     "note": "Hyprlabs' Roobot targets 20-cent delivery cost."
+    },
+    {
+     "title": "Waymo logs 95% fewer injury claims per mile in Swiss Re study - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zRjNKY2k2M1hwRWJTc3ZJLTM0Zi13RXAtQTdqbVAtMnVxc1Z0YTdBZE1xOE1jaUVyYkJtRHMxNFJDQjJ2R3VSbkxad3Nlclh2b0QxV1FLN3BncDAxb3pQd2dyanQ3TVltc3RrazJ4NmN4Z1UtUlhUOHNYbko?oc=5",
+     "source": "The Rundown AI",
+     "time": "16:08",
+     "note": "Waymo logged 95% fewer injury claims per mile in Swiss Re study."
+    }
+   ]
+  }
+ ]
+}

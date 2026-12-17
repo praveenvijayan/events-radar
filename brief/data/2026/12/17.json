@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T03:40:00+00:00",
+  "lead": "Today’s strongest architectural signal is that useful autonomy depends on controls outside the model: shared business context must respect source permissions, and an agent’s permitted actions must be enforced by trusted services. Databricks has made its ontology control plane generally available and opened an initial implementation, while Wise’s payment design binds execution to a customer-approved agreement that the model cannot expand. For your design reviews, test data access and delegated authority at the service boundary, then keep evaluation evidence and provider dependencies in the same operational view.",
+  "items": [
+    {
+      "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+      "also": [], "source": "Databricks Blog", "tier": 1, "published": "2026-12-16T13:30:12+00:00", "track": "decisions", "decision": "integration", "signal": 96,
+      "summary": "Databricks made Ontology Manager generally available and released an initial Unity Ontology implementation on a branch of Unity Catalog OSS, with ontology APIs, bulk ingestion, MCP tools and a lightweight UI. It says ontology context shares Unity Catalog permissions, checks requests against the caller’s access, and can be used by any MCP-compatible agent; its reported 91% benchmark result is Databricks’ comparison, not an independent evaluation.",
+      "so_what": "Trial the governed-context pattern against your current semantic layer, checking permission propagation, domain-owner curation and portability before choosing a platform-specific ontology as the shared context source.", "verify": false, "off_list": null
+    },
+    {
+      "title": "How Wise is making AI agents more autonomous while keeping payments secure",
+      "url": "https://arize.com/blog/wise-autonomous-ai-agents-payments-security",
+      "also": [], "source": "Arize Blog", "tier": 2, "published": "2026-12-16T15:37:49+00:00", "track": "patterns", "decision": "adopt", "signal": 94,
+      "summary": "Wise describes a design in which a customer approves a machine-readable payment agreement once, after which trusted payment services check each transaction against the approved recipients and terms. The article’s example has the agent initially use read-only access; payment infrastructure, rather than the model, enforces the approved job even if prompt injection attempts to redirect a payment, and the account is a design description rather than a measured production outcome.",
+      "so_what": "Adopt the approved-job/enforced-agreement pattern for consequential actions: let the agent plan within a fixed scope, but have deterministic services validate recipient, amount and terms at execution.", "verify": true, "off_list": null
+    },
+    {
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+      "also": [], "source": "NVIDIA Technical Blog", "tier": 1, "published": "2026-12-15T21:44:47+00:00", "track": "patterns", "decision": "trial", "signal": 92,
+      "summary": "NVIDIA describes packaging agent skills as versioned OCI artifacts that can carry signatures, evaluation reports, an SBOM and vulnerability statements, and has open-sourced an Agent Package Specification. Its walkthrough verifies both the package-manifest signature and the embedded skill signature before installation, stopping if either check fails.",
+      "so_what": "Trial the signed-artifact workflow for team-distributed skills, benchmarking it against your current software supply-chain controls and retaining pinned digests and verification evidence with each approved release.", "verify": false, "off_list": null
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "also": [], "source": "GitHub Blog — AI", "tier": 1, "published": "2026-12-16T17:31:44+00:00", "track": "operations", "decision": "evaluation", "signal": 90,
+      "summary": "GitHub’s guide builds an evaluation around a recurring task by defining success criteria, creating stimuli and graders, then using results to improve a Copilot skill. It recommends reviewing whether test cases resemble real work, whether essential omissions fail, whether valid variants pass, and repeating runs because a single passing run is limited evidence; model comparisons can also include time, tokens and cost.",
+      "so_what": "Adopt the eval-first workflow for recurring agent tasks, but independently review graders and run repeat tests before treating a passing score as a release gate.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
+      "url": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook",
+      "also": [], "source": "InfoQ — AI, ML & Data Engineering", "tier": 2, "published": "2026-12-16T09:00:00+00:00", "track": "patterns", "decision": "adopt", "signal": 89,
+      "summary": "The engineering runbook recommends purpose-scoped MCP tools with declared output schemas and server-side enforcement rather than broad entity access followed by filtering. Its six stages cover classification, scoping, minimisation, boundary controls, log sanitisation and canary-PII tests in CI; this is practitioner guidance, not a reported controlled evaluation.",
+      "so_what": "Adopt the six-stage checklist for MCP tools that expose personal or regulated data, benchmarking its per-call limits, session budgets and canary tests against your existing API privacy controls.", "verify": true, "off_list": null
+    },
+    {
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+      "also": [], "source": "AWS Machine Learning Blog", "tier": 1, "published": "2026-12-16T16:43:51+00:00", "track": "security", "decision": "security", "signal": 88,
+      "summary": "AWS walks through an airline rebooking example where automated reasoning finds a failure path: cancelling an existing reservation before all passengers have confirmed seats on a replacement flight. Approved rules are enforced outside the agent at a gateway or sandbox, while AWS IAM for agents is described as preview and supplies agent identity that can be included in CloudTrail records for supported activity.",
+      "so_what": "Trial the separation between rule authoring, external enforcement and agent identity in a consequential workflow, testing that the runtime blocks unsafe action sequences and produces attributable audit records.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "also": [], "source": "Anthropic News", "tier": 1, "published": "2026-12-17T00:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 82,
+      "summary": "Anthropic, Arm and HHMI Janelia describe extending the Model Hardware Standard to more devices, from sensors to robots, using one interface for agents with safety limits set per device. MHS remains in research preview; the partners say they are refining it and preparing an open-source release, with no date or pricing stated.",
+      "so_what": "Watch the standard rather than adopt it now; if physical-device agents enter your estate, benchmark its per-device authority and safety-limit model against existing industrial control and safety systems.", "verify": false, "off_list": null
+    },
+    {
+      "title": "v2.82.0 (2026-12-16)",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
+      "also": [], "source": "Pydantic AI releases", "tier": 1, "published": "2026-12-16T23:06:39+00:00", "track": "patterns", "decision": "trial", "signal": 80,
+      "summary": "Pydantic AI v2.82.0 changes instruction provenance so each instruction part records a source and exposes authority as a derived, read-only property, with the prior constructor argument deprecated. The release also adds an explicit decision-model rubric API and says unsupported capabilities in durable operations are refused for several workflow backends.",
+      "so_what": "Trial the source-based authority representation in a migration branch and verify replay, persisted history and capability rejection before upgrading agent workflows that depend on durable execution.", "verify": false, "off_list": null
+    },
+    {
+      "title": "v3.72.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "also": [], "source": "OpenAI Python SDK releases", "tier": 1, "published": "2026-12-16T22:29:46+00:00", "track": "patterns", "decision": "trial", "signal": 78,
+      "summary": "OpenAI Python SDK v3.72.0 adds API support for agent-session outcome status, commands and events. The release note does not describe the status taxonomy, service availability, regions or pricing.",
+      "so_what": "Trial the session-outcome events against your current orchestration and telemetry, checking whether they provide the lifecycle evidence your operators need before adopting the SDK change.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Who is funding the AI build-out and who bears the risk?",
+      "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
+      "also": [], "source": "BIS FSI Publications", "tier": 1, "published": "2026-12-16T00:00:00+00:00", "track": "decisions", "decision": "cost", "signal": 72,
+      "summary": "BIS Bulletin 143 maps financing for AI infrastructure and estimates that banks and private-credit funds hold 30% of AI debt, insurers 18%, investment funds 16% and other investors about a fifth, while more than a sixth cannot be traced to a holder. It notes that AI-specific amplification could make losses on AI exposures larger than estimates based on historical stress losses; these are financial-stability findings, not an AI procurement rule.",
+      "so_what": "Use this as a reason to include infrastructure-provider concentration and financing resilience in long-horizon hosting due diligence, not as a forecast of provider failure or a new supervisory requirement.", "verify": false, "off_list": null
+    }
+  ],
+  "watch": [],
+  "post_seed": null,
+  "sources": {"ok": 147, "total": 149, "failed": ["EDPB", "The New Stack — AI"]},
+  "candidates_seen": 133
+}

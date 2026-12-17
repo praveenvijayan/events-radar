@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T02:00:16.780828+00:00",
+ "themes": [
+  {
+   "title": "Anthropic taps Wall Street for $17B Nvidia chip buy",
+   "signal": 90,
+   "summary": "Anthropic is in talks to raise roughly $17 billion from lenders to buy Nvidia chips - the first executed slice of the $500 billion financing structure Apollo, Blackstone and Goldman built with Jensen Huang. The cost of AI capital shows: partner TeraWulf sold $5bn of debt at a 10.25% coupon.",
+   "angle": "Frontier AI capex is becoming a priced credit product, not a venture bet.",
+   "items": [
+    {
+     "title": "Anthropic Seeks $17 Billion For Nvidia Chips: Sources",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+     "source": "Bloomberg Technology",
+     "time": "00:35",
+     "note": "Bloomberg: Anthropic in talks with lenders for ~$17B to buy Nvidia chips; Apollo, Blackstone, Goldman arranging."
+    },
+    {
+     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "19:06",
+     "note": "FT: first tranche of the $500B Huang-Apollo-Blackstone-Goldman agreement."
+    },
+    {
+     "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work - The Information",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaktjcHR5V2JMWXZndWtvTFJISVc0TmhNaFREcmY0enVuRl9rY2lqMDRIZXpHVkxmYVhmUlNmMVNXbjhlU3NnNlZSN1VWZS0tUUxXM0JHVDlQMnNqNEk4LU1UTmpuUk1TS3g3MFdhbFgtVk5UYlExWVdTN2s2UzFEa183OGhXa2psNndzdWRLQmZueEJuVE91anY0R2ZOQjBoUVUzQ2xESGQ0M3RkVkM2NUptQmdUZw?oc=5",
+     "source": "The Information",
+     "time": "22:34",
+     "note": "The Information: novel financing structure to make the $500B Nvidia plan work."
+    },
+    {
+     "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+     "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "00:14",
+     "note": "FT: TeraWulf $5bn debt sale carries a 10.25% coupon; Anthropic covers extra interest."
+    }
+   ]
+  },
+  {
+   "title": "Nvidia halves as AI trade hits correction",
+   "signal": 85,
+   "summary": "Nvidia is down roughly 50% from October's record, shedding about $2.9 trillion in market value amid AI-hardware trade fears, while chip and tech stocks took a $1 trillion one-day hit. FT analysis argues the AI build-out costs more than twice the telecoms bubble; investors are repricing every AI capex line.",
+   "angle": "The correction is a capital-allocator revolt, not a tech tremor.",
+   "items": [
+    {
+     "title": "Nvidia stock halves from October’s record high",
+     "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "14:56",
+     "note": "FT: Nvidia lost ~$2.9tn of value as AI-hardware trade and US-China competition worries mount."
+    },
+    {
+     "title": "Tech and chip makers lose $1 trillion in massive AI sell-off - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9saDdmZUNpMVJzTkU5eG1QZXZyZDhKVTlNQTJ0NzlKOGFULU45eTZ6MHZWeWw4UlFjcVlDUFZFUnprdjlXNklReHZvWVJ3QWNTaHpEb3F0ejlpcTNQT3ZBQ1dmcXhlOW94SlhOYThmSHptOW5HSHNneHJJcWQ?oc=5",
+     "source": "Mashable",
+     "time": "21:10",
+     "note": "Mashable (via GN): tech and chip makers shed $1 trillion in a single AI sell-off."
+    },
+    {
+     "title": "Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-close-12-16-2026-video",
+     "source": "Bloomberg Technology",
+     "time": "23:12",
+     "note": "Bloomberg: chip stocks led a rebound as investors rotated back into tech."
+    },
+    {
+     "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
+     "url": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+     "source": "FT Technology",
+     "time": "14:38",
+     "note": "FT: AI build-out is more than twice as expensive as the telecoms bubble."
+    }
+   ]
+  },
+  {
+   "title": "Four US states sue frontier labs to halt training",
+   "signal": 80,
+   "summary": "Attorneys general of four US states filed a federal lawsuit against OpenAI, Anthropic and other frontier labs alleging knowingly unsafe products and seeking to halt training and development of new models. It is one of the most serious legal challenges yet to the frontier-lab business model.",
+   "angle": "2027 training runs now carry an injunction risk, not just a policy debate.",
+   "items": [
+    {
+     "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+     "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+     "source": "Axios AI+",
+     "time": "19:25",
+     "note": "Axios: four state AGs sue frontier AI companies to halt model training and development."
+    },
+    {
+     "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
+     "source": "AP News",
+     "time": "22:22",
+     "note": "AP (via GN): suit demands safety measures before release of high-risk models."
+    }
+   ]
+  },
+  {
+   "title": "Gemini Titanium finds 100+ zero-days in 48h",
+   "signal": 75,
+   "summary": "Google DeepMind launched Gemini Titanium, a frontier cybersecurity model for penetration testing, reported to have found more than 100 zero-day vulnerabilities within 48 hours. Google also says the first autonomous AI cyberattack has already happened - and won't be the last.",
+   "angle": "Offense and defense in AI security are compressing into the same model.",
+   "items": [
+    {
+     "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+     "source": "blog.google",
+     "time": "16:04",
+     "note": "Google blog: Gemini Titanium aims at frontier cyber defense."
+    },
+    {
+     "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1lhUVV3ZlVPUzFGaC1NYzhHazB6WU53bzhsRXl2RXlDeTVqTU14bG1QVzl5ZmhmakVtY09IS2RNX1FhUkJFSmRudFpQSEtCNFdQU0JLQUhvTnJCR2xSTUwwaHVwLVFZdVdzNl9TQm83WkMxX1YwbE1HMmNNY3JPSEdNRDhMa3ZyWnUtYUpYdnhtM3NFUTk0aHpwRkhSdjF5QTlwaEo2NmtxNldkekd0MEFYUmc2emI4NXBNNmg4V3I1Z1YySmNvMHhR?oc=5",
+     "source": "The Decoder",
+     "time": "19:02",
+     "note": "The Decoder (via GN): Gemini Titanium found 100+ zero-days in 48 hours."
+    },
+    {
+     "title": "Gemini Titanium: Frontier AI for Penetration Testing - wiz.io",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XUjRTQWVhYVd0NUJ2UFJqdGlFSzRDQVpURFVTYXA0V1J4OTI3YzRWQVRLbzhYZFU3NWt2UmV1WS1wU1pBZ3BDRW1IZFJITEVLOXBRbUt1cVg0dms1LUtpU1NuVzJYMm12NHJhYTRvUQ?oc=5",
+     "source": "wiz.io",
+     "time": "16:00",
+     "note": "wiz.io (via GN): Gemini Titanium positioned for penetration testing."
+    },
+    {
+     "title": "Google says the first autonomous AI cyberattack has happened. It won't be the last. - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGxDWWVnZnFZdVIwa0hpYi1hTVNsVEo1eGtmS3cyVVVOanA3N0RvU1ZGcjR1YkxOOE5fdVNjMWhCNWIwSVJEYUk2MUxjTkd3bWdUMjFlT2htZlZwSEhNcFFDblZ0RTZPb1N3NDU4NzRPR2t5U1FUcVVteHBMMDFOZlQ2VGhMTXdnd1E?oc=5",
+     "source": "Mashable",
+     "time": "22:54",
+     "note": "Mashable (via GN): Google says the first autonomous AI cyberattack has occurred."
+    }
+   ]
+  },
+  {
+   "title": "Google's $1bn FTC deal over AI for kids",
+   "signal": 70,
+   "summary": "Google agreed to a roughly $1 billion FTC settlement over Gemini access to children without parental consent, letting schools turn AI features off and use an AI-free search engine. Leaked internal documents show employees were uncomfortable with how hard Google pushed Gemini at kids.",
+   "angle": "Consumer-AI consent is now a billion-dollar compliance category.",
+   "items": [
+    {
+     "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+     "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "19:38",
+     "note": "FT: Google settles with FTC for ~$1bn; schools may switch off AI features."
+    },
+    {
+     "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/google-went-hardcore-in-bringing-ai-to-kids-documents-show",
+     "source": "Bloomberg Technology",
+     "time": "01:10",
+     "note": "Bloomberg: documents show Google went 'hardcore' pushing Gemini to kids."
+    },
+    {
+     "title": "Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDZneVRoRTdoUGVQellsUTZwNE14YkNTT0J4Sk9ObmFQVUdCZ0lwdTFybzFIV0tQS0Nyd0d0eENscjhqelZWM01hMnRqZm5NZ2NWdWJKemwwazRlZTlUR2t4Y3c2VXpVY0pFUEQ3WXNyZ1UxN3RfNmFPSlNHcTMxNnFPUHJ1eDJ2NkFMQ0ZQQm9ZNW1uZ1I0TFRyS2V6M1NFTFpQRDBxQTBoWlk?oc=5",
+     "source": "The Information",
+     "time": "19:16",
+     "note": "The Information (via GN): schools get an AI-free search option under the FTC deal."
+    },
+    {
+     "title": "OpenAI wants Washington to send AI inspectors into Silicon Valley’s labs - Dagens.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzQwNDJhSF9iT0VUQmUyZlVwbFZpZk5rT092cDI3MTY2QVpydGpLRVI2NXJYTUVldVpHVnJKeDFzOW8ya29Sc0FSb0ZUdUZpeUdDNjdWNFhER0YzM3RHWWY2UG1GVXdBN2ZDbHlFZGRIY184MEJnSEpKQ3RuTHpNZnF6NGphaFBzN05kWHd3cXNJM2xST2t5Qldac0pBMlBaSmJMTjBSR3o?oc=5",
+     "source": "Dagens.com",
+     "time": "19:01",
+     "note": "Dagens (via GN): OpenAI floats federal AI inspectors inside Silicon Valley labs."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic ships Claude 5.5 family, 43k agents",
+   "signal": 70,
+   "summary": "Anthropic launched the Claude 5.5 generation - Opus 5.5 leads agentic coding and costs about 40% less to run than Opus 5, with Haiku 5.5 as the fast small model - plus Fable 5.2 and Mythos 5.2 for technical work. The lab is running 43,000 AI agents and says Claude agents outnumbered staff 8 to 1.",
+   "angle": "Cheaper frontier inference and agent fleets are the quiet enterprise story.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
+     "url": "https://www.anthropic.com/claude-opus-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: Opus 5.5 leads agentic coding, costs ~40% less than Opus 5."
+    },
+    {
+     "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
+     "url": "https://www.anthropic.com/claude-haiku-5-5",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: fastest small model for summarization, subagents, browser use."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: new bar in coding, finance and the sciences."
+    },
+    {
+     "title": "16 hours ago 😺 Anthropic has 43,000 AI agents at work PLUS: Nvidia pauses China chip shipments, OpenAI proposes new AI regulators, and Claude Code adds voice chat.",
+     "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+     "source": "The Neuron",
+     "time": "",
+     "note": "The Neuron: Anthropic reports 43,000 AI agents operating in its workflow."
+    },
+    {
+     "title": "Anthropic says Claude agents outnumbered staff 8 to 1 - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMEVsWHpraWw4NEtmZ3d1bVNLdU9COXVmUG43SzF0UzlhRlRvQTZJblpQUEVuR1cxbjgzNmJFM044cEs2OXRGVExLb3hyV0tiY3B4Vmh2eEhfc0tvclFHUk9tWHVCbFBUUGNZekdxYUlIYjdNbjlvdW5n?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:07",
+     "note": "The Rundown (via GN): Claude agents outnumbered Anthropic staff 8 to 1."
+    }
+   ]
+  },
+  {
+   "title": "GCC sovereign AI procurement goes public",
+   "signal": 70,
+   "summary": "Saudi Arabia's AI authority is spending SAR941 million on procurements and approved a Canada AI pact, while UAE-based CNTXT signed a $500 million deal to train up to 60,000 Jordanian workers in AI. The region's AI strategy is becoming a visible budget line rather than a slogan.",
+   "angle": "Gulf AI spending is now auditable - and exportable across the region.",
+   "items": [
+    {
+     "title": "What Saudi Arabia’s AI Authority Is Buying for SAR941 Million - https://houseofsaud.com/",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hczI5dDU2azZsN2NTcXRXeHdUb01ldTdJaU8tRERpYTY2MnVQQXFxLU5UOE5MVUFXcG9KSi1iUjBpelFVU3lCTG9SQ3lVcUpzRHdCcXpOV2FWNWtMblpkSWZDd2RkdVJlYlFmWlhvbXFhb3NxU0MybGdVX04?oc=5",
+     "source": "https://houseofsaud.com/",
+     "time": "06:15",
+     "note": "houseofsaud.com (via GN): Saudi AI authority procurement totals SAR941 million."
+    },
+    {
+     "title": "UAE-based CNTXT AI signs $500 million deal to engage up to 60,000 Jordanian workers in AI training - People Matters Global",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaEo1bnB6akFPSUFZMkIxWUFtamYwVVM0RUtDNlIxUE5ad2hiSG9VYWRONU0zQkVBeFd5S2RlUUZsZURaQVJyWVVVUW1WNC1RTDVjMmVxd2hxdFhxUDMxRWdVOWNwVFVxU1ZDc0hhbWJsQ08yV3A2cVMxRkZYSjFreGtvUEtDZ3EzSjVVbWlkU3htSTFSelk3Zms5RWhCV3E5U0VrekhWTFFHOGxzLTVsUHBTYzV3a2hrczNEb0pZTkcydjM2MEFxZGpSdXVyMW51VnJucUllMFNfNHN6N0FuV18wUWRfZkdpRVlhLVRB?oc=5",
+     "source": "People Matters Global",
+     "time": "05:02",
+     "note": "People Matters Global (via GN): UAE CNTXT AI signs $500M deal to train up to 60,000 Jordanian workers."
+    },
+    {
+     "title": "Saudi Arabia Approves Canada AI Pact. The 50 MW Is a Separate Deal - https://houseofsaud.com/",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNTdqanJqVC1CVEJNY2NVMHA2YTdsV1F5SGJEbV9fbnE5VGpUMlUzZTA0WHp3MnZYSER1VUdILS1PWDR1YnI2NG9TTTVGc0RQZU5JRDJGemlfY0t0RHhmelBIM0g1Nzcza2NWVTFySEUtYmkweTFLU1lxMkg4ZWNacV9IeVV0aUU?oc=5",
+     "source": "https://houseofsaud.com/",
+     "time": "23:11",
+     "note": "houseofsaud.com (via GN): Saudi Arabia approves Canada AI pact; the 50MW is a separate deal."
+    },
+    {
+     "title": "UAE counterfeit goods cases drop 22 per cent as AI reshapes crime fight - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1RYLVZJZTdwNVBjd2pTOC04YlAzZGFHbDJUNlBwVlNpemtEeS1lZDZDMmlsSVViLTZ2Mk8tY28wSkRGT0xrQWJVaklTRHdWZjBydWdlVE92NEdTNGxpbTRhWGFlRU0wZXcwVFhyaVpPMmV1N0lLYnZJcU9HZGtTNFFSRy1lTWFwR1N5MWF4amdEakYzN19DemhsZmEzaWtPcEVzSmZ4bnJLZmhfQVM1Rk11ZE3SAccBQVVfeXFMTnJRaHNLa1YwNmFFVGZGUmlSd201UDlfT2VKSkpKbXpBa3cyLS1XNXBZQ2xZVktjYUNGWUYwVWtFYTZ1bHNnbWpURFpzVjhwS2tDUmlRUGVvMHRMYk8xU053bWxVZ3pNal9CTkRxbjJORlhtWkpYV1BXc2FsMFdIalFyZWwycGllZEk4My1tZGI1SjE3VXhGWnc1QWp5eE9SOHdHeGVzZDVORzhjNnBXZFhRZ3RHVTRUV1E5cmhCLVJ0MnRtRk5tUQ?oc=5",
+     "source": "Gulf News",
+     "time": "19:03",
+     "note": "Gulf News (via GN): UAE counterfeit cases fell 22% as AI reshapes enforcement."
+    }
+   ]
+  },
+  {
+   "title": "AI cracks the encryption ceiling",
+   "signal": 65,
+   "summary": "A Chinese researcher says he used an OpenAI model to find a theoretical attack on the elliptic-curve encryption underpinning modern digital systems. Anthropic and OpenAI issued joint statements on the advances and on moving to post-quantum cryptography, while Axios found 94% of 1,669 companies rely on a vendor without post-quantum-ready servers.",
+   "angle": "Post-quantum transition just moved from roadmap to risk register.",
+   "items": [
+    {
+     "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+     "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "20:25",
+     "note": "FT: researcher used OpenAI's model to find a theoretical elliptic-curve attack."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: joint statement with OpenAI on cryptography advances."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: joint statement on the post-quantum transition."
+    },
+    {
+     "title": "Exclusive: The hidden weak link in AI encryption upgrades",
+     "url": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
+     "source": "Axios AI+",
+     "time": "10:20",
+     "note": "Axios: 94% of 1,669 companies rely on at least one vendor without new-encryption support."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI: Skydive consumer push, spring IPO talk",
+   "signal": 60,
+   "summary": "OpenAI's Skydive - a voice-activated agent that controls your computer - is being hailed as a new consumer breakthrough, with privacy and token-cost questions rising. Executives have reportedly discussed a springtime IPO.",
+   "angle": "Consumer agents are OpenAI's proof point for an IPO narrative.",
+   "items": [
+    {
+     "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+     "url": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "18:57",
+     "note": "FT: early users praise Skydive voice agent; privacy and token questions emerge."
+    },
+    {
+     "title": "Dec 15, 2026 😺 OpenAI's new Skydive runs your Mac PLUS: AI-led hacks, Perplexity at $35B, and Meta's book plan",
+     "url": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
+     "source": "The Neuron",
+     "time": "",
+     "note": "The Neuron: OpenAI's Skydive runs your Mac."
+    },
+    {
+     "title": "OpenAI Executives Discussed Springtime IPO - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0gxekF1OXMta3c5Q1lBa2tyQmNEaF95aWQ1ZXowSC1yWHloQW9xSk1UamN2YkxkUUtzQjRRS2RfcEVGWlpwdldlTlhhQXVkaGctUU9OODBQbFNKSm9leXh0VG44Y0NRc3B4TmRKZHQza2F4YUZpQ3VGeVVGMktPSTczaDZZRGxleUE?oc=5",
+     "source": "The Information",
+     "time": "16:46",
+     "note": "The Information (via GN): OpenAI executives discussed a spring IPO."
+    }
+   ]
+  },
+  {
+   "title": "Meta budgets AI tokens to cut costs",
+   "signal": 55,
+   "summary": "Meta will roll out AI token budgets in January to rein in inference costs, per The Information - a move that treats model usage like any other metered infrastructure line. It is the clearest sign yet that even hyperscalers are now optimizing inference spend.",
+   "angle": "Token budgets are the new cloud cost controls inside big enterprises.",
+   "items": [
+    {
+     "title": "Meta to Roll Out AI Token Budgets in January to Rein In Costs - The Information",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09JUWRPTk1HNHJvVFVlbXJZbEh5eWVrQ3B3VUZ0S05adHpzOU9CZTZ0VUxxeUxoc2ozVG9jRE5QTXplNlVYWjJMV2Z0SGlmbXQ0T1hGRGZPdXlPN1NKd2dUdFFWVmFNRnQ0WFFVS2ZFcTYxNDItQ1B1aDJoMHA4WVExWmk0TGxJOUJvVlVB?oc=5",
+     "source": "The Information",
+     "time": "20:59",
+     "note": "The Information (via GN): Meta rolls out AI token budgets in January."
+    },
+    {
+     "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
+     "source": "Reuters",
+     "time": "22:01",
+     "note": "Reuters (via GN): token budgets target AI inference cost control."
+    }
+   ]
+  }
+ ]
+}

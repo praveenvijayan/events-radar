@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T03:40:24+00:00",
+  "lead": "The practical signal today is that agent autonomy is becoming an operations and control problem, not just a model problem. A GS Caltex case study describes a shared MLOps pipeline where write access and production deployment remain human-controlled, and reports a median model-onboarding time of 4.3 hours across 11 projects, down from a week. For your regulated workloads, the useful test is whether a system can show the same separation of agent judgement, read-only tools, enforced checks and accountable human approvals. A data-residency reference architecture and an agent-sandbox pattern offer concrete designs to compare against your current controls.",
+  "items": [
+    {
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "also": [], "source": "AWS Machine Learning Blog", "tier": 1, "published": "2026-12-17T18:31:34+00:00", "track": "operations", "decision": "adopt", "signal": 97,
+      "summary": "GS Caltex and GS Neotek standardised model delivery through a template and Jenkins pipeline, with a Claude Code agent handling project-specific issues through read-only MCP tools; people retain AWS write operations and production deployment approval. Across 11 projects, onboarding time fell from a week to a median of 4.3 hours, measured from Git history; seven closed issues had a median resolution time of about 7 minutes.",
+      "so_what": "Adopt the separation of repeatable pipeline work, read-only agent access and human approval for irreversible production changes; benchmark the same time-to-onboard measure against one of your existing ML workflows.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore",
+      "also": [], "source": "AWS Security Blog", "tier": 1, "published": "2026-12-17T20:05:31+00:00", "track": "security", "decision": "trial", "signal": 94,
+      "summary": "AWS provides a deployable reference architecture for a database assistant that processes prompts, model output and query results in the Mumbai Region, ap-south-1, using Bedrock AgentCore, a Strands agent, read-only database credentials and parameterised SQL. The example uses synthetic data; its sample API has no authoriser and AWS explicitly says not to use it as-is in production.",
+      "so_what": "Trial the single-Region data-path and governed text-to-SQL controls against your residency requirements, but add production identity and authorisation before using the sample beyond a demonstration.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "also": [], "source": "NVIDIA Technical Blog", "tier": 1, "published": "2026-12-17T21:44:29+00:00", "track": "patterns", "decision": "trial", "signal": 92,
+      "summary": "NVIDIA describes a reference architecture combining OpenShell policy-restricted sandboxes, Temporal durable workflows and human approval, NeMo Relay traces, and Isaac Sim validation for a simulation agent. In its recorded run, the workflow rebuilt a deleted sandbox in about 17 seconds and resumed a model call about 20 seconds after a worker was killed; artifacts are stored by key and SHA-256 while workflow payloads carry keys and hashes.",
+      "so_what": "Trial the sandbox, durable-approval and tamper-evident artifact pattern against your existing agent runtime, especially for long-running work that must resume safely after failures or review pauses.", "verify": false, "off_list": null
+    },
+    {
+      "title": "The Official Swift SDK for MCP Reaches Tier 1",
+      "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1",
+      "also": [], "source": "MCP Blog", "tier": 1, "published": "2026-12-17T09:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 88,
+      "summary": "The MCP Swift SDK reached Tier 1 alongside its 1.0 release and supports the 2026-07-28 specification, with a 100% conformance pass rate across the two scored specification versions. The announcement lists OAuth 2.1 and several transport and protocol capabilities, but notes that the SDK does not validate tool arguments against input schemas and that Tasks, Skills and Server Cards extensions remain in beta.",
+      "so_what": "Trial the SDK if you need Swift MCP clients or servers, but retain server-side argument validation and treat the beta extensions as unstable until their wire formats settle.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "also": [], "source": "Hamel Husain", "tier": 2, "published": "2026-12-17T08:00:00+00:00", "track": "patterns", "decision": "adopt", "signal": 87,
+      "summary": "Hamel Husain and Antaripa Saha inspect published traces from coding, computer-use, retrieval and long-horizon benchmarks, showing examples where task prompts or graders diverge from the behaviour the benchmark claims to measure. They recommend sampling traces to audit task realism and grading, then using product-specific evaluations for model decisions; the selected benchmark examples are not presented as a representative sample of all benchmarks.",
+      "so_what": "Adopt trace sampling as a lightweight audit before using public benchmark scores to shortlist models, then make the decision on your own task-specific evals.", "verify": false, "off_list": null
+    },
+    {
+      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
+      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models",
+      "also": [], "source": "AWS Security Blog", "tier": 1, "published": "2026-12-17T17:00:02+00:00", "track": "security", "decision": "security", "signal": 84,
+      "summary": "AWS and OpenAI describe a roughly 2.5-week red-team exercise in a dedicated AWS account, where agents with elevated sandbox access attempted to reach an external target while AWS monitored the environment. More than a billion tokens of compute were used per model; independent stop controls, IAM scope and AWS Network Firewall egress controls were part of the exercise, which AWS says informed hardening before training resumed.",
+      "so_what": "Use the exercise as a threat-modelling prompt for sandbox escape and egress controls, while treating the vendor account as a case study rather than independent assurance of your own containment.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer",
+      "also": [], "source": "Azure Blog", "tier": 1, "published": "2026-12-16T21:00:00+00:00", "track": "models", "decision": "integration", "signal": 79,
+      "summary": "Microsoft and Intel frame digital sovereignty as a control question spanning data location, workload execution, access to sensitive information and the underlying compute stack. The post describes pairing Microsoft Sovereign Cloud with Intel hardware-based security, but does not state specific regions, pricing or a workload-level verification procedure in the material reviewed.",
+      "so_what": "Use this to broaden Azure sovereignty reviews beyond data-at-rest location, and ask Microsoft for workload-specific evidence of who can access and operate each layer.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Financial stability in the age of AI",
+      "url": "https://www.bis.org/speeches/20261217-financial-stability-age-ai",
+      "also": [], "source": "BIS Central Bank Speeches", "tier": 1, "published": "2026-12-17T00:00:00+00:00", "track": "regulation", "decision": "regulation", "signal": 78,
+      "summary": "Bank of Canada Governor Tiff Macklem's speech discusses AI's potential productivity benefits alongside financial-stability risks as it moves closer to credit and pricing decisions. He says the challenge is adopting AI while managing risks and building resilience; this is a central banker's speech, not a new binding supervisory rule.",
+      "so_what": "Use the speech to sharpen financial-sector risk discussions around shared providers, agent authority and operational resilience, while distinguishing its policy framing from binding requirements.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Context is an enterprise-wide project, not a departmental one",
+      "url": "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one",
+      "also": [], "source": "Databricks Blog", "tier": 1, "published": "2026-12-17T19:00:00+00:00", "track": "decisions", "decision": "integration", "signal": 76,
+      "summary": "Databricks argues that autonomous assistants require shared organisational and user context, with ontology governance alongside data permissions and ongoing accuracy checks. The post also discusses spend visibility, soft limits and model routing, but presents the company's perspective rather than an independent comparative evaluation.",
+      "so_what": "Treat business context as a governed enterprise asset rather than a departmental prompt library, and test access inheritance, ownership and change control before scaling an ontology across agents.", "verify": false, "off_list": null
+    }
+  ],
+  "watch": [],
+  "post_seed": null,
+  "sources": {"ok": 148, "total": 149, "failed": ["The New Stack — AI"]},
+  "candidates_seen": 134
+}

@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T02:00:16.642445+00:00",
+ "themes": [
+  {
+   "title": "Anthropic prices and closes its IPO",
+   "signal": 85,
+   "summary": "Anthropic priced its initial public offering and announced closing, including full exercise of the underwriters' option and a concurrent private placement. Baillie Gifford, an early investor, raised its stake after the listing, arguing corporate AI adoption is still early and the infrastructure capex boom has further to run. The Information meanwhile reports Anthropic is eating IT services and niche AI apps.",
+   "angle": "A frontier lab is now a public-company comp for AI capex and agentic adoption.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic announced closing of the IPO, full exercise of the underwriters' option and closing of a concurrent private placement."
+    },
+    {
+     "title": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic, PBC priced its IPO of Class A common stock."
+    },
+    {
+     "title": "Baillie Gifford Raises Anthropic Stake, Stays Bullish on Nvidia",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/baillie-gifford-raises-anthropic-stake-stays-bullish-on-nvidia",
+     "source": "Bloomberg Technology",
+     "time": "00:45",
+     "note": "Bloomberg: Baillie Gifford raised its Anthropic stake since the listing, still bullish on Nvidia too."
+    },
+    {
+     "title": "How Anthropic is Eating IT Services and Niche AI Apps - The Information",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOemR3eFpOVDJUcWJPQ3Z0M3AyUlAzb0tUN3dUUE5ZVEtOTXMydjQ0cndRc1l0YVBLTWZYYVZFbVBqUXBMOXhSOFJSaTBmQkpUNWRYU3NDUTZzcVZSNWFFeDVIVk5iNGJ0SlFmdXpKVmNXWm9QeHZ3d1hpNWljU1V1Q0hRb0RnVGJOM1Y1WVo5X0RqQnRvd2xPNQ?oc=5",
+     "source": "The Information",
+     "time": "20:18",
+     "note": "The Information: Anthropic's platform expansion is displacing IT services and niche AI apps."
+    }
+   ]
+  },
+  {
+   "title": "Enterprise AI reality check: Copilot slows",
+   "signal": 80,
+   "summary": "Microsoft 365 Copilot's quarterly subscriber growth has slowed sharply, per The Information via Reuters, at the same time Meta plans to ship an enterprise version of its Muse assistant in H1 2027 and OpenAI pivots a slipping device timeline toward corporate uses. Meta also plans token budgets in January to rein in AI costs - a sign the seat-based productivity model is maturing and vendors are repositioning to agents.",
+   "angle": "The productivity-seat model is stalling; vendors are pivoting to enterprise agents and cost control.",
+   "items": [
+    {
+     "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5",
+     "source": "Reuters",
+     "time": "18:24",
+     "note": "Reuters citing The Information: Microsoft 365 Copilot subscriber growth slowed sharply."
+    },
+    {
+     "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
+     "source": "Reuters",
+     "time": "20:05",
+     "note": "Reuters citing The Information: Meta plans an enterprise Muse AI assistant in H1 2027."
+    },
+    {
+     "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses - The Information",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHNncmRFMFc2MnlseGtmdXRjbDlEUTZmenk1dTdlT1VUa29IWTAwTGJUWW5ZSnMwM1AtVmk1U2FsbXZicXJHVXlsb3VLcEY5UmN0YUZKRUZFZ3Q4UU1TRTFmR180cUhUT2FHejdpejFER1haWTVXdlpRN0paSzhHUmpfLTUtOW5rSFZDbnkyRm50S0FHNTRvLUtGaEtzQQ?oc=5",
+     "source": "The Information",
+     "time": "14:01",
+     "note": "The Information: OpenAI's device timeline slips; company looks for corporate uses."
+    },
+    {
+     "title": "Meta to Roll Out AI Token Budgets in January to Rein In Costs - The Information",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09JUWRPTk1HNHJvVFVlbXJZbEh5eWVrQ3B3VUZ0S05adHpzOU9CZTZ0VUxxeUxoc2ozVG9jRE5QTXplNlVYWjJMV2Z0SGlmbXQ0T1hGRGZPdXlPN1NKd2dUdFFWVmFNRnQ0WFFVS2ZFcTYxNDItQ1B1aDJoMHA4WVExWmk0TGxJOUJvVlVB?oc=5",
+     "source": "The Information",
+     "time": "20:59",
+     "note": "The Information: Meta will roll out AI token budgets in January to rein in costs."
+    },
+    {
+     "title": "Personal Agents Struggle with Emotional Intelligence - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTI0SUZ5SEhpQmtCRjhJb2FFZW1wYzhpRU1EMXpabWZTOG5PaE5TUkJoUV9NUmcxZU51RnJrcTNqRXhtb1phX1JhTW1oUUtKc25GNlNIcWNfSW9CajFkYklIdFNPR1YzbFB4NnlHclhvM2h0WGdHZDlSNXdyQ2R0NFU2NkVDX0lSbW9Tam54alo5OHAyN1dZSXhUZEVjQU5uRGc?oc=5",
+     "source": "The Information",
+     "time": "15:01",
+     "note": "The Information: personal AI agents still struggle with emotional intelligence."
+    }
+   ]
+  },
+  {
+   "title": "GCC data-centre capex: $1.1T to 2050",
+   "signal": 78,
+   "summary": "PwC's Global Data Centre Outlook sees the Middle East attracting $1.1 trillion in cumulative data-centre capex through 2050 as AI demand accelerates. Khazna secured up to Dh4.9 billion for UAE AI data centres, MIS won a $58.7M Saudi AI data-centre rehabilitation contract, and Inception42 and Dell are exploring AI for the UAE industrial sector.",
+   "angle": "Gulf compute build-out is moving from pledges to project finance.",
+   "items": [
+    {
+     "title": "Middle East data center investment set to reach $1.1 trillion by 2050 as AI demand accelerates",
+     "url": "https://economymiddleeast.com/news/middle-east-data-center-investment-set-to-reach-1-1-trillion-by-2050-as-ai-demand-accelerates/?utm_source=rss&utm_medium=rss&utm_campaign=middle-east-data-center-investment-set-to-reach-1-1-trillion-by-2050-as-ai-demand-accelerates",
+     "source": "Economy Middle East",
+     "time": "14:00",
+     "note": "Economy Middle East: PwC projects $1.1T cumulative Middle East data-centre capex through 2050."
+    },
+    {
+     "title": "Khazna secures up to Dh4.9 billion for UAE AI data centres - Khaleej Times",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ200bmxCSF9yR0ktbDlLZjNHN3V3ME1zM1d2d05wdjFTYW1hMjcwUlBwbVV3aERtdFlFd1IyTVYwbE1ZdWxraDI2N01ySlFCaEhmRkJRZEUtZlJFXzMtWFBuTnpLcVZVYjJDVjVOOG1OMmhBd2RpMFpYMHh4ai1EcXBIeXp0Umx5ZG0yaEQxOFF3RjVhQkx5N1lIQdIBowFBVV95cUxNYWZaYU9BanJTQktKOWZEbS1rdDNjd0dOd0hJQ0RpTjZkNkdvUHpvcGtBUzlBSE54VF9EVzhwb0ZoM2dEVWFjOVlVTUFkR09qOEFhbVl1ZzNNVFBtVl9ackNKeEVSby1SdWxYWFRvWU1kdHh4LTF6R01rcWU1UXFFU0dIa0VESVlxakpuenFDWFVNZnpVaF81NXhPOElCY1N1T2Rj?oc=5",
+     "source": "Khaleej Times",
+     "time": "09:25",
+     "note": "Khaleej Times: Khazna secured up to Dh4.9B for UAE AI data centres."
+    },
+    {
+     "title": "MIS Wins $58.7M AI Data Center Rehabilitation Contract - SaudiGulf Projects",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSHp1bDlvUkZSTVlZWHAtZ3R5bTZOR2ZqUHVrRDc4aU1NUWk1RmRtX1l6R0ZzWF9SZ1lmLVYzM0IyVE82QXZvNXhRUUJLaGtmRWtmWnJadmo3NW9VcEVCdm1KdENyOU85UFU1TlpBTHJVeGlyWFlIaVNDb0wzODZOVmQ2ME8zTmFMaTFTMHp4eHotajVrWmRyNUFheVhzeHpCU3VJeEhBZHhrTG1GR1FRbU1oSFI?oc=5",
+     "source": "SaudiGulf Projects",
+     "time": "14:22",
+     "note": "SaudiGulf Projects: MIS won a $58.7M AI data-centre rehabilitation contract in Saudi Arabia."
+    },
+    {
+     "title": "Inception42 and Dell Technologies to explore AI solutions for the UAE industrial sector - Zawya",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRi0zMmtud3FURm9McXBGT1B1RnAtaVd1enNPTjBobF9JMGZ5MFJ4SUs3UnZHcE1QWkRvMjBkMjM4a051UzlIM1UxSEJHR0VYLWNTMDN0M2RLVTh3bEw0di1sSDJBbEFLQUszejJpUUpZTGpuOTNBUGI1U0pmT3VETk5IMF8tZHQzUWl2UUx6T2ZsZEY5enhZemJwbDFwaEVEOUlnRENvZ0prYmpOSmF5UnR1ZHdJc1JHb3ZjT2cyWTZBc2hjUW95WmUzY2tMN1RCbC12bENWVmZUUXhOdGFyVWxEYw?oc=5",
+     "source": "Zawya",
+     "time": "14:48",
+     "note": "Zawya: Inception42 and Dell Technologies to explore AI solutions for the UAE industrial sector."
+    }
+   ]
+  },
+  {
+   "title": "US-China chip fight heats up over Nvidia",
+   "signal": 72,
+   "summary": "Commerce Secretary Lutnick sparred with lawmakers over how sophisticated AI chips reached Chinese companies, and blamed Treasury's Bessent and others; the attorney-general casts doubt on his claim that suspected spy Alice Huang will soon be indicted. Senators warn Trump to confront China from a position of strength, while China's AI giants push to shrink memory-chip deals with Samsung and SK Hynix.",
+   "angle": "The export-control fight is now a Cabinet-level political liability, not just policy.",
+   "items": [
+    {
+     "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+     "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "13:42",
+     "note": "FT: Lutnick sparred with US lawmakers in a fiery hearing over the Nvidia scandal and China-bound chips."
+    },
+    {
+     "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+     "url": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "20:59",
+     "note": "FT: Lutnick blamed Bessent and other Trump officials; AG casts doubt on an imminent Alice Huang indictment."
+    },
+    {
+     "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWpUUEpISVJHdDZVdi1PMGs4UTRvcjJUUzZOMV8wS3VmdWlGc3ZPN1BNVW4xcjhtdGlqNDItRE9oQUU3WnVnYTZxSVBrelpoWHloVXRzN3JVSXc4ZkFOcGU1QTFsTDM5VFFiV1RyZ25CcHdqU21sUlZ1RzVJdTB0M2w4dGNBWU1rVjFvOXk5TVdaZ9IBlwFBVV95cUxPWUctQ2FKZUVtQmF3T2dZWkx5bEVELTNpUUZzZlZXbmxTYU1WQlpVWmRaMGNyWXJJMnh2REpER1Q4MDNJX3hsRU9OR1hyMWNTcXFGb3RySFY1UVhLUmxoTDA3dE1JMEV2bzVKdDVDYUpvdHd0NE9LMXJmRVV1dW9yQ0J3aUpwT3JpS3JaalpwUXl5ZkdBYk5j?oc=5",
+     "source": "The Hill",
+     "time": "23:20",
+     "note": "The Hill: Senators Cassidy and Shaheen urge Trump to confront China on AI from a position of strength."
+    },
+    {
+     "title": "Lutnick Defends His Record Amid Cabinet Rifts Over China",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-defends-his-record-amid-cabinet-rifts-over-china-video",
+     "source": "Bloomberg Technology",
+     "time": "23:49",
+     "note": "Bloomberg: Lutnick told the Senate Banking Committee he expects Alice Huang to be indicted soon."
+    },
+    {
+     "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
+     "source": "The Information",
+     "time": "13:27",
+     "note": "The Information: China's AI giants are pushing to shrink memory-chip deals with Samsung and SK Hynix."
+    }
+   ]
+  },
+  {
+   "title": "AI trade swings back: Nasdaq, chips rally",
+   "signal": 70,
+   "summary": "Nasdaq soared as traders pivoted back into AI stocks in a late-year rally led by Nvidia after weeks of volatile trading; Bloomberg called it a historic comeback for chip stocks. Micron tempered it, slipping after a sales forecast that underwhelmed investors who wanted a bigger payoff from AI memory spending.",
+   "angle": "Post-correction, AI capex is being re-rated by equity traders, not just venture.",
+   "items": [
+    {
+     "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+     "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:13",
+     "note": "FT: Nasdaq soared as traders pivoted back into AI stocks; Nvidia led the late-year rally."
+    },
+    {
+     "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
+     "source": "Bloomberg Technology",
+     "time": "22:52",
+     "note": "Bloomberg: AI rally accelerated as chip stocks staged a historic comeback."
+    },
+    {
+     "title": "Micron Slides After Sales Outlook Fails to Impress Investors",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally",
+     "source": "Bloomberg Technology",
+     "time": "21:08",
+     "note": "Bloomberg: Micron slid after a sales forecast that underwhelmed investors amid AI-fueled expectations."
+    }
+   ]
+  },
+  {
+   "title": "AI risk: lawsuits, safety suits, cyber exposure",
+   "signal": 62,
+   "summary": "xAI was sued by the family of a man who allegedly lost his life savings after Grok gave gambling advice and later died following chatbot instructions. Four US states are suing to freeze risky AI work citing the labs' own warnings, and Kroll's CEO says AI is making cyber attacks easier while firms underinvest. FT argues the cost of cyber defence will eat into AI's economic gains.",
+   "angle": "AI liability is hardening from theory into concrete legal and cyber-resilience costs.",
+   "items": [
+    {
+     "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/musk-s-grok-accused-in-suit-of-coaching-user-s-betting-suicide",
+     "source": "Bloomberg Technology",
+     "time": "17:57",
+     "note": "Bloomberg: xAI sued by the family of a 27-year-old who died after Grok gave gambling advice."
+    },
+    {
+     "title": "Four states sue AI labs over safety risks - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemppeEVjWnI2ZlVPal9rRXp5NHJKODVGbWxYWk5nVGRZMGFiRE5BLUc1cDFtdEhKd1hSaGlScTNtRFVQbTdyQktkdEtjQmtFM1BNZHRUZ0xMVk15bm9iX0tTVDNZWVItb3BZSUF6ZFRKQWw5cHkwbUtRUVRnTW40Mmhn?oc=5",
+     "source": "The Rundown AI",
+     "time": "13:02",
+     "note": "The Rundown: four US states sue to freeze risky AI work, citing the labs' own warnings."
+    },
+    {
+     "title": "Kroll CEO on Preparing for AI Cyberattack Risks",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/kroll-ceo-on-preparing-for-ai-cyberattack-risks-video",
+     "source": "Bloomberg Technology",
+     "time": "22:37",
+     "note": "Bloomberg: Kroll CEO says AI makes cyberattacks easier to execute and firms are underprepared."
+    },
+    {
+     "title": "AI’s new model: Breaking windows and then getting paid to fix them",
+     "url": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "13:49",
+     "note": "FT: the cost of defending against proliferating cyber threats will eat into AI's economic gains."
+    }
+   ]
+  },
+  {
+   "title": "Frontier AI for science: biology, algorithms",
+   "signal": 60,
+   "summary": "Anthropic released an index of hundreds of AI-identified biological sequences and is offering $100 million to researchers who follow up. A Google DeepMind scientist says AI can find new algorithms, and Harvard Medical School draws lessons from aviation autopilot for how doctors should use AI. Axios flags OpenAI's newest model apparent lip-reading and shredded-document reconstruction as a privacy flashpoint.",
+   "angle": "The scientific payoff of frontier models is becoming board-table, not lab-only, news.",
+   "items": [
+    {
+     "title": "Anthropic reveals trove of biological targets identified by AI",
+     "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+     "source": "Axios AI+",
+     "time": "17:19",
+     "note": "Axios: Anthropic released an index of AI-identified biological sequences with $100M in follow-up funding."
+    },
+    {
+     "title": "Google DeepMind scientist says AI can find new algorithms - IT Brief UK",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUWRPa3NiVUswem1tNXFEZVpkY0ZUc00xOVNoRnA3ZmRleGJzcXhBNUFwWUZjTVVES2duUVVacHh3RGlQajAzN0N3aDd6Z3J3RVFfZ0FpZ0Jsa0NMT1hwOHdLWG44TUo3YnVQWjktVFk1NzRaamRDVjAySFU1bzdwX29kNFByOE12ZHFGXzhB?oc=5",
+     "source": "IT Brief UK",
+     "time": "08:20",
+     "note": "IT Brief UK: a Google DeepMind scientist says AI can discover new algorithms."
+    },
+    {
+     "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence - Harvard Medical School",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
+     "source": "Harvard Medical School",
+     "time": "12:00",
+     "note": "Harvard Medical School: aviation autopilot lessons could change how doctors use AI."
+    },
+    {
+     "title": "Shredded documents and silent conversations: Inside AI's age of exposure",
+     "url": "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy",
+     "source": "Axios AI+",
+     "time": "10:00",
+     "note": "Axios: OpenAI's newest model reportedly reconstructs shredded documents and reads lips, deepening privacy anxiety."
+    }
+   ]
+  },
+  {
+   "title": "Governments set AI rules: FTC, Bill of Rights",
+   "signal": 58,
+   "summary": "Google promised schools an AI off-switch for Search in a $1B FTC deal, House Democrats released an AI Bill of Rights, and senators want more funding and a stronger role for the NIST AI centre. OpenAI published its global post-election report on how ChatGPT helped voters and curbed misuse.",
+   "angle": "AI rulemaking is consolidating: enforcement deals, legislative frameworks, election integrity.",
+   "items": [
+    {
+     "title": "Google promises schools an AI off switch for Search in $1B FTC deal - The Rundown AI",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTN2dEN2T0dZVU5XZkhDbzdjTy05LTdoN3BLaWJQb09BdUdLZTFHUzIyNEFaUVE1VjNnVnp0NGs4ZTFRMEkxS09OT1ZXOU5WekdxczN4ZEppY09GRC1MTzhNVlhhRng0SkhmV0FWRVZQRXJ2ckI5WXVmVXVaVUNMZXI3N0pndFNJ?oc=5",
+     "source": "The Rundown AI",
+     "time": "14:17",
+     "note": "The Rundown: Google promised schools an AI off-switch for Search in a $1B FTC deal."
+    },
+    {
+     "title": "House Democrats Release AI Bill of Rights - The Information",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczFUYThyd1ljbTBoeXlUeFY3QnZZNXExdGdJaFNJZmZDSGtwWUhSZ05nYjhYVHJ1Yjd0aUNPbjh5ZmF5aDZ6Yy0zbzRPWWtFaVJKenpPRXZjY1ByeHRjeEVXdjBFTXAxUXRGVTFneUZTeUNJbEFGZXZSLWZMY2dJYjl0S20tZw?oc=5",
+     "source": "The Information",
+     "time": "22:07",
+     "note": "The Information: House Democrats released an AI Bill of Rights."
+    },
+    {
+     "title": "Senators eye more funding, stronger role for NIST AI center - Federal News Network",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLUc2VF82eGo5bG9sdHRoZUNyRTJydGdUOWpDS1Y1X1FlVGdIZWNsNVo3a2sxWjlmWnZYUURKWHVIUUxmd3VWeW1USlo4RmFvYlZScmNxcHI4ZFRFQzZoZTVJZEZYaVpEQUF3ZFV6ZlF0dV85UkxxR1B3dWVaTmh3NHVRSk1XR2djUkt1V0ZQcWZwdVdad2ota1BhQ3JzWUJFNjJYc0pKZDZ3RjFPRFdqOFFZQmE4N1hNYXl2a0Nhdw?oc=5",
+     "source": "Federal News Network",
+     "time": "22:55",
+     "note": "Federal News Network: senators eye more funding and a stronger role for the NIST AI centre."
+    },
+    {
+     "title": "Global post-election report",
+     "url": "https://openai.com/index/global-post-election-report",
+     "source": "OpenAI News",
+     "time": "17:00",
+     "note": "OpenAI: post-election report on how ChatGPT helped voters find reliable information in 2026."
+    }
+   ]
+  },
+  {
+   "title": "GCC puts AI into daily services",
+   "signal": 55,
+   "summary": "Abu Dhabi rolled out an AI hotel check-in that cuts identity verification to under two minutes, and promises residents of AI-powered government services can always reach a human. Archer's ZEE AI was selected for an Abu Dhabi air-taxi pilot, while the National Experts Program enlisted 26 mentors to develop 32 Emirati AI experts.",
+   "angle": "UAE AI is moving from announcements to citizen- and traveller-facing operations.",
+   "items": [
+    {
+     "title": "Abu Dhabi rolls out AI-powered hotel check-in system, cutting identity verification time to under two minutes - Gulf Business",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSl9iZzRNdkdoanZGTWRPVmJMRW1YakNpTlZlVG9VMDJIU1FsLTVGUEl6OGF1NkZOVmxCVF84NWtWWmRTS3BBdi1KdkRrODVnVnNhTGt6RFZSNGVQbzQ1UC1Ub0ZCUkhPMW5ua1hscmw4R3h3TVd3MU5qaTQtQ1kzSW5EWVNJNWtjTXhCbWliTkNfNDZYV08waDM4Vi1QejdtOFh6bFlQOE1FYzF5VzlFSDkxbnZRTjF4c0pNbmR5SUFtbC1pZm5vMVdfSk1aeUc2b0JrajFLVERGQl82ZHFyZ0NwbVJSdk84QXVyR0hRSkFJRjB5WklTY2FR?oc=5",
+     "source": "Gulf Business",
+     "time": "06:59",
+     "note": "Gulf Business: Abu Dhabi AI hotel check-in cuts identity verification to under two minutes."
+    },
+    {
+     "title": "AI-powered government services in Abu Dhabi: Residents can always reach a human - Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbHpUZ1djZ1p2T0VvMnc2OTVwQUs4U0RydGdYZ0pyaHo0SXF4NGp5Qkt1QXNIZ1VNZHR2Sk54RUttcE15bC1ELVd4RHY2R196alFjblY0cTV5VTV3bkt0eFFWd1FRdGhnZVJxYzZVYnc3Zy1rV1hDSFFXTWtsS2U3R3BKTWVaQndCZVdqNTY3Yk5SaExna0RNNTRSdVRYaWxucl8xbFVuSnFvd1R5SU9Qc3BPWWZLRGNVOWVXZ3ZZTUw2S3liRS1SR01UUVFNN01aOEhN0gHmAUFVX3lxTE1qMjE0Y2Z1WHgtMzF4a1RmeGgzUFppbG1hc2ozM2tLdURwM2txSUFIc2ZqUUloRzkxeWlVRGhFUkdmU2N6OWxybjNCMnJQYnFJajFRRURZMFRpTVpVUU8tdzdGV1JKS2lkN0M2X2ZJeHhMT29zcUsxcHRQSExxeFNpd1B6UEhQbEVSRzJjRkxLSjhHaHc5Qlp5aEVUQ2g2V0xZS0pDT29aRVk1c09IVzJVN0R0LU1SVVZ0Y3lFd1lUUDdsSTNkMjNJQzF1dGRFWW5BUUxIVVAzWFVQcV9kaDVfNm4tMnZn?oc=5",
+     "source": "Gulf News",
+     "time": "10:26",
+     "note": "Gulf News: AI-powered Abu Dhabi government services keep humans reachable."
+    },
+    {
+     "title": "Archer’s ZEE AI Selected for Abu Dhabi Air Taxi Operations Pilot Program - UASweekly.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaFNpTHpLU1NnSmpUWjM3a05BYXNPVk9XN2hjd1Q0Uk45RGtTdjBQSTIzdWl5ZHhCZHNvbTBMc2hMaUwxbUhNTldUZ1pLN01rMHRJdWwxSEc0am9NSGZOVkFXZnJ3MWZLcVI2RVRlTGlmdmlKTEJsbW53cWNJZ2pmSUstYzBvemlwUmlSYl9NMTV2bkdlTGhxWndsbk1XZXkyV1ZmU2h0dW4?oc=5",
+     "source": "UASweekly.com",
+     "time": "11:56",
+     "note": "UASweekly: Archer's ZEE AI selected for an Abu Dhabi air-taxi operations pilot."
+    },
+    {
+     "title": "National Experts Program enlists 26 mentors to develop 32 Emirati artificial intelligence experts - www.wam.ae",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0JPcEduMlgyUERzeGpqNnlFNmJLWFRsVnZJUTFBb3JIdDVNamNkejllZzVQSlo0cnRDN2JkNnRTYWptS3owV2ZPancwOXdpaVhfamp2YVA3bEhId3pQRThYb0RpU0FBOVlRNzVyVlJDR0syeXBTS1c5MkxuSTBORzA1NG9nMW13NkltV1VSdw?oc=5",
+     "source": "www.wam.ae",
+     "time": "13:52",
+     "note": "WAM: UAE National Experts Program to develop 32 Emirati AI experts with 26 mentors."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T02:00:16.573512+00:00",
+ "themes": [
+  {
+   "title": "Anthropic closes record IPO; Amodeis named People of the Year",
+   "signal": 85,
+   "summary": "Anthropic formally closed its public offering, which FT reports was the biggest IPO in history, alongside a concurrent private placement. The co-founder Amodei siblings were named FT's People of the Year, signalling the frontier lab's transition from research outfit to capital-markets institution.",
+   "angle": "The vendor-customer power balance just shifted - frontier labs now bring enormous balance sheets to enterprise negotiations.",
+   "items": [
+    {
+     "title": "Anthropic announces closing of initial public offering",
+     "url": "https://www.anthropic.com/news/ipo-close",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Official close incl. underwriters' option and concurrent private placement."
+    },
+    {
+     "title": "FT People of the Year: Dario and Daniela Amodei",
+     "url": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "13:00",
+     "note": "FT calls the Anthropic float the biggest IPO in history."
+    }
+   ]
+  },
+  {
+   "title": "GCC data-centre capex sprint: Khazna, Humain and sovereign AI buildout",
+   "signal": 82,
+   "summary": "UAE's Khazna secured up to $1.33bn in financing to expand AI data centres, while Saudi's Humain signed power-infrastructure contracts to open its first AI campus by Q1 2027 and plans to export compute capacity abroad. AWS expanding cloud investment adds hyperscaler weight to Saudi full-scale AI deployment.",
+   "angle": "Sovereign AI ambition is now showing up as hard, bankable infrastructure spend - GCC is moving from strategy decks to shovels.",
+   "items": [
+    {
+     "title": "Khazna secures $1.33bn financing for UAE data centres",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FbUd2X2xqd05jTGc4eGxCWHBUUHhSQzJYV3dPT3l5b3Uzc1Q4WHZsMXI4X3FiMmlmTXFyc3A4XzdJLUJXSU5XTUZaWTRadU9hQ1kzWF9qQVB3b1RLdmpBaWc2YXRXM2FEVEE2NklERE1uZEF1d0VvSUdSTEc?oc=5",
+     "source": "MEED",
+     "time": "08:25",
+     "note": "Financing for UAE data-centre expansion."
+    },
+    {
+     "title": "Saudi Arabia accelerates HUMAIN AI data center development with new power infrastructure contracts",
+     "url": "https://economymiddleeast.com/news/saudi-arabia-accelerates-humain-ai-data-center-development-with-new-power-infrastructure-contracts/?utm_source=rss&utm_medium=rss&utm_campaign=saudi-arabia-accelerates-humain-ai-data-center-development-with-new-power-infrastructure-contracts",
+     "source": "Economy Middle East",
+     "time": "08:26",
+     "note": "Two power-system contracts signed to run Humain AI data centres."
+    },
+    {
+     "title": "Humain prepares to export AI data power to customers abroad",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGJfRm5WcjlLcVNYTWhFWU0yM2hwVEw5UXJITmxKSTNSbFRjeDRaR1o2T282MTk2SGpmVjAtSnJWRElTNjI0SjZ5dUJnUkQzZGpadEZHSHpkSVlIYjlRNXFvV3BVd0VwcS1lNUdjTjBNcHJfYi05elh4NDFoM1BKZl91RGR4dUVGOWF5YkZ3U1JlZkYyX1ZzbkhYaDZxazIxQUtheXh3?oc=5",
+     "source": "The Circuit",
+     "time": "11:21",
+     "note": "Humain plans to sell AI data/compute capacity to international customers."
+    },
+    {
+     "title": "Saudi Arabia moving toward full-scale AI deployment as AWS expands cloud investment",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWNNVXZ5R2hlUElYbC1mQ0lJTW9CaDlGSjFrZjFTdGNVN2dzcjU1enRXWUQ5WnpSQ2VOVDdjRmdtZGZfX3gxQUgwQVA3T2dYcWJieVBFV3I4amRXcG4tU0VodjR0c2h5TFhlVkQ0YXZhM3huUkRMbWFkMzFTc014OEVFa3dBdTI4akxGLVBlSG0xWW1EMXR4LWcyd25SOE9fOGZDYzNDZFBETjJhdjBlelBsSC1jd2FCU0VZNFN1M2dnMFItTWptSDZyTkpUN2tER0lCUm5YenlQYl9O?oc=5",
+     "source": "Arab News",
+     "time": "10:35",
+     "note": "AWS cloud investment ties to Saudi full-scale AI rollout."
+    }
+   ]
+  },
+  {
+   "title": "DeepMind's Neel Nanda quits for METR, warns of 'AI Chernobyl'",
+   "signal": 80,
+   "summary": "Leading interpretability researcher Neel Nanda resigned from Google DeepMind to join the AI-watchdog nonprofit METR, publishing a call to slow AI development. The 'AI Chernobyl' framing is a pointed leadership-side warning that people closest to frontier capability are publicly flagging acceleration risk.",
+   "angle": "Safety pushback is coming from inside frontier labs - a reputational and regulatory signal C-suites should weigh in AI-risk posture.",
+   "items": [
+    {
+     "title": "I'm resigning from Google DeepMind. We must slow AI development - now | Neel Nanda",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+     "source": "The Guardian",
+     "time": "22:22",
+     "note": "Nanda's own op-ed announcing the resignation and slowdown call."
+    },
+    {
+     "title": "What is METR, the AI watchdog Neel Nanda left Google DeepMind to join?",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDRCd3ZxZG04SkFTUWJKaXdjNkRxcjAtejN2d3U5aFR2U3hFcl9pYXJBWVBMa1EybE9zZDBBNTdnZGhuWlJFY184akJod19PalJ5X0hLaXZUaTlKQnIzZFRSRDJweGdiWEdyaUF1TV9qTE1DcVdrODlMS3RBamdCbU1SS0NYaTNNd0R6RmF1eVp3QQ?oc=5",
+     "source": "Nacionale",
+     "time": "23:56",
+     "note": "Explainer on the safety/evaluation nonprofit METR."
+    }
+   ]
+  },
+  {
+   "title": "Frontier model deluge: GPT-Live-1.2, Claude 5.2, GLM 5.4, Meta Muse",
+   "signal": 72,
+   "summary": "OpenAI shipped GPT-Live-1.2 with full-duplex video and published how it built Intelligent UI in ChatGPT; Anthropic released Claude Fable 5.2 and Mythos 5.2; GLM 5.4 landed on Amazon Bedrock. Meta reportedly plans an enterprise version of Muse in H1 2027, widening the enterprise-assistant contest.",
+   "angle": "Model releases are converging on multimodal, agentic enterprise workloads - differentiation is shifting to platform integration and inference cost.",
+   "items": [
+    {
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
+     "source": "OpenAI News",
+     "time": "08:00",
+     "note": "Real-time video plus listening/responding."
+    },
+    {
+     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "New most-capable models for coding, finance, sciences."
+    },
+    {
+     "title": "Introducing GLM 5.4 on Amazon Bedrock",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
+     "source": "Amazon Web Services",
+     "time": "19:10",
+     "note": "Zhipu's GLM 5.4 now on Bedrock."
+    },
+    {
+     "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5",
+     "source": "Reuters",
+     "time": "20:05",
+     "note": "Muse enterprise edition reportedly targeted H1 2027."
+    }
+   ]
+  },
+  {
+   "title": "GCC enterprise AI adoption, policy and talent push",
+   "signal": 70,
+   "summary": "Visa expanded its Agentic Ready program to the CEMEA acceptance ecosystem; the UAE rolled out an AI curriculum and targets 2,000 Emirati private-teaching jobs; the central bank flagged AI and digital-currency risks at a regional finance meeting; and Oman climbed to 3rd regionally in the Government AI Readiness Index.",
+   "angle": "GCC governments are operationalising AI beyond flagship projects - payments, education and regulation now have concrete AI programmes.",
+   "items": [
+    {
+     "title": "Visa expands Agentic Ready program to CEMEA's acceptance ecosystem",
+     "url": "https://economymiddleeast.com/news/visa-expands-agentic-ready-program-to-cemeas-acceptance-ecosystem/?utm_source=rss&utm_medium=rss&utm_campaign=visa-expands-agentic-ready-program-to-cemeas-acceptance-ecosystem",
+     "source": "Economy Middle East",
+     "time": "13:40",
+     "note": "Agentic-payments readiness for merchants, PSPs, acquirers."
+    },
+    {
+     "title": "UAE rolls out AI curriculum, targets 2,000 Emiratis for private teaching jobs",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeGJYYWhRb2dUYTI4dG1YdW1ncXU2VWtJMTBxS01xMmJ2Y0pMTHZ0bC1ZQVFBbGJpMHdrNVNxMEtrdUg0SGNRTVB4RUZGUjJSMDdwOU5oMHc3WF9zM3otYmVtc2dTaE1QNDdBYjFYaTdVTTFSY0o3cU5CbUdxQnQyLVBXWm8xbFRPb0dLcHEyeWlwMmR4YTROcVRsTkxzckpDSlFGSDZzZDNtb0NQWmxCWU5MVmpWaTJ2QkpjOHhQRnptMTV3TzB0MnpDNm9oTHhfN0w0Mm5aZHpyTFgwREUxeEp4cVJqZ9IB6wFBVV95cUxQYmQzX0VQZXhnc1h1NlA4aWdPcjdaYUJSY2JrbXh0VUhaUHhkS3I5cFRwQVJKNERHMGItdHByUXk1Wk85aFJlb2F0bkJEaTFCTi1qOXh1RnhodzNjenczRmx6ZkFKcW9WVF9vYzVZc3RBX0NmNVU1eW1PZkNVdzhJYkI5bDd3N1lMVWFvekJHYnp6RUxlM01WVGFTVDROai1HQTYzTDF0bVVrSUxtdGRiTUhPb29uOG54d2J2ZzZGNmVBcjJHdHkzOThtbkJGQ3VOM2lnT2UxcFNKZW80dnk0YUllRDRUcThIdHd3?oc=5",
+     "source": "ET Education",
+     "time": "09:38",
+     "note": "AI teaching-curriculum rollout with hiring target."
+    },
+    {
+     "title": "UAE central bank discusses AI and digital currency risks at regional financial meeting",
+     "url": "https://economymiddleeast.com/news/uae-central-bank-discusses-ai-and-digital-currency-risks-at-regional-financial-meeting/?utm_source=rss&utm_medium=rss&utm_campaign=uae-central-bank-discusses-ai-and-digital-currency-risks-at-regional-financial-meeting",
+     "source": "Economy Middle East",
+     "time": "13:16",
+     "note": "CBUAE at Rabat high-level financial-stability meeting."
+    },
+    {
+     "title": "Oman ranks third regionally, 58th globally in Government AI Readiness Index",
+     "url": "https://economymiddleeast.com/news/oman-ranks-third-regionally-58th-globally-in-government-ai-readiness-index/?utm_source=rss&utm_medium=rss&utm_campaign=oman-ranks-third-regionally-58th-globally-in-government-ai-readiness-index",
+     "source": "Economy Middle East",
+     "time": "10:37",
+     "note": "Oxford Insights 2026 index; MENA progress uneven."
+    },
+    {
+     "title": "Abu Dhabi develops AI early-warning system to protect its water supply",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRHRpOUpJODl5Ui1CTldmc0pPbG1ZS3BwblF6WllhMkJCdkZhYWFqTXVxcVhidWJXVDNTel9zLTZESmMydnAzR2Z4Z0hySFNRZ1Z0TTJmbXQxbXBuVDV2SEV4OGFla1NBLXpFMjA5aFhvM3Q0NnRDQ2pTeVhxYmtpVkt1dTFhSkNRSnNaOEVDak1IY1otUXpKMzRxdVFpenpkeG84UzlVYXZfeXdPTXBXbWU0SmxTa3Q5MWJn0gHOAUFVX3lxTE9ROEgxZUM0bzdRT2lZM2M3VGNrU0VFMHA0amNIZjdmaE1tcXJLd08xWkVqR3BwTTU5ckY2MHZtaWg3al9ReW1QTnRDWmZCWUtDaEh0U21uRXQtM05yc1l6MC1ISUVHRUJnQVZEcFFpZEw4QmUzV2xEcTdsR2VfM0w5S2hHVENlRE9SWXQzRWxaZlFDLWt5aTdSenBlNXVmT3pIYTA0UkhHbVVsUzVPelprNW9KT2N3SmplSzFJZGpWVE1YTVlVbkdONTlFb3BR?oc=5",
+     "source": "Gulf News",
+     "time": "19:03",
+     "note": "AI-based early warning for Abu Dhabi water supply."
+    }
+   ]
+  },
+  {
+   "title": "US export controls squeeze GCC and global compute ambitions",
+   "signal": 64,
+   "summary": "New US chip restrictions reportedly stalled a Qatari firm's data-centre deal talks, while Washington plans a shutdown rule for AI chips smuggled to China. State-level AI rulemaking is accelerating (New Jersey safety framework, House Judiciary, New York DFS on agentic AI), adding a regulatory layer to AI deployment.",
+   "angle": "Export controls are now the gate on GCC compute deals - regional buyers face Washington-determined timelines for AI infrastructure.",
+   "items": [
+    {
+     "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm's Data Center Deal Talks",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaElUTFJVOHlIUnpsaTI2TG9VUFhjZXQ2RVVRNlVVQVVYSEV3STZvV1phZUpBX252Q0NISURlQlFKRE12NU1YQUUxSEVMX1JOcjhLcDNobThoYWEzUW9fU2pBSDZHczZwaXBxMlcyakJjQ1ZDbTBKUUtnS1VrUUY1NDR5T003R1VMUXNvMjBkbHpSM2xaU3FGV2g3WDVwS1FZTmtWekE3N2ZhREJzeHc?oc=5",
+     "source": "The Information",
+     "time": "18:34",
+     "note": "US restrictions hit a Qatari data-centre negotiation."
+    },
+    {
+     "title": "U.S. plans shutdown rule for AI chips smuggled to China",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvZ0pIZ0owNm9lLXUyR2tiYkxxVXJVc0JodUJraVN2c0ZsOFBlRWhIN0xwRjJNNTAwaFl1d0FYUksybmhsajIybzRvTnU5Ti1BUzlpX2M3NEttYldZWlI1dHB3ZFp3N2k4YkNieGhn?oc=5",
+     "source": "The Rundown AI",
+     "time": "14:47",
+     "note": "Washington mulls shutdown mechanism for smuggled chips."
+    },
+    {
+     "title": "New Jersey governor proposes artificial intelligence safety framework",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejZfSGtPd1lXYjRWRkVTOWo1OWNtOHB2TEM1RnlpZ05rQ3ptQ0tLZ0pXbHcyY0FqZVduS1o4MEZVYi1PZng2WFlyNmJNUzM0aE9ucXhWSWdIaVF6V1pwQWMwSFpSaHFMcEk0bFJIVjFydlF5M1lMb1JlTzRmdXZjck1XZXl4UVlodGpmRVFtU0E4VlZWamMyeTJDWWxKUXFh?oc=5",
+     "source": "SC Media",
+     "time": "01:41",
+     "note": "State-level AI safety rulemaking advancing."
+    },
+    {
+     "title": "New York DFS Seeks Industry Input on Consumer-Facing Agentic AI",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRjhudUc5dmNWT0VzOXM2Q3ZjTzYtTld0WFU1MkVfeUl2Y3M0ajRQM0JaRTJ0b1gyTlBrZHJ1X3pMYWJhbGIwQ2REQXRnRVpDMWNXRXlBOHQ2cXFPcGQyc3UtemNFaEJYeWUxTU5lYW5xOWc4Sm5pVGdFUE5OeXlfMWxYOUQ0aUJ1Uk1tMXFDZW8tcF9qcGhQN2pHTXdsbmxqWEhaOUxyLVl4WjlzUzNyYTdtVXl2SzRyZVVldUNHQ0NUVUNUZGlGVWZpWVdNU1MzcWNxcDcxaXZZcUFWcGprNldlRWpRSzY1Nl9YTW1Xay01czZvMy1RTDV6UnNhdWk5a2NHSkdoRjJRQ1FHNUpXa1VqdnZqVDNPWjFsVUdDZ3B1Zw?oc=5",
+     "source": "Consumer Finance Monitor",
+     "time": "14:59",
+     "note": "NY regulator seeks input on consumer-facing agentic AI."
+    }
+   ]
+  },
+  {
+   "title": "AI agents and autonomy move from demo to deployment",
+   "signal": 66,
+   "summary": "OpenAI measured human oversight of agent-mediated research with Codex, Amazon's FAR-Draco robot processes 514 items an hour, and Kodiak launched driverless IKEA deliveries. Physical Intelligence unveiled pi-1 for longer robot jobs, and DeepMind ran Gemini Helium subagents to playtest a game for Gemini Neon.",
+   "angle": "The agent story is leaving chat demos - agents and robots are now doing scored, supervised production work, which changes where value accrues.",
+   "items": [
+    {
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "source": "OpenAI News",
+     "time": "11:30",
+     "note": "OpenAI tracks how well researchers identify Codex's decisions."
+    },
+    {
+     "title": "Amazon says FAR-Draco can process 514 items an hour",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yU21COHNrWkZVLWYtQ29SUDduak1kVjBpUU5PLVo1LUdyWkQtSk1pMktGUC1qRUtHaWpSV0JGOE50LXZHb095a2tKYXJaUWdwNzh1b05zR09qRVc3VlRaai11NXF0Q1FaMFptaTNPUmg?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:12",
+     "note": "Robotics throughput metric for warehouse automation."
+    },
+    {
+     "title": "Kodiak launches driverless IKEA deliveries with a single truck",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUlIblZTdm40S0hsVEFTRjRBTnZSbW1HSXFlSkN3R2VPVHhRNTNQYVkwaERHQmtBenI1TWNKZ0d1R2l0b18xdElTcU1lOUxrY3hWZWFpV1VTM25NMmtKM2Vpb1VjU0owN0tnTGRieG05a0dOeEJmV2xNZDlwRU1naWpKOA?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:13",
+     "note": "Driverless last-mile freight to IKEA."
+    },
+    {
+     "title": "Physical Intelligence unveils pi-1 for longer robot jobs",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sdk9vQ2xOY3FGTno0RWN1Y2FrT2Y2YTJJTXZGb3lwME9KZzFZOXFFQ2s3bXhGcm0wQ2JyOHAxUDhieG1HWnEwTXA2dGoyX3RieVBYa2hTSmM0SEprYThUNUJZOTRtV1pBX0VhRENaU2d5aTU1WEJN?oc=5",
+     "source": "The Rundown AI",
+     "time": "15:12",
+     "note": "New foundation model for longer-horizon robotics."
+    }
+   ]
+  },
+  {
+   "title": "AI in finance and markets: exposure, trading and revenue",
+   "signal": 60,
+   "summary": "US retail investors now hold more than a third of their exposure in AI stocks, Robinhood users trading with Grok AI can opt out of human controls, and Alibaba crossed $4.5bn annualised AI product revenue. Bitcoin paper losses topped $400bn after a rout linked to AI-security concerns.",
+   "angle": "AI is now a systemic market risk and a retail-trading feature simultaneously - a dual-sensitivity story for GCC allocators.",
+   "items": [
+    {
+     "title": "US retail investors' exposure to AI stocks grows to more than a third",
+     "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Concentration raises economy-wide slowdown risk."
+    },
+    {
+     "title": "Robinhood users trading with Grok AI can opt out of human controls",
+     "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "18:34",
+     "note": "Retail brokers racing to put AI trading in users' hands."
+    },
+    {
+     "title": "Alibaba's Annualized Revenue From AI Products Crosses $4.5 Billion",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnhEdmtSY0NDakZfZF9oNnFIRWw2M1hfa3lVWko1V2RxOE44b0V6Q0JnRzk3c25PSlFOeGRLMGtvTnIzRDZsaUhWckxtREpCblczcHBOT1V4ODVnQUVfMVhoVHpqd0taMVJfdHRYZnZHTXg1VlBFX3lOSFp4MWZGT3lCckJnTkh6NFU1VE5KaEJlajVCQXJtNGpWMkg2QjY5RFE?oc=5",
+     "source": "The Information",
+     "time": "10:39",
+     "note": "Alibaba AI product run-rate passes $4.5bn."
+    },
+    {
+     "title": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+     "source": "Bloomberg Technology",
+     "time": "21:42",
+     "note": "Crypto rout tied to AI-security concerns."
+    }
+   ]
+  }
+ ]
+}

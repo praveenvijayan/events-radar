@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T03:40:00+00:00",
+  "lead": "Quiet day: only three items clear the bar, and all concern how agent workflows are designed rather than a new regulatory requirement or platform capability. One describes per-turn model routing and cache management for coding agents; another makes the cost effect of extra tool calls explicit. The useful decision for your architecture reviews is to measure the whole workflow—outcome, action count, and cost—rather than treating model quality or a pilot task metric as the business case.",
+  "items": [
+    {
+      "title": "How to cut AI agent costs without switching models or renegotiating contracts",
+      "url": "https://venturebeat.com/orchestration/how-to-cut-ai-agent-costs-without-switching-models-or-renegotiating-contracts",
+      "also": ["https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management"],
+      "source": "VentureBeat — AI",
+      "tier": 3,
+      "published": "2026-12-20T23:45:00+00:00",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 72,
+      "summary": "The guest post models how tool-call count affects usage-based agent costs and recommends business-level tools, pre-joined data, deterministic checks outside the agent, and reserving reasoning models for harder requests. Its example calculates Salesforce usage at 20¢ for two actions versus 50¢ for five actions across 20,000 monthly requests; those figures are an illustration using the article's stated pricing, not observed deployment results, and the Salesforce pricing page could not be opened for independent confirmation.",
+      "so_what": "Adopt action-count and cost-per-successful-task checks in design reviews, but verify each provider's current rates and model your own traffic before using the article's Salesforce example in a budget.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration",
+      "also": [],
+      "source": "InfoQ — AI, ML & Data Engineering",
+      "tier": 2,
+      "published": "2026-12-20T18:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 69,
+      "summary": "InfoQ describes Copilot Fusion as combining single-model, cascade, and critique workflows with per-role model and reasoning selection, while retaining a root model to reduce prompt-cache loss when other models judge or critique. The article attributes to Artificial Analysis a 67% lower per-task cost versus Claude Code using Claude Opus 5.5 Max, with about half the tokens and less than half the completion time; this is a reported comparison, and the article does not state the benchmark task count or workload mix.",
+      "so_what": "Trial the routing and cache-retention pattern against your current coding-agent workflow, but require the benchmark workload, task count, and organisation-specific model restrictions before treating the reported savings as transferable.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "How CIOs can rescue ‘stranded’ agentic ROI",
+      "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+      "also": [],
+      "source": "CIO.com",
+      "tier": 2,
+      "published": "2026-12-20T21:52:20+00:00",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 65,
+      "summary": "This Salesforce-sponsored BrandPost argues that task-level productivity can fail to improve an end-to-end business outcome when later approvals or hand-offs remain bottlenecks. It recommends tracking both task performance and process outcomes, connecting agents across systems with permissions and compliance controls, and assigning ownership across teams; it gives no measured results for the approach.",
+      "so_what": "Adopt the two-level measurement and process-owner check as a pilot review template, while treating the sponsored recommendations as guidance rather than evidence that a particular agent deployment produces ROI.",
+      "verify": true,
+      "off_list": null
+    }
+  ],
+  "watch": [],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]
+  },
+  "candidates_seen": 29
+}

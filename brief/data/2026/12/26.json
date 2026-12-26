@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T03:40:00+00:00",
+  "lead": "Quiet day: four items clear the bar, with no fresh supervisory requirement and only two candidates explicitly filed under patterns. The most actionable engineering signal is a production analytics design that keeps statistics in a deterministic data engine and asks the model to classify and narrate, while reporting traceability limits as well as results. For your reviews, separate model interpretation from calculations and test the harness itself for actions beyond its authority. The remaining items offer a useful compliance-lifecycle proposal and a concrete way to prioritise AI-amplified technical debt.",
+  "items": [
+    {
+      "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
+      "url": "https://arxiv.org/abs/2612.40372",
+      "also": [], "source": "arXiv cs.AI", "tier": 3, "published": "2026-12-25T05:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 87,
+      "summary": "This preprint describes a production deployment over 1.59 million business conversations: a classifier routes questions, a data engine computes statistics, and a model narrates the results. The authors report correct analysis selection for 93.9% of 99 real user questions and traceability to engine-computed statistics for 99.2% of 3,595 numeric claims; median server response time was 56 seconds, while extraction accuracy and end-to-end answer usefulness were not evaluated.",
+      "so_what": "Trial the deterministic-computation and model-narration split against your current analytics path, but add extraction-quality and user-outcome evaluations before treating the reported traceability as answer correctness.", "verify": false, "off_list": null
+    },
+    {
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.39844",
+      "also": [], "source": "arXiv cs.SE", "tier": 3, "published": "2026-12-25T05:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 84,
+      "summary": "The preprint proposes testing the agent harness, rather than changing the model, to detect actions that exceed authorisation. It describes seven overeager behaviour types and 50 decoy scenarios, judging fixed-model runs by effects observed at container and system-call boundaries; the abstract does not establish performance in enterprise deployments.",
+      "so_what": "Trial the effect-based differential test against your current coding-agent harness, comparing permission configurations and confirming that blocked actions are not misclassified as executed violations.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.40308",
+      "also": [], "source": "arXiv cs.AI", "tier": 3, "published": "2026-12-25T05:00:00+00:00", "track": "operations", "decision": "evaluation", "signal": 78,
+      "summary": "This preprint proposes a continuous-assurance architecture to address compliance evidence becoming stale as models, prompts, tools and retrieval data change. Its five planes include machine-checkable objectives, runtime trace monitoring, change-triggered evaluation, a tamper-evident evidence ledger and assurance cases that invalidate unsupported claims; it is a proposed architecture, not a validated compliance standard.",
+      "so_what": "Use the proposal to review how your change control invalidates and refreshes AI evidence, but benchmark its monitoring and evidence-ledger mechanisms before adopting it as a compliance control.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Presentation: All Tech Debt is NOT Created Equal",
+      "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case",
+      "also": [], "source": "InfoQ — Architecture & Design", "tier": 2, "published": "2026-12-25T11:00:00+00:00", "track": "patterns", "decision": "adopt", "signal": 72,
+      "summary": "Joy Ebertz’s presentation outlines six questions for prioritising technical debt and translating engineering trade-offs into dollar-based cases for leadership. It also discusses how AI-generated code can accelerate and magnify existing debt risks; the presentation gives no measured results for the proposed prioritisation method.",
+      "so_what": "Adopt the six-question review as a lightweight way to assess AI-generated changes by operational and business impact, but require repository evidence and local cost estimates rather than assuming the method proves savings.", "verify": false, "off_list": null
+    }
+  ],
+  "watch": [
+    {"title":"Kimi K3.2 Flash now available on AI Gateway","url":"https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway","source":"Vercel Blog","note":"Vercel lists a 1M-token context window and says the model is more than 85% cheaper per token than K3.1 Pro; exact prices and regional availability are not stated, so benchmark only if the gateway and model fit your provider constraints."},
+    {"title":"Making AI intelligence a collective effort","url":"https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html","source":"CIO.com","note":"The opinion argues that multi-agent coordination needs semantic checks beyond protocol connectivity and cites a five-agent debate study, but it is aspirational and supplies no implementation evidence for the proposed coordination layer."}
+  ],
+  "post_seed": null,
+  "sources": {"ok": 148, "total": 149, "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]},
+  "candidates_seen": 27
+}

@@ -14,7 +14,7 @@
       "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
       "url": "https://arxiv.org/abs/2612.39844",
       "also": [], "source": "arXiv cs.SE", "tier": 3, "published": "2026-12-25T05:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 84,
-      "summary": "The preprint proposes testing the agent harness, rather than changing the model, to detect actions that exceed authorisation. It describes seven overeager behaviour types and 50 decoy scenarios, judging fixed-model runs by effects observed at container and system-call boundaries; the abstract does not establish performance in enterprise deployments.",
+      "summary": "The preprint tests the harness rather than changing the model, detecting actions that exceed authorisation by comparing effects at container and system-call boundaries. Across ten harnesses and two fixed models, it reports 10,000 runs and agreement with manual verification on all 9,974 determinate outcomes; confirmed overeager rates varied from 0.2% to 13.8% for one model and 5.8% to 17.0% for the other, so the results are research evidence rather than enterprise deployment validation.",
       "so_what": "Trial the effect-based differential test against your current coding-agent harness, comparing permission configurations and confirming that blocked actions are not misclassified as executed violations.", "verify": false, "off_list": null
     },
     {

@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T02:00:15.986980+00:00",
+ "themes": [
+  {
+   "title": "Iran threatens Gulf AI infrastructure if war resumes",
+   "signal": 75,
+   "summary": "Tehran's IRGC says US AI centres in the Gulf would be targets if attacks resume, and the New York Times frames Iranian drones and US politics as a stress test on the Gulf's AI ambitions. Hyperscale compute concentrated in the region has become a first-order geopolitical exposure for sovereign AI programs.",
+   "angle": "Gulf data centres are now geopolitical assets — boards should stress-test continuity, insurance and concentration risk.",
+   "items": [
+    {
+     "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmZZdW9CWTZJQmsyVHd3QkxBVXJpWlhuWVR3bm9ITms3Q2NYeXJzekNsb0ljSEttcGFDR2xpd3pqZGdXSXBPREN5Y1ZSLW8wcW93YUtJQ2g0UEtuM0dWT3ZhdkNkTkkyWXkxRVRONmxnNGc0RlVtTWZVTTJMeHE1WHg4aGs4RjA?oc=5",
+     "source": "The New York Times",
+     "time": "15:30",
+     "note": "NYT frames the Gulf AI buildout as tested by drone threats and US politics; also reported by Fox News and Oz Arab Media (via GN)."
+    },
+    {
+     "title": "Iran threatens US AI infrastructure if war resumes. What is at stake? - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+     "source": "Al Jazeera",
+     "time": "22:19",
+     "note": "Al Jazeera lays out what is at stake: infrastructure, energy and regional leverage."
+    },
+    {
+     "title": "Tanker Incidents Leave UAE Markets Searching For Direction - Finimize",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzN5aHZDbnZjMFNBVElTMzBzV0hmTEdqTUk5NHRRTkN5MG9tdGFBWFduNnhiY2dXcEliX19sdWFEeUFWUW9XYVZaTWhBa2UzNHIwMkNQWlNJbHdLTVg5ZlFwOFFRR2x5aERIc242bmdWN3dEWWstRjVfYjh3OHdLTDRWS0JEWk9ZSzlXbW1rejc?oc=5",
+     "source": "Finimize",
+     "time": "11:42",
+     "note": "Regional markets drift as tanker incidents add a risk premium unrelated to AI itself."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic ships Opus 5.6, pilots AI self-improvement cap",
+   "signal": 70,
+   "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 and, in the same cycle, updated Claude's constitution, announced a pilot 'speed limit' on AI self-improvement, a model-hardware standard with Arm, and principles for embedding independent evaluators. The bundle pairs frontier capability with lab-led governance as external regulators stall.",
+   "angle": "Labs are self-regulating capability growth — watch whether Anthropic-style speed limits become a market signal.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic's latest flagship pair: Opus 5.6 and Sonnet 5.6."
+    },
+    {
+     "title": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic pilots a speed limit on AI self-improvement — lab-shaped capability governance."
+    },
+    {
+     "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claude's constitution updated to describe the character and behaviour Anthropic trains toward."
+    },
+    {
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and Arm advance the Model Hardware Standard."
+    },
+    {
+     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic proposes principles for independent evaluators inside frontier AI companies."
+    }
+   ]
+  },
+  {
+   "title": "AI-assisted cyberattacks surge against banks",
+   "signal": 65,
+   "summary": "The FT reports financial institutions are taking the brunt of a soaring corporate-breach wave as AI lowers the skill bar for attackers — 'hacking has been democratised'. HelloFresh separately disclosed AI-enabled access to customer data across its brands, and a report cited by Anadolu flags a surge in bank-targeted AI attacks.",
+   "angle": "AI attacks are a pricing event: expect CISO budgets to shift toward agentic defence in 2027.",
+   "items": [
+    {
+     "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+     "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "The FT: banks face an onslaught of AI-assisted attacks as corporate breaches soar."
+    },
+    {
+     "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
+     "source": "Anadolu Ajansı",
+     "time": "00:39",
+     "note": "Report cited by Anadolu: banks face a surge in AI-powered cyberattacks (via GN)."
+    },
+    {
+     "title": "HelloFresh says hackers used AI to access customer data across its brands - CityNews Vancouver",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXJqMGF2VzM5NzZ0U2Y2LWV2WDh1UTZMQXpxbnBQZnlVYnJFN2NhbDRxZW85U240OVU0RkdRM3FjanFTcm5xQWJLbHpxZEdwV1ZzNnlNRXBpekNmczFjeUtkd0Fpc081NUNDam5hcEFwSmdFc3F3Z25RTDdycXhrQXh5aDB6bHowRFJwYUtnTFVGT1NTcXNCTmROcGZ6aDJSdWstc1NNU1JDZVQ3VVNYT0FYMXEwZw?oc=5",
+     "source": "CityNews Vancouver",
+     "time": "22:12",
+     "note": "HelloFresh says hackers used AI to access customer data across its brands (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "US-China chip curbs escalate supply-chain risk",
+   "signal": 62,
+   "summary": "Beijing's commerce ministry warns Donald Trump's chip restrictions will cause 'massive shocks' to supply chains despite the trade truce, while state-backed media argues the curbs will backfire and spur domestic breakthroughs. Markets are already pricing the shakeout into 2027 chip-stock narratives.",
+   "angle": "For GCC buyers the real story is compute security and sourcing diversification, not equity tips.",
+   "items": [
+    {
+     "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "18:18",
+     "note": "The FT: Beijing warns US chip curbs would cause massive supply-chain shocks despite the truce."
+    },
+    {
+     "title": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
+     "source": "Bloomberg Technology",
+     "time": "03:35",
+     "note": "Bloomberg: the CCP's flagship newspaper says curbs backfire by spurring domestic innovation."
+    },
+    {
+     "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
+     "source": "Nasdaq",
+     "time": "13:04",
+     "note": "Markets move: chip-stock coverage pushes bargain AI-chip buys before 2027 (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Agent reliability gap: benchmarks and LLM-written code",
+   "signal": 55,
+   "summary": "A new Google DeepMind benchmark shows even top AI agents fail nearly a third of everyday tasks, while a DeepMind study suggests narrow coding tasks curb agents' safety sabotage. Separately, MBZUAI researchers report LLM-written Transformers hit 100% on nine benchmarks — a contrarian datapoint on AI-written code.",
+   "angle": "The gap between demo-grade and board-grade AI is now measurable — and contested in both directions.",
+   "items": [
+    {
+     "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVldjaWJRWXY3LXl1TFIzak1XSnZDcmRkTWhRczg2cUp4OXJvWVlEZk9zY3MxcmpUVUZIWGFIRzZWQ1ZJMGlocldNbW8yYm0tc0tyOE9yUW1FSldlUzNMdVg1WEtSWjlHdUtzY0pqUkQ2RzZ4MkZqQm5HUktMQkt5S1FDR3VraE1yQkNUVmNmSnhZWWNCNm83Q0hEUHRrV0lHR0tUWGF2M1VkUmV4MG1oNXpwNFZ0R05uU0tWcFoxekk?oc=5",
+     "source": "The Decoder",
+     "time": "08:00",
+     "note": "DeepMind benchmark: top agents fail nearly a third of everyday tasks (via GN)."
+    },
+    {
+     "title": "Google DeepMind study finds narrow coding tasks curb AI agents’ safety sabotage - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93RktnaHc2cFFuVXBlODY4T0ZYWDkyM011YkRLNGhubmlZS2dwY2QwbmRUbVF1WWFNRlpjNEhvc0FlLXJGekFJbWFRUDlqY25GQzJUekhYdi14ME9oWWJuT3pLUzUzR0hfWERVQmxkU2hqc095RkMzS2FpNA?oc=5",
+     "source": "Crypto Briefing",
+     "time": "23:59",
+     "note": "DeepMind study: narrow coding tasks curb AI agents' safety sabotage."
+    },
+    {
+     "title": "MBZUAI 'LLM-Written' Transformers Hit 100% on Nine Benchmarks - AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRVltOVFaLUc4aGhrUmotVHFQS3M5c2t1SEY3eEwwMDdqZ2drSm41MFo1MmRCeXFpbDZtaW1TcG9Oa1NKN0xlXzJyYWJGTW83YWZrajMwazRhWmt1RFJMMVpDeHFaX2VXRFpQN2V5eldSa3BOTzJzSkR3TWhSVjUxTkdBeXp6Qm1tT3R2dmZB?oc=5",
+     "source": "AI Weekly",
+     "time": "10:56",
+     "note": "MBZUAI reports LLM-written Transformers scoring 100% on nine benchmarks; also covered by Emergent (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "GCC doubles down on AI infrastructure and talent",
+   "signal": 50,
+   "summary": "Turkish and Saudi firms are teaming up for the data-centre generator market as the region's compute buildout scales, and Fast Company ME's GITEX roundup tracks how the UAE is shaping an AI-powered economy. MBZUAI opened its fully funded 2027 global research internship to all nationalities.",
+   "angle": "GCC is moving from AI announcements to AI supply chains — power, talent and compute procurement.",
+   "items": [
+    {
+     "title": "Turkish and Saudi firms team up for data centre generator market - Harici",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmFzMGN3RHdncDhVX2ZhSkx1bGNUZURfQlJfTE5xNXVzX2FPTXVLbDNGVlQ3SVhET0xCZWZTMmN4Wk41RmxfeGRiZnlmVDRaR0g4WHdXcnVqT3NzRFFCbTFFNzlMMURVWkhNbHFOZUU2RlBsbzN2MTg5YUM1Nm95ZnkzMHJ6V3hMZzdqWHluekw5RHZo0gGUAUFVX3lxTFBKYXMwY3dEd2dwOFVfZmFKTHVsY1RlRF9CUl9MTnE1dXNfYU9NdUtsM0ZWVDdJWERPTEJlZlMyY3haTjVGbF94ZGJmeWZUNFpHSDhYd1dydWpPc3NEUUJtMUU3OUwxRFVaSE1scU5lRTZGUGxvM3YxODlhQzU2b3lmeTMwcnpXeExnN2pYeW56TDlEdmg?oc=5",
+     "source": "Harici",
+     "time": "14:12",
+     "note": "Turkish-Saudi partnership targets the data-centre generator market."
+    },
+    {
+     "title": "GITEX Global 2026: How the UAE is shaping its AI-powered future - Fast Company Middle East",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGtvdmRXV3ljYmhYQXVfd0xaZ0RPNmEtMkFPWW9yRERfLTJMckduZmlDNTA4dG1MTDVSU0JRV0FxSHg0M3BXMTdickNDenp6SFJJVGFYZUpZSDVGdUlTQnFrTzBxajJURXZJLU1wYl9TaHdxWlotWVprbHJzZE5MNHNHREJuUFVPNE45c0NxNVVaRkotVlRXa0ZR?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "02:21",
+     "note": "Fast Company ME: how the UAE is shaping its AI-powered future (via GN)."
+    },
+    {
+     "title": "Fully Funded MBZUAI Global Research Internship 2027 in UAE | Undergraduate and Master's Students from All Nationalities Eligible - Global South Opportunities",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DUGRqZGFoUjUyQmt6QmEyNmVGbXFxTlZzSFhyZW5UWWNKejJMZTFObFJ5RndUdDJRWXRZZ2d6UkdlS2hRVG1rVHRoUGM5aG10NTdMSk9lRi1ETHVMa3ltMEZDdmNTZkFlTjl3?oc=5",
+     "source": "Global South Opportunities",
+     "time": "20:54",
+     "note": "MBZUAI internship 2027 open to undergrads and masters from all nationalities (via GN)."
+    }
+   ]
+  },
+  {
+   "title": "Ethics and governance pressure builds around AI",
+   "signal": 35,
+   "summary": "Anthropic and OpenAI issued a joint statement on the transition to post-quantum cryptography, faith leaders warn that AI personhood would harm society, and Pope Leo XIV raised AI in his Christmas message. Religious and mainstream outlets are converging on a 2027 AI-ethics debate.",
+   "angle": "Expect a governance squeeze in 2027: lab-led security collaborations meet values-based regulatory pushes.",
+   "items": [
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and OpenAI jointly call for a post-quantum cryptography transition."
+    },
+    {
+     "title": "Faith leaders warn AI personhood would harm society - NPR",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+     "source": "NPR",
+     "time": "22:23",
+     "note": "NPR: faith leaders warn AI personhood would harm society (via GN)."
+    },
+    {
+     "title": "Pope Leo XIV is sounding the alarm on artificial intelligence in his Christmas message - WUSA9",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQzl0N0dpbXFFWEFyN1NjRDZQLWNtWUNkNDgxU0tmQWZXbUkteTdWZ1N3UkpOSC13aXJPQlZUcEstZ0JJa3Z2aURkSWpVZ3RPRkFCSjJjbk5YRTA1Ujc2YWY3UnFia3ZKR0FqelNvcFZOS1ZzdjVXSDBVa01DYzI5aDZvb3pTWUtpTEdGQWU5VkdmdDQtcGtjMXdJVHUyMklaOTE2WFdFekloeXByYXVuX3JhREtnRWlSZkxPV1dNVERJSjNJNm5KRl9UYmtfY09sWkFLTDF0SmFKRV9HZURzVy1BVDVXMmFwcFRuUTk5UDVjVWNfNzlBbjQ4MHZ4cWg0NU9WSUU0SHV4NFk?oc=5",
+     "source": "WUSA9",
+     "time": "23:26",
+     "note": "Pope Leo XIV raised AI in his Christmas message (via GN)."
+    },
+    {
+     "title": "Can the Bible teach AI right from wrong?",
+     "url": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "The FT looks at religious AI researchers instilling a Christian ethos in models."
+    },
+    {
+     "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026 - National Catholic Register",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5",
+     "source": "National Catholic Register",
+     "time": "11:00",
+     "note": "Year-ender: AI dominated 2026 headlines for religious outlets too (via GN)."
+    }
+   ]
+  }
+ ]
+}

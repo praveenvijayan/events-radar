@@ -43,7 +43,7 @@
       "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance",
       "also": [], "source": "The National (UAE)", "tier": 2,
-      "published": "2026-12-26T04:22:37+00:00", "track": "regulation", "decision": "operations", "signal": 70,
+      "published": "2026-12-26T04:22:37+00:00", "track": "regulation", "decision": "regulation", "signal": 70,
       "summary": "The report describes UAE public-sector programme participants working on AI for nuclear safety oversight, constrained onboard detection and operational decision support, with participants stressing governance, cybersecurity and human control for critical decisions. It reports a programme cohort of 32 public-sector workers, but sets out no binding new rule or independently measured deployment outcome.",
       "so_what": "Use the cases to make deterministic boundaries, human authority and resource limits concrete in UAE critical-sector design reviews, while distinguishing participant views from formal supervisory requirements.",
       "verify": true, "off_list": null

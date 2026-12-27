@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T02:00:16.003319+00:00",
+ "themes": [
+  {
+   "title": "Compute diplomacy: G42, Trump ties, Gulf chip access",
+   "signal": 92,
+   "summary": "Reports tie eased Nvidia chip access for Abu Dhabi's G42 to a $500 million Trump-linked crypto deal that stayed secret for 380 days, with the UAE royal family later divesting its full 49% stake days before a subpoena deadline and one UAE official backing out. For Gulf AI champions, compute access now looks like a function of political relationships, not just price.",
+   "angle": "Compute access is a political asset, not a market good.",
+   "items": [
+    {
+     "title": "How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YYjBYQUdfWHQ3MnNLelhZN0ZhR0EwZzJrN21WVEs5NV9GQ0FOelNhRUZUc1djVnh3aU1ZdEdoTXRRYVBxUkl3M1JmN29xbWhkREtSV1J6Y3JuN1VlUm1hZWFETFo0TTYybjJ1czVNUGplZlZ5?oc=5",
+     "source": "fish4news.co.uk",
+     "time": "21:09",
+     "note": "G42's Nvidia chip access eased after the $500M UAE crypto deal, per fish4news."
+    },
+    {
+     "title": "Twelve Days Before Subpoena Deadline, UAE Royal Family Divests Entire 49% Stake in Trump Family Crypto Company",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GYXNMYmdkLTNzUm5RbDJmV096aF9WUHpVUENoU2dwTlM4OXVDOUtWalRIcWE0NEdDLWx1aFgyeHhtSFBPWlB1X0Q0VFVxOWlEZXBneWlCWXI1S2hDWm5Xd0Y5eWpOd2NvanlMcGxuRWdYSll2R0E?oc=5",
+     "source": "BigGo Finance",
+     "time": "05:05",
+     "note": "UAE royal family sold its entire 49% stake 12 days before a subpoena deadline, per BigGo Finance."
+    },
+    {
+     "title": "UAE official backs out of Trump-linked crypto firm investment",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wd19BdjJVa1ZqdVVXS0tmaEhuaXM1U0JWZkUxelYtUTdEMjVNQmVyMzdoRlN1TEZ0c3R3VFh2dnhfSnY2cTR0RjdUdjZGSjNqLXNLU1RoLVkyQTdkTHFr?oc=5",
+     "source": "The Jerusalem Post",
+     "time": "08:13",
+     "note": "A UAE official pulled out of the Trump-linked crypto firm investment, per Jerusalem Post."
+    },
+    {
+     "title": "Trump Family’s $500 Million UAE Crypto Deal Stayed Secret for 380 Days",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5dHdRSDEyOV8ydTdzN1MzSW1nNEVsZWYydy1IWk5zMUVfTVhRWjRwTkN0TnlCWFZ1YnRiaUlyOGpHaVhPeWRXY0w4ZXVGd0k2VkVvMDZtVTU5QUt1Rk5jSDhqbVQ4eXVPQm45NmdUdkI3MVRGX3JRUE4yUQ?oc=5",
+     "source": "fish4news.co.uk",
+     "time": "09:33",
+     "note": "The $500M UAE crypto deal was kept secret for 380 days, per fish4news."
+    }
+   ]
+  },
+  {
+   "title": "Gulf data centers become a geopolitical target",
+   "signal": 86,
+   "summary": "Regional outlets report Iranian warnings that US AI infrastructure, including data centers across the Gulf, could be hit if Washington resumes military action, while Saudi Arabia claims the No. 2 global spot in data-center market attractiveness. McKinsey notes battery storage is changing AI data-center economics. Physical and geopolitical risk is now a board agenda item for Gulf compute.",
+   "angle": "AI infrastructure now carries defense-grade risk.",
+   "items": [
+    {
+     "title": "Iran Threatens US AI Data Centers Across Gulf Region",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJTFQ1YzIyczN5WEpjSHNlX1U4YklMVXg3ajVGdDZjc3ZicnJUdE1uSWpyWkhiTTJ3OXBjdE5IRG8zX0xzQjBPd3V4bXI1RHpYdXY3YjdYbElHdWkxbzA3ZXJR?oc=5",
+     "source": "Peradaban.id",
+     "time": "13:44",
+     "note": "Iran threat singled out US AI data centers across the Gulf, per Peradaban; corroborated by Oz Arab Media and other roundups."
+    },
+    {
+     "title": "Saudi Arabia Ranks Second Globally in Data Center Market Attractiveness",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xeVBKMnR5UFZHRTdIYnU4aW84ZDFBM2NTRUNwMlQtVUZBTTdmdkdwZzJPOUhQYVctTF9WVzdJNmEzemcxZlRfRV9R?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "time": "01:48",
+     "note": "Saudi Arabia ranks second globally in data-center market attractiveness, per SPA."
+    },
+    {
+     "title": "Beyond backup: The new economics of battery storage at AI data centers",
+     "url": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "McKinsey: battery storage is shifting from backup to core AI data-center economics."
+    }
+   ]
+  },
+  {
+   "title": "Frontier capex: Meta's $135-145B and the compute buildout",
+   "signal": 72,
+   "summary": "Meta's planned AI capital spending of $135-145 billion is set to outrun its own cash flow, China is accelerating data rules that back AI training, and Mexico is building a chip-sector play on the AI boom. The frontier buildout is becoming a balance-sheet contest across three continents.",
+   "angle": "Token prices will be set by whoever can fund the capex cycle.",
+   "items": [
+    {
+     "title": "Meta AI Capex Hits $135B to $145B, Outrunning Cash Flow [2026]",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZYnctQXE1Y1ZWS01oV1h0aUh6NjZRZVIzaEkzZFZwSlJEb3FNVTg4QlctbDhfSzc2OG1KUlc3dDBqS1BCN3NWRktvLXZVem5rZkltOGd4RjVVTjhGcW9DZ0VwTTAzZWFSTWgwc0hHX3EteWpncHFxMDZVMA?oc=5",
+     "source": "shattered.io",
+     "time": "05:18",
+     "note": "Meta's 2026 AI capex range of $135B-145B exceeds projected cash flow, per shattered.io."
+    },
+    {
+     "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+     "source": "Bloomberg Technology",
+     "time": "07:58",
+     "note": "China to speed up rules supporting legally obtained data for AI training, per Bloomberg/CCTV."
+    },
+    {
+     "title": "Mexico’s drive to build a chip sector on back of AI boom",
+     "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:00",
+     "note": "FT: US infrastructure spending fuels Mexican tech exports and chip ambitions."
+    }
+   ]
+  },
+  {
+   "title": "UAE AI regulation tightens: DIFC and fraud fines",
+   "signal": 66,
+   "summary": "Dubai's DIFC enacted updated data-protection rules that apply to AI systems, and the UAE warned AI-enabled fraud carries fines up to Dhs 1 million plus jail time. Telecom regulation also shifted. Compliance load for regional AI adopters is rising quickly.",
+   "angle": "AI compliance is becoming a line item in GCC P&Ls.",
+   "items": [
+    {
+     "title": "DIFC enacts updated data protection rules for AI systems",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2NOSGZpNnZ0MkRJaFN3OGxlS2Zqc1lOR2N1ZTF4OW4zc2JCeWQ1cF9IWUFqbTFTbXBpc0pEbU9xLVAtTXRiRDlIZDJYc2JyRGlzWXBwLXZIWlREc3JESFBVd0Y3NElhTzdTMW5Sa2xUWndwUnpoSUxtVWNzVVNaLXluSDliSUNPUDk5WGUtc20wRzdzYmc?oc=5",
+     "source": "The Fintech Times",
+     "time": "13:02",
+     "note": "DIFC updated data-protection rules for AI systems; also covered by CairoScene."
+    },
+    {
+     "title": "UAE warns AI-enabled fraud can lead to Dhs 1 million fine and jail",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdTJaRlhHYWYtcUw4NW13akowaHdnam5ZalU1ZW9Oc3BQalRKUXJuWkVpWC1HREs2VkdjSEVsQUdmZ3VxMWlvQWZ5VlZHanFrUjdzNGZoUk9pY0hqZ1RzNWhORGxMSmlDU29xd1dZVGRwUHdibmNSUWFKblNHM0RXNElkU282dkRnZkN5bllJbUJOYmc2UHpoR1psbWxaTHdkdmJBUXN2aldfMDQ?oc=5",
+     "source": "Gulf Today",
+     "time": "18:32",
+     "note": "UAE: AI-enabled fraud can draw up to a Dhs 1 million fine and jail, per Gulf Today."
+    },
+    {
+     "title": "UAE telecommunications sector sees regulatory, investment shifts | Gulf Today - newspaper",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVpnRTk4NnRBR1RPb0ZVT2Ixd0o2MGdlU01MTlVKdDVhLWdndGdpd3g2M1BIa3ppeC12MFlCVEJkLXVRS1VBYWNLZjR1eDQ4TnBtMnA2X2xSMEV2THV1UnJsbElFVlFfTjdBeGxpbU9TLWlfazMtaTVFYXZCVVh6eVFFUHZCaVZLLXRyZDlSOU90Y2lORjNLVUp1bS04NFBqTGhpWm1HdWFKbmJVaXdzZUJlMk9LZFU?oc=5",
+     "source": "Magzter",
+     "time": "04:16",
+     "note": "UAE telecom sector sees regulatory and investment shifts, per Gulf Today via Magzter."
+    }
+   ]
+  },
+  {
+   "title": "Gulf AI ambition: deals, quantum, adoption",
+   "signal": 58,
+   "summary": "Abu Dhabi's Open Innovation AI is seeking roughly a $3 billion valuation in a stake sale, Pasqal is chasing multibillion-dollar quantum markets in Saudi Arabia, an Abu Dhabi AI firm is expanding into North American sports, and Saudi search data shows Gemini, Claude and ChatGPT all gaining user interest.",
+   "angle": "Gulf AI is moving from import to investor.",
+   "items": [
+    {
+     "title": "Abu Dhabi’s Open Innovation AI seeks $3 billion valuation in stake sale",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0UtWGN1V3ZVa0ROSGZ4RksyNUx5OWxxUFl2a2RabkN3ZW5GNGFoMGRYcUItbndoTDUwTG1oSUZaRGNVZXJtN2gxOFpXTjN5OHVpdmNuQ1RUYWwySHhGanVMenVrTnFaTjlzSkxjcDEtSGZoRTFORVoxTnkxYVZkNkdHcXh5X0JmSGJZUmF3?oc=5",
+     "source": "FWDstart",
+     "time": "01:06",
+     "note": "Abu Dhabi's Open Innovation AI seeks ~$3B valuation in a stake sale, per FWDstart."
+    },
+    {
+     "title": "Pasqal targets multibillion-dollar quantum computing markets in Saudi Arabia and the region",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1mby0zcW9rY2U2ZjFZVHk0T01KVERqQjhhRXljU3lpdC1WMzVXWUM5WHBUOHQwRy01U0NwVU5mNA?oc=5",
+     "source": "jawlah.co",
+     "time": "17:13",
+     "note": "Pasqal targets multibillion-dollar quantum markets in Saudi Arabia and the region, per jawlah."
+    },
+    {
+     "title": "Abu Dhabi AI firm to expand into North American sports market",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXBrMEhqNFgxZFctRk1Xd2ptdVRSWWd1RGVnR1FmaEo3Nk43Z3dkdnVPX1g1UUJMOHNKZWtYd3B5aWRMbm0tUmU1TDZwbEo5Z2FOSUpLcUQ1dkVlREtOaUMzelNfZFZPZmtuQkhCelI0OVZnX0MzZ0dZazBISFlvdGFOVk5QZC1mNEVQMk5Dcm1xS2J5d3NBZUk3MEx0Z2wy?oc=5",
+     "source": "Arab News PK",
+     "time": "19:52",
+     "note": "An Abu Dhabi AI firm plans expansion into the North American sports market, per Arab News PK."
+    },
+    {
+     "title": "Saudi AI in 2026: How Gemini, Claude, and ChatGPT topped user interest",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWJzeEFBUWpnaF9IOWVtamFCVXNPR08xdGJTaENMWmRtRmRzZ3VjdkVDQlF3UGJ3ZHkxVDVySWV1aFJtdHBNc2RUQmxwS25IQ180dUE4UFBKb3U5YUdWTkVCTk5BeVNwU2JTWVhOOVlIN3dCeXZsbkFuamxhN0o4U1ZGV2tkTFlIdldCMzBucS1sUjhjblJ5MHI2ZXQxaFNoUFl1Mmd0ZkFYU1FSUmp2OEJ3?oc=5",
+     "source": "وكالة سوا الإخبارية",
+     "time": "18:01",
+     "note": "Saudi user interest in Gemini, Claude and ChatGPT grew through 2026, per Sawa."
+    }
+   ]
+  },
+  {
+   "title": "The AI adoption reality check",
+   "signal": 54,
+   "summary": "Eduardo Porter asks in The Guardian why nobody is using AI if it is so good, Axios reports workers now fear being blamed for agent mistakes, Congress says it cannot keep up with the AI bill avalanche, and Berkshire Hathaway's portfolio holds just one big AI bet. The narrative is shifting from capability to actual business adoption.",
+   "angle": "The next AI story is adoption, not capability.",
+   "items": [
+    {
+     "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+     "source": "The Guardian",
+     "time": "19:58",
+     "note": "Guardian essay questions why AI adoption lags the hype."
+    },
+    {
+     "title": "Workers don't want to be AI's fall guy",
+     "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+     "source": "Axios AI+",
+     "time": "15:30",
+     "note": "Axios: white-collar workers worry about who takes the blame when agents err."
+    },
+    {
+     "title": "Congress \"literally can't keep up\" with all the AI bills",
+     "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+     "source": "Axios AI+",
+     "time": "16:00",
+     "note": "Axios: Congress says it cannot keep pace with the volume of AI bills."
+    },
+    {
+     "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVXpZZEZDNlA0ZDJnMF9neFU5c1FZOVJOMWhyZ3lvUUUwWU5VaHJRWHNKOTFlejBKVm91MW1nSXkyMVoyVkRkanNWLUZQSnJpNzVxLUl0NTlGZ1ZZRkFQb3kyRnBwZ0dxMDlIMjM5LVBoQjBKTHhwWU8zcnRpVWVzUExYejNfdmxfbUU2Ni02RFNtWFMxQ3ViTW1QU0o3VmdQNURSTW9TYVhfX0ZETkRtYzRaS2pZWnZvQVpuQVd0U1VNRVVJ?oc=5",
+     "source": "The Motley Fool",
+     "time": "19:15",
+     "note": "Motley Fool: only one of Berkshire's 35 stocks is a big AI bet."
+    }
+   ]
+  },
+  {
+   "title": "Agentic AI meets the enterprise data layer",
+   "signal": 44,
+   "summary": "McKinsey argues AI agents both depend on master data management and can run it, and that agentic modernization can break the tech-debt spiral, while a batch-processing AI gateway points to industrializing inference plumbing. The boring middle of agentic AI is where enterprise value sits.",
+   "angle": "Agent initiatives fail on data hygiene, not model IQ.",
+   "items": [
+    {
+     "title": "Agents need master data management, and it needs them",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "McKinsey: agents need master data, and master data needs agents."
+    },
+    {
+     "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
+     "source": "McKinsey Digital / QuantumBlack",
+     "time": "",
+     "note": "McKinsey: agentic modernization can break the tech-debt spiral enabling AI at scale."
+    },
+    {
+     "title": "Batch Processing AI Gateway",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95UHdwZXZtU0hNc0JNTkhLLUdnWWdJY1pVelJMcUJ4S2M4cGFOMXBScVFSYVQyRWQ5ejhjbVRQSk1Rbk5zcnVGVHQtcGEyeFFiR3FTeTJtQWpwMU1ERUEzS3laNG4yWGJFd0VmMkF3?oc=5",
+     "source": "App Developer Magazine",
+     "time": "02:00",
+     "note": "App Developer Magazine: batch-processing AI gateway patterns are emerging."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T02:00:15.068577+00:00",
+ "themes": [
+  {
+   "title": "Frontier labs draw the line on AI-assisted cryptanalysis",
+   "signal": 92,
+   "summary": "Google DeepMind added dedicated safeguards limiting Gemini's help with cryptographic attacks, and Anthropic and OpenAI jointly published statements on post-quantum cryptography. The message to enterprises: crypto-agility is a near-term agenda, not a distant hypothetical.",
+   "angle": "Boards should start post-quantum migration planning this year, not 'someday'.",
+   "items": [
+    {
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5",
+     "source": "Google DeepMind",
+     "time": "14:53",
+     "note": "Official lab post announcing Gemini guardrails against cryptanalysis use."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Two frontier labs coordinating on cryptography risk signals."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Industry push to accelerate post-quantum migration."
+    },
+    {
+     "title": "Google Bars Gemini From Helping Break Encryption",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+     "source": "The Information",
+     "time": "20:40",
+     "note": "Business press take on the same policy change."
+    },
+    {
+     "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUpnTGh3M19uT2pEV3hqaWNjNjdEN0NhaXh1ekZCa0EzNndnWGRPV1JiWGhuZnMyYmhXUlA2NExvbFJtN0hlalpwV1Zjd0xZOWF3aERWWG5DaU50ZzdsN1MxcDd3bUhiMU1pNFk2RVdVVWRkTU5US2FCenFpXzI3TVZMbGZtUkMtaTUwMUF6cGtwM2plWFE?oc=5",
+     "source": "Unite.AI",
+     "time": "15:08",
+     "note": "Aggregator coverage of the Gemini safeguard rollout."
+    },
+    {
+     "title": "Google DeepMind adds safeguards to stop Gemini from being used to break cryptography",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUQ5ZG1PdEdmbmtwVE5Qb0k1czEycWlfVHlISzRhcVVzbXlpcTVqM1hEWFdrdTM5ZzNMbnRFN1NPWkZicWhXZXdQQnplLUR3N1RmeDJBWmQzeGt4UFlLZ3g5b1dzNlBqSnJaNWZRcTRpZXZVOHl2cE94MkdvSFJLNA?oc=5",
+     "source": "Crypto Briefing",
+     "time": "14:53",
+     "note": "Crypto-ecosystem coverage framing the security stakes."
+    },
+    {
+     "title": "Google adds cryptanalysis safeguards to Gemini",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0lWRVFRRXFYUDBqTXhhSVRWaXpEanJKQUdDYkN6Q0JRTXVkYlMydXNJNWJ6bFZOWkwtNDFnZ1NkblR1WXNzMGxRa29STVJGdE5nVmhkTmdXVFZrLVNtQjNpal9iUERGaWNxSkRsUjZISi1kbFlWbVZqeHFtRlYzdTRVbG1DZ0c4YjlyV0cxU3Q?oc=5",
+     "source": "TestingCatalog AI News",
+     "time": "17:21",
+     "note": "Product-level view of the Gemini change."
+    },
+    {
+     "title": "Google DeepMind Adds Cryptanalysis Guardrails to Gemini, Bans Encryption-Weakening Use",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yZktuak9jUkhaazRzQnRaNzl0R1RTeHBxb01DWGVrc1B4LWdINldwQXc4bXN3MjE1T3VBNlI4NVpQY01QV0Z4bGFjU3JtbEtFTFphbFBEQ3BCZGd1ZDRHbTJ0UnZFX0tndG85cDNrenRrWUM3cWc?oc=5",
+     "source": "BigGo Finance",
+     "time": "18:05",
+     "note": "Finance-angled summary of the guardrail announcement."
+    }
+   ]
+  },
+  {
+   "title": "Saudi AI-First policy and GCC AI compliance clock starts",
+   "signal": 88,
+   "summary": "Saudi Arabia's SDAIA issued an AI-First policy requiring public entities to weigh AI against alternatives and prove value before adopting, and Dubai's DIFC set a 2028 certification deadline for AI systems that assess people. The Gulf is shifting from hype to evidence-based procurement and enforceable compliance.",
+   "angle": "Prove value before you buy is now official Saudi procurement doctrine.",
+   "items": [
+    {
+     "title": "SDAIA Issues AI-First Policy to Promote Adoption Across Public Entities and Improve Operational Efficiency",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xdUY2VVpGRHAzLThxTThHaWU1QmtyWVJDTk5kTmpvbmJfTXBMTnNZVTNMRVdHcFhBa1Y4MERhRUJYQlpNMHJjcXdR?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "time": "15:22",
+     "note": "Official Saudi Press Agency release on the AI-First policy."
+    },
+    {
+     "title": "Saudi AI-First policy for public bodies issued",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LalAwMnEyWVV6WkJjYjBRSVVQSjdWUGRKcVRLSWN2UzFSancyeG1EMUhWc3Q3WjRhTUJiNVdwSVNwd0NuYWJSeWdpWG90Ri1nbl9XVGVJVWV1Q1RjSi1kS0tnSFB2enlpWUwzR1RIV0NjU0ZaVWZsY0Noaw?oc=5",
+     "source": "CASRAI",
+     "time": "00:34",
+     "note": "Policy-standards outlet summarising the SDAIA directive."
+    },
+    {
+     "title": "Saudi Arabia asks public bodies to weigh AI against alternatives before adoption",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnhJZ0pQazF3OEMyMm5IT24xT3hSUWUyTmpjcFVwa2szR28tejlZajRvdUtsVFc5MnljeDc5aWZNT0E5a2ljNjRqUklZcU50VXNYLXVIdHpja21TM1Q5cXFtek9rcGZFQUM5cHRpYW9QaUpiTXA3bVU2Z2F0MlZ6bmxjejBuTGE5R2IxVHFTdmNFWVJxYldBbi1SZ3hNbVZfODNfRHk3Nmd4OTZ3WUZTLWpZZHk?oc=5",
+     "source": "Superpower Daily",
+     "time": "17:40",
+     "note": "Newsletter framing: alternatives-first logic in the policy."
+    },
+    {
+     "title": "Saudi Arabia's AI-first policy favours AI when it can prove its value",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzJZcW9CdHpEcmlpWEl1S19DSGt1R0NtRDREeEVpdXUzU084QTl5NTFlbWFrRnhOS2pKb1VxVkFPenNQS2V3MTFfREtnVEd3LTcyN1dQR1lXc1FVOGIzaUxUVzhNOFA0ZjlpNk9hT0hEaldCQ05QenVYb0dTWkFPTWtKaHN5NWtpRTFBbFdfbGMxUmc?oc=5",
+     "source": "houseofsaud.com",
+     "time": "17:11",
+     "note": "Commentary reading the policy as a value test."
+    },
+    {
+     "title": "DIFC Sets 2028 Certification Deadline for AI Systems",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTRISXV4TnFPTVNSTFdkWGZXdXZKWEMxVmNfTnU1U0JPUklUbk1fbEFKODJib1hzUWlaVEJEQzJHQ3EzNTZ4dHR1Ulc0UUJZSDJNSzR5bjFPZEFUS2VGVjNscGFtQ3Rjek5ydDFmUW8xUF9pRTEzWHpUQlZpc1ppNA?oc=5",
+     "source": "ESG News",
+     "time": "23:50",
+     "note": "DIFC deadline applies to AI systems that assess people."
+    },
+    {
+     "title": "DIFC Sets 2028 Certification Deadline for AI Systems That Assess People",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFsMzJjSHBKT2RxWHM2N0piODFpcDdLaTlNLUYxV2VDNDNPdWdPRzBTakx6eG5vWGdzSndFVHFzVHpHRVFJSkZsWUtOZkIydGFIZS10U2RnUXF0RU1xSFUycUxPOWhDd3FENE0wck1nVTdzM0JFVC05Y2x1Ml8zcUM1TVFOazZ2ay1aOVFkMDNpRHBteFY3anBSYUw3SjQ?oc=5",
+     "source": "Arageek",
+     "time": "10:47",
+     "note": "Arabic-language outlet on the same DIFC rule."
+    },
+    {
+     "title": "Dubai Chamber Partners With Datadog to Support Tech Startups",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcnB0QXVVN2hKM3NVRG15RHZUTXl4VEhPOFhTWkt1RXFPZVM4YjhBeUJUNm5WbjVEM1dGSVR4RFJaT0lWakZzTnlqVWs4OXZTX0NKa3RoNHQtRDBLTklmRm1iVXVIaGE1TGUtS1UzNXh5Rm9PdWFNelpwbE5JT0VkM0VFdk9FOVRlT2xLTEdyRGdqcHVOcTU0?oc=5",
+     "source": "CairoScene",
+     "time": "07:02",
+     "note": "Dubai startup enablement: observability vendor partnership."
+    },
+    {
+     "title": "UAE renames TDRA as National Telecommunications Authority",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWhfRktOdThOUTZxck5NWWxycTllbnNKeUMxcXJ3Z0g2TVN5NnNfVFFfOVhQNExnUlNEakJ2T1BBeHVMTEE4NWUzaGs2eVdfMVJjU2lyTzFjSmx2bDdFVGR2ejBfUTR2cXpZMWo0aENQNzdkT205NDFybFY2SUNHVFVjQi1KbThTN3kyUVlqd2owMTRH?oc=5",
+     "source": "SatellitePro ME",
+     "time": "12:35",
+     "note": "Telecom regulator rebrand signals broader mandate."
+    }
+   ]
+  },
+  {
+   "title": "Agentic AI: proactive agents and 39-minute self-built models",
+   "signal": 86,
+   "summary": "Axios reports the prompt-initiated era ending as AI starts conversations unprompted, while 36Kr says Claude built a small full-score model in 39 minutes without training — echoing earlier reports of 200-agent runs building models. Agents are moving from copilots to autonomous builders and operators.",
+   "angle": "The enterprise operating model shifts when agents build and run things, not just chat.",
+   "items": [
+    {
+     "title": "AI is done waiting for your prompts, heralding a new era",
+     "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+     "source": "Axios AI+",
+     "time": "13:55",
+     "note": "Axios: AI increasingly initiates work instead of waiting to be asked."
+    },
+    {
+     "title": "Claude Built a Small Full-Score Model in Just 39 Minutes Without Training: Outperforms Its Own Base Version and GPT-6.2",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0cjU1cTBjMjFLemhvV0ZJaF91dWxWQjF3VEszTk9WMzJHRWxRYXB5Tm5iOHFwcXFiMmVqb0tKWVFUYVhaVEhOWXFsWU4tcmtBUTVn?oc=5",
+     "source": "36Kr",
+     "time": "00:41",
+     "note": "36Kr: an agentic run built a small model, no training, in under an hour."
+    },
+    {
+     "title": "8 hours ago 😺 Your first job might be managing AI Sam Altman wants limits on AI, and a Dutch court bans Meta's smart glasses.",
+     "url": "https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Workforce angle: humans shifting to managing AI."
+    },
+    {
+     "title": "Dec 23, 2026 😺 200 AI agents built a model without training it PLUS: Jensen Huang's first interview back and a prompt to help you unplug for Christmas.",
+     "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Corroborates agent-built-model storyline from earlier in the week."
+    },
+    {
+     "title": "Project Deal: our Claude-run marketplace experiment",
+     "url": "https://www.anthropic.com/features/project-deal",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic running a Claude-operated marketplace as an autonomy demo."
+    },
+    {
+     "title": "The first AI-planned drive on Mars",
+     "url": "https://www.anthropic.com/features/claude-on-mars",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Claude planning a Mars rover drive: autonomy in physical operations."
+    }
+   ]
+  },
+  {
+   "title": "AI-fueled cyberattacks hit Asian finance and European labs",
+   "signal": 85,
+   "summary": "An AI-powered hack hit more than 50 Chinese payment firms per Caixin, while the holiday wave spread to Maybank Singapore, a South Korean university and others across Asia; France's Mistral AI also disclosed a November sandbox breach. AI is simultaneously the attacker's tool and the target.",
+   "angle": "The AI attack surface just got a holiday stress-test execs should read as a warning.",
+   "items": [
+    {
+     "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+     "source": "Reuters",
+     "time": "00:35",
+     "note": "Caixin-sourced report of AI-powered attacks on payment firms."
+    },
+    {
+     "title": "Asia Nations Face New Cyber Attacks as Hackers Expand Targets",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin",
+     "source": "Bloomberg Technology",
+     "time": "02:53",
+     "note": "Bloomberg: Christmas-eve attack wave across Chinese and Japanese systems."
+    },
+    {
+     "title": "Maybank Singapore Cyberattack Triggers Unauthorized Transfers",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
+     "source": "Bloomberg Technology",
+     "time": "23:54",
+     "note": "Banking platform breach with unauthorized customer transfers."
+    },
+    {
+     "title": "South Korea's Yonsei University Says Hack Exposed Bank Details",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+     "source": "Bloomberg Technology",
+     "time": "03:32",
+     "note": "Education-sector breach exposing national ID and bank numbers."
+    },
+    {
+     "title": "France's Mistral AI Says It Was Hit by Cyberattack in November",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+     "source": "Bloomberg Technology",
+     "time": "19:46",
+     "note": "Frontier lab discloses sandbox security incident."
+    },
+    {
+     "title": "AI development pace risks outstripping global cybersecurity defenses, warns commentator",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZThudlhURGg1UjhVQXpjQ0sxVzE2LVFpRXRoSWxZNnppLXZZekpEbUFHOWR3TERwZEJIZEJVYzR4MUlWVXF3RUw4Yk5yY1B2a1ZndE83TUNPTEtFMzF2Z0dNckFaT21vMEhrQmJJUWJ4blNmRm02QW1FT1puLVBtSEhEMXFlaE1nRTAzZHY2NjhrNW42eFZSemVyV2t4MEtybzhWQi1hbGhVVnFtYUVmUUNR?oc=5",
+     "source": "China Labour Bulletin",
+     "time": "16:50",
+     "note": "Commentary: defense spending on AI lags attacker innovation."
+    }
+   ]
+  },
+  {
+   "title": "US lets China export-controls bill become law unsigned",
+   "signal": 80,
+   "summary": "Trump said the China export-controls bill will become law without his signature despite calling it bad and dangerous, per FT and UPI. US-China tech decoupling is now statute, adding export-license friction to AI hardware and services supply chains worldwide.",
+   "angle": "GCC buyers of US AI infrastructure inherit a compliance-heavy supply chain.",
+   "items": [
+    {
+     "title": "Trump says China export controls bill will become law without his signature",
+     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:35",
+     "note": "FT: President reverses pledge to sign the legislation."
+    },
+    {
+     "title": "Trump to allow export-control bill become law without his signature",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVlLc1ZOR0FacGJtVVVJWllGQ1prRVBFY1NjMFZHck9CQlN4eEZuc3BRVEVlMGMxV3RWWFlwMVVmSHk2Z1BONVdoN1hxTVl5UGxSLWU2aFAwV3hKUms5SzdhTGg2WENJdGxwS1Rnc0F1SG1MX0ZSLW4zZkhxWlliNDN0UlJ5WnF5SlN4Ui1HdGRZenNNekNXZ3VoUmF5enfSAaQBQVVfeXFMT3dZLW5adFpUeGdFc0x2OVhnTTRtWWJDa1JoaVFDOG5TN3c2TUVTWGZldWpkdWhXN0FHdElEYkcwT2hrV2ROYTdLZEV3anJ6Zkd1enZycHg3NjZuMjJESThGWDF4SDl4WVExdWFuMGxwcXZUYV9JazZDR1RJeXF0b0Yzc1VqeHNSanVhc0w0U2ZXUDNfZ1dRR01SdDZSYzhTRklVZ1M?oc=5",
+     "source": "upi",
+     "time": "00:42",
+     "note": "UPI confirms the bill becomes law without signature."
+    },
+    {
+     "title": "New California laws take aim at AI layoffs and workplace surveillance",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZVBJNlpMc3ZQdG5ibUNWUWhtOGdSd0luNW5KaXZ4Vk5VZzhtaUt0cDNtRXVxckxIWlUxNEFMWUhTdHBsQWF2bkNZTEp4Z3hrZ1ZjUG1ESTB0eDJRQkRRdXJwSlIyTzZtNFhLWVZqdXJjYnlXZ2otSmFMSzVKcnNnLW1DZGhnQXM5X2JjNHpRaWpFQlNHdVFJdkQwczQzRDkwNk1LT2xhZFNFZ19hcEh1bDVqUDBtR3NEX3NmRHRBNmszRm1JblRBR1RkQmxLWVYzWTB1ZXJOY3c0S2VsSkRvTU5YYVM?oc=5",
+     "source": "cbs8.com",
+     "time": "01:31",
+     "note": "California adds AI-specific employment and surveillance rules."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic ships Claude 5.6 wave and self-governance tools",
+   "signal": 75,
+   "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, updated Claude's constitution and risk assessments, piloted a speed limit on AI self-improvement, and published policy principles on embedded evaluators. Capability and guardrails are moving in lockstep.",
+   "angle": "Frontier labs formalize internal brakes ahead of external rules.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "New flagship Claude models announced."
+    },
+    {
+     "title": "Updating Claude's constitution",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Constitution revision shaping Claude's character and behavior."
+    },
+    {
+     "title": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Test of guardrail on autonomous self-improvement loops."
+    },
+    {
+     "title": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Broader research-use controls."
+    },
+    {
+     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+     "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Proposal for independent evaluation inside labs."
+    },
+    {
+     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+     "url": "https://www.anthropic.com/news/risk-report-updates",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Refresh of internal risk assessments."
+    },
+    {
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Hardware abstraction push with Arm."
+    },
+    {
+     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Threat-intel action against misuse."
+    }
+   ]
+  },
+  {
+   "title": "Memory, markets and capex: HBM4E early, CDS record, EU resolve",
+   "signal": 72,
+   "summary": "SK Hynix started mass output of HBM4E ahead of schedule per Bloomberg, FT reports AI-linked debt insurance costs at record highs, and the EU insists it will not cede the frontier race. Infrastructure and capital flows around AI keep tightening.",
+   "angle": "The memory bottleneck cheats forward while credit markets price AI risk.",
+   "items": [
+    {
+     "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
+     "source": "Bloomberg Technology",
+     "time": "09:13",
+     "note": "SK Hynix pulls next-gen HBM volume forward against Samsung."
+    },
+    {
+     "title": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "17:00",
+     "note": "FT: AI-linked credit default swap spreads at record highs."
+    },
+    {
+     "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
+     "source": "Bloomberg Technology",
+     "time": "23:44",
+     "note": "Japan rally broadens beyond AI-linked names."
+    },
+    {
+     "title": "EU refuses to surrender frontier AI race to US and China",
+     "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "FT: Europe pushes applications but risks repeating cloud-era gaps."
+    },
+    {
+     "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzY4VjN6a2RiUmhFd3lEMkdlWVltb2Z4Rk90VVpveWd3MnIyakIwcGtvWS1nVEF0SE81NEYtUHQ4TEtCa2JxTnFLRk1vYTRGRGhJaktlREh0ZHBYZkdJeEhwWEZEdTkwVWZPT2w3a0dvWmVnd3RCaXFsNjZWeDFURDRjYmd6NkNjcEtTQ0JHNXVHQ0p4clVJX2VYaVhxaGk4SGFrLTFiUjR5ck5xNWxEWjg0UkVmUlZRSDBtdlJ6ZkY5VEVITDJFRVlDYw?oc=5",
+     "source": "The Motley Fool",
+     "time": "13:02",
+     "note": "Bull-case framing on an AI name vs Nvidia."
+    }
+   ]
+  },
+  {
+   "title": "Health AI: FDA approvals and public-good deployments",
+   "signal": 50,
+   "summary": "The FDA approved Grail's Galleri multi-cancer blood test as the company cut the price to $799 per The Rundown AI, Compass's psilocybin pill entered FDA review, and Japan is piloting AI for suicide prevention. Regulated verticals are producing AI's most concrete wins.",
+   "angle": "AI's most defensible business cases are in regulated, high-stakes settings.",
+   "items": [
+    {
+     "title": "FDA approves Galleri cancer blood test as Grail cuts price to $799",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdHdGZkstbm5fTFdub2VjSDdybVd4OW9iaXVueFVvTmZDSlVtZzNyN0VWVnRVTUNuQVhTU0dHQV9kZG0yaG5vSHY3MGNYNTBOSEdOSV91Zk9zN0VITkNIZVViMXNlVEJoT1dfemRzc2F1b2NfcTYtX2dzTXdfaGp3ODhR?oc=5",
+     "source": "The Rundown AI",
+     "time": "07:30",
+     "note": "FDA clearance for multi-cancer screening at a $799 price point."
+    },
+    {
+     "title": "Compass's psilocybin pill enters FDA review for depression",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjlkeVZDejhwNm9yM09pUUdkVkJfZERiY25fTUxZaU45XzVORnVEM0VJOXFkdGF3MDM1bnVpY0FzcEtjc19lSnBDc29PWjA4Yl92X0dXREI1bzgtenpjZlZQQm11M1VVa1c2Y0xIQ3hqR18zUzA4RUhXcnE2MmN0UTlR?oc=5",
+     "source": "The Rundown AI",
+     "time": "07:30",
+     "note": "Compass pathways drug enters FDA review."
+    },
+    {
+     "title": "Japan turns to artificial intelligence to support suicide prevention",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2Fra2FKYzByb0JUeE9yb1FZX0lLWFVjbVJaUVBTc05BNXNjeGRaMGhLQllncXdqYlh0cTdRNzVPdFVxZkVpVmdNb0R2Ml9mc2pFeFNBTWNGQjlkX3ZYX0N1R3U0dUppdWpDVUNoVkZmNXZpTFhNdXNLNjZYN19VTUdSQkZlWmpJOWlxSmp2UlltNk14bWJpVkRnOFZzS2dna082MdIBpAFBVV95cUxQeEN4T2JacjV2RDVqOTBLMmd3T3l3RjE4bEZCQWplcFdWdXEyb2h4MFlXemtrWEF4cmVTZGh2aUx0REtQU2wxLU9IUmdsSzRyMUtXeFc3TjU1WE80OFFaTWgzaVhvSl92dEhncXpOd3pKa0VCeTFydVdpRUl5MV9MZXhPUWxIQlZKVGtjQVlVWnJqVW9IbEFibEctT3J3aXpQaExsYw?oc=5",
+     "source": "Qazinform",
+     "time": "21:16",
+     "note": "Public-sector AI deployment for mental-health support."
+    }
+   ]
+  }
+ ]
+}

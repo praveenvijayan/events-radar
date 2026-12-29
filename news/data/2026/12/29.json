@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T02:00:18.488716+00:00",
+ "themes": [
+  {
+   "title": "US-China chip controls: a whiplash week",
+   "signal": 80,
+   "summary": "The US exported-control bill becomes law unsigned despite Trump's objections, while the Pentagon unexpectedly delists Chinese memory maker CXMT days after the clash over chip restrictions. China is reviewing its own AI law and Singapore charged a cloud firm over suspected Nvidia smuggling, so compliance risk is shifting on every axis at once.",
+   "angle": "Supply-chain and compliance teams must treat US-China policy as a weekly variable, not a constant.",
+   "items": [
+    {
+     "title": "Trump will not sign China export controls bill but says it will become law",
+     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "03:35",
+     "note": "FT reports the bill creating new AI-chip export curbs takes effect unsigned after Trump called it 'bad and dangerous' for the US."
+    },
+    {
+     "title": "US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+     "source": "Bloomberg Technology",
+     "time": "04:23",
+     "note": "Bloomberg: Pentagon unexpectedly delisted CXMT, a top Chinese DRAM maker, days after friction over upcoming AI-chip restrictions."
+    },
+    {
+     "title": "China’s Legislature Reviews Draft AI Law",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcERPMEQ4YmR6aFY4WXpIWlFXWDBIQmZ4U2tMVkZhV0htWlUwYUJPS3JiQmNnN3VKNzZyZU84bEN1LUV4bWJib3kzdk5aZkNTWHpLS0hHSlhPbHBjZ25SUlVSWTBZNmVzUnZRWUpQTWlRVTNGcHAzQVBsWDRUUWZQRGNxZjZsMjQ?oc=5",
+     "source": "The Information",
+     "time": "12:11",
+     "note": "The Information: China's legislature is reviewing a draft national AI law."
+    },
+    {
+     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:54",
+     "note": "FT: Singapore filed what appears to be the first criminal action against a cloud firm (Megaspeed) suspected of aiding Nvidia chip smuggling to China."
+    }
+   ]
+  },
+  {
+   "title": "G42 races the 99-day US restructuring clock",
+   "signal": 78,
+   "summary": "G42 reportedly faces a ~99-day window to restructure as a US company or reapply for advanced chip access, per FourWeekMBA, while the Microsoft-G42 Azure East Africa region is stalled pending a Kenya power decision. The Gulf's flagship AI player is now navigating US compliance and African infrastructure realities simultaneously.",
+   "angle": "For GCC CIOs, G42's clock is the compliance calendar to watch in Q1.",
+   "items": [
+    {
+     "title": "G42 Has 99 Days to Become a US Company or Reapply for Chips",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZnZnY1Z3VWM5cmlIcEc0RHRWVG4wVnlZeWoxbGlKaktSZ3E3ZmVkTHl6TUtnSzVPMHhDWFdkd1ppZlJ0b0E1aURzVTlwU3h4cWpCSFRtRUhzUlpwVTFDZU5XV1BuSVJyejlFSFB4ekJkb2RNY1ZrZWtsOEtBZWp6Y0ZLODZUWWJxbGpBT1hPc3I3UkR6WVdSY0dhX0JHZW1n?oc=5",
+     "source": "FourWeekMBA",
+     "time": "17:16",
+     "note": "Per FourWeekMBA: G42 reportedly faces a ~99-day window to restructure as a US company or reapply for advanced chip access."
+    },
+    {
+     "title": "Microsoft and G42 Azure East Africa Region Stalled as Kenya Weighs 60 MW Plan",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzM4ak5IazVVU0xLdEhlWGVkTkJYZkdLazEtcC1ndzZITzI4cGVyOTZ6OWVQVkRSd3E2blRMR0xsMlB5MG9DZUFnYVdKeWlySWlDUE80Z1RncVRRT2s2emszbk5nbE5lRXFEWDZ1SmVwbFpJd1RZWVJQcWxUbmdtNlZnTlBucXNIdUp1Mnk2MTBaRXhRNV9CV2FRTU9Ca0FnQ2U5dXY1Sl9lQXczSmpneDRrNXZLUQ?oc=5",
+     "source": "Windows Forum",
+     "time": "16:33",
+     "note": "Microsoft and G42's planned Azure East Africa region is stalled while Kenya weighs a 60 MW power plan, per Windows Forum."
+    },
+    {
+     "title": "When AI ambitions could become a weakness for the US in the Middle East",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUNGZklNd1oxTTIyczVGVXlqLTRYOGZ0QjBZQ3ZhRnVCRWhZd3g1NE84M0pUOC1WXzIwZjh5Q003aEZiM1R4VVVodXFwWllEY25pdWlyWjAxN3lJelQ0ckNOVHM5eUZRREYyUEFicVk5YVVzZE9mSDhfenQwZVgyT2UyaFFjS1NIbFhGYTVDdlpKZw?oc=5",
+     "source": "Vietnam.vn",
+     "time": "04:53",
+     "note": "Commentary argues Washington's AI ambitions could weaken its leverage in the Middle East."
+    }
+   ]
+  },
+  {
+   "title": "MENA data centers: $9.5B awarded, $153B pipeline",
+   "signal": 75,
+   "summary": "Forbes Middle East reports MENA data-center contract awards reached $9.5B in 2026 with a pre-execution pipeline of $153B. UAE businesses are scrutinizing where AI processing happens and what results actually cost, while the UAE pushes AI investment into Africa and a Bahrain incident shows regional concentration risk persists.",
+   "angle": "The region's AI buildout is real, but returns depend on infrastructure decisions firms make now.",
+   "items": [
+    {
+     "title": "MENA Data Center Contract Awards Surge To $9.5B In 2026, Pre-Execution Pipeline At $153B",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMU54RU9YN21sSFBSQUlvX0lDR0x1VGltUmFLdldFUjJLOGpHRVdCcEhDWjJQT1FJeFlkc1lkT3cwYnRXRU5jVEJnc2p3RWJLNWVSdlM0ODZkUnJtLUlaRGhQRExRc3ZnNmVMcW5fQjhwdS1rNUxpcEM1dFpwa1JJV3BrVFBJREVTa0c0WFQwOWxPLUJRaHZOQmMwMDluYnhPR1l6RjhveHBsVUktcUNpRXRlYTYwTFJIeXhYS0dCWGVWRjZ1?oc=5",
+     "source": "Forbes Middle East",
+     "time": "21:45",
+     "note": "Forbes Middle East: MENA data-center contract awards hit $9.5B in 2026, with a pre-execution pipeline of $153B."
+    },
+    {
+     "title": "The infrastructure decisions that shape AI returns for UAE businesses",
+     "url": "https://economymiddleeast.com/news/ai-infrastructure-uae-business-returns/?utm_source=rss&utm_medium=rss&utm_campaign=ai-infrastructure-uae-business-returns",
+     "source": "Economy Middle East",
+     "time": "16:32",
+     "note": "Economy Middle East: UAE business AI returns hinge on processing location, data path and total cost per useful result."
+    },
+    {
+     "title": "UAE Leads Middle East Push to Develop AI in Africa",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iMnliVFFIb2tEYmF4Q3ZHTmRXeDFUcDBhaXpfX3FPYlpLQUowbDVIdjQtQTJoalFFZUF1ZUNrUTRvc1dwS2RudXA2MlZFSEJJQ0hNOG8zSWpidTZBVHc5cU44c0hIREh6d2cwajNpNUJhZ1BnQkdpZGt1U0ZuZw?oc=5",
+     "source": "Global Finance Magazine",
+     "time": "10:00",
+     "note": "Global Finance: the UAE is spearheading Middle East investment in African AI infrastructure."
+    },
+    {
+     "title": "Iran Data Center Threat Renewed: Spreading AWS Data Across Bahrain Zones Did Not Save It",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOEo1X2s3NU9GTmhhRmpPSHB4bUlaXy1EMjZ2bG1QRDZIaE1ISnNoX3R3SjM5azl1Z1JoWUltS1gzNFFJNm85dTd3TWp2T3BfNHBoUDRrV1ZaaXlkbnNaVnVpVms0d1FIQW82bnppN05mS044cVJJNmZINDUtdGZjOXBDbTRaczFTcnY0cmJvTmNIa3pxLWNoODU3XzRUTmtfNFkyNGRwRkFwUGtvanRlWTZNRHlQVVVVS0x4ZWxQeVZ0c2lhdGt1a3ROOEcwcFgwNjJpRGVGWld2Zw?oc=5",
+     "source": "Tech Times",
+     "time": "05:42",
+     "note": "Tech Times: spreading AWS data across Bahrain zones did not protect an Iranian-linked customer from renewed data-center threats."
+    }
+   ]
+  },
+  {
+   "title": "OpenAI's IPO math: revenue must climb",
+   "signal": 72,
+   "summary": "FT reports investors expect OpenAI to lift revenue substantially to justify a trillion-dollar-plus valuation on its way to IPO, while Bloomberg says Anthropic faces tougher 2027 scrutiny on sales and safety after its record-breaking listing. Cerebras' 55% revenue growth and strong guidance show the market rewards proof of monetization.",
+   "angle": "Capital markets have moved from funding ambition to pricing revenue.",
+   "items": [
+    {
+     "title": "OpenAI’s rocky road to IPO",
+     "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:00",
+     "note": "FT: OpenAI must raise revenue substantially to justify a reported trillion-dollar-plus valuation on its route to IPO."
+    },
+    {
+     "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+     "source": "Bloomberg Technology",
+     "time": "16:02",
+     "note": "Bloomberg: Anthropic enters 2027 under greater scrutiny on sales growth and AI safety after its record-breaking IPO."
+    },
+    {
+     "title": "Weekly Recap: Cerebras revenue rises 55% and forecasts fourth-quarter core revenue",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTVNoZ2FfWkVUQ082Y2plTUlQWkxZd0cydUVtYzY2LVdEQ21zTlhFdjJwZ3hQZHdVNjFPYm9rUmo5MGsxOEYxN2hJZVJlZzVnWmlmWVNfVzFaZTRkQ3U1S3VjTHFRRDh2UmF1NDRJWDdiTDhqLTY1cGlldWpVdE1QRjFPMVZsSXlZSlpQcFhaMVZXekcxY1FvRVUxYUpGNzRROVZZYjhiUFVKU0R3NnIzVGhXNHFwOE40Q1NkWXpqNDQwYThxak83ZHpqSTlVRmhTaVAxYXBfVlFsZw?oc=5",
+     "source": "TradingView",
+     "time": "15:00",
+     "note": "TradingView recap: Cerebras revenue rose 55% and it guided Q4 core revenue above expectations."
+    }
+   ]
+  },
+  {
+   "title": "Frontier labs guard the crypto keys",
+   "signal": 70,
+   "summary": "Google is blocking Gemini from helping craft encryption-breaking attacks, per The Information, and Anthropic plus OpenAI issued joint statements on cryptography advances and the post-quantum transition. Safety guardrails are now visibly bounding what frontier models will do for customers.",
+   "angle": "Enterprise buyers should know the refusal surface of the models they license.",
+   "items": [
+    {
+     "title": "Google Bars Gemini From Helping Break Encryption",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+     "source": "The Information",
+     "time": "00:40",
+     "note": "The Information: Google is blocking Gemini from helping craft encryption-breaking attacks."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and OpenAI issued a joint statement on recent advances in cryptography."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and OpenAI jointly backed the transition to post-quantum cryptography."
+    }
+   ]
+  },
+  {
+   "title": "Saudi 'AI First' policy and DIFC certification rules",
+   "signal": 68,
+   "summary": "Saudi Arabia's SDAIA issued an 'AI First' policy for government entities and will run SAMAI 2 training with 11 ministries, while Dubai's DIFC set a 2028 certification deadline for AI systems. GCC regulators are hardening AI-adoption expectations with explicit dates.",
+   "angle": "Regional AI regulation is shifting from encouragement to enforceable deadlines.",
+   "items": [
+    {
+     "title": "Saudi Arabia issues ‘AI First’ policy to boost productivity, improve services",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDY1RlhDd01TN3lxY0JQOXNtcmplZWtrU0Jjb3VIMlVfdWo0MjFZREcxS01HbWpIcEQ3VHlFYWhhLWtnemFuVW16SkpQd3lmMDc1SzlsRWp3djdVTVV6ZXRJRkg5S1ZPc0lyYTllY0ZOOU5XYjFqWUZuXzNnVWVGVXM0ZFhsa3Q0M3lvZ3NuTFJPSVJPOHZGeGoxUU9oUXZabFJ0TEJoOUluYnJjSnB6dE5qYklTRUIteEc3dQ?oc=5",
+     "source": "Arab News",
+     "time": "16:57",
+     "note": "Arab News: Saudi Arabia's SDAIA issued an 'AI First' policy to boost government productivity and services."
+    },
+    {
+     "title": "SDAIA Partners with 11 Ministries to Launch SAMAI 2 Training Programs to Boost Workplace Productivity through AI",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KZ2hwVEFIck56ZjRobmhvSm9BMFc5TGw5UTBTUXNxMmNJUVYyZnk2YTJLUkxmQk9kRDdlTTdzcnVKY1dvUm9wZDd3?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "time": "01:56",
+     "note": "Saudi state news: SDAIA will run SAMAI 2 training with 11 ministries to lift workplace AI productivity."
+    },
+    {
+     "title": "DIFC Sets 2028 Certification Deadline for AI Systems",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTRISXV4TnFPTVNSTFdkWGZXdXZKWEMxVmNfTnU1U0JPUklUbk1fbEFKODJib1hzUWlaVEJEQzJHQ3EzNTZ4dHR1Ulc0UUJZSDJNSzR5bjFPZEFUS2VGVjNscGFtQ3Rjek5ydDFmUW8xUF9pRTEzWHpUQlZpc1ppNA?oc=5",
+     "source": "ESG News",
+     "time": "10:29",
+     "note": "ESG News: the DIFC set a 2028 certification deadline for AI systems in Dubai's financial centre."
+    }
+   ]
+  },
+  {
+   "title": "UAE 2027 outlook: 9.4% growth and an AI workforce",
+   "signal": 62,
+   "summary": "The Central Bank of the UAE forecasts 9.4% GDP growth in 2027 on recovering hydrocarbons and 6.2% non-oil expansion. The UAE signed an MoU with Neol to pilot AI-based talent analytics, while Saudi Arabia recruits education-network experts and trains AI deployment engineers, signaling a regional race for AI skills.",
+   "angle": "AI is being written into national growth plans, not just IT budgets.",
+   "items": [
+    {
+     "title": "UAE Central Bank forecasts 9.4 percent GDP growth in 2027 as hydrocarbon economy set to expand 19 percent, non-oil GDP 6.2 percent",
+     "url": "https://economymiddleeast.com/news/uae-central-bank-forecasts-9-4-percent-gdp-growth-in-2027-as-hydrocarbon-economy-set-to-expand-19-percent-non-oil-gdp-6-2-percent/?utm_source=rss&utm_medium=rss&utm_campaign=uae-central-bank-forecasts-9-4-percent-gdp-growth-in-2027-as-hydrocarbon-economy-set-to-expand-19-percent-non-oil-gdp-6-2-percent",
+     "source": "Economy Middle East",
+     "time": "18:13",
+     "note": "Economy Middle East: CBUAE forecasts 9.4% GDP growth in 2027, hydrocarbon output up ~19% and non-oil GDP at 6.2%."
+    },
+    {
+     "title": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDY1V1otQzNmcERHREp1dHRvSHlWSHJkbFhXVFF5N3cxLUVRSjdicnRtakxjTWZ6UzFtTnh3RHRobHhBcE1GSWtVSlVISUJCMk13VktxUUF4OGluSmFSRDR3NGl5RXA1V0NiUlR4bGFYQ3ktcEhva2NBTExUa3ZkcFI0dTZUMzBzdlBFYXZId3I2LUt2dTlEV3dTU0VEVFpselpBZG1aNjl3MkZCbTVIc0ZlTzJUTnVOOW1NU1diUjlpUQ?oc=5",
+     "source": "Gulf Today",
+     "time": "21:37",
+     "note": "Gulf Today: the UAE signed an MoU with Neol to pilot an AI-based talent and labour-market analytics platform."
+    },
+    {
+     "title": "Saudi Arabia’s AI education network seeks experts by January 7",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWmZrR3VWaHBYRDNMSURubmZESk1GTFpCdTdVbHpRX2xfRHEyak5YRVJzZkxHUE5QX2lOMUZmdmJsNG0wRndZdElLMC10UzdJZVdsN0Fja09xa21ReTV2YmNyT1R2Mk1welFuZVBFNTc5RlpxZ0Q0ZWRBVjQtNERGdUZBenAwdjdCNEk4WHpvdzM?oc=5",
+     "source": "https://houseofsaud.com/",
+     "time": "20:14",
+     "note": "Saudi Arabia's AI education network is recruiting experts ahead of a January 7 deadline, per houseofsaud."
+    },
+    {
+     "title": "Saudi Arabia launches program to train AI deployment engineers",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UV1lDdjlaSUlNVHBqUm1WYnZPWTctN3FCbm5ONVBVVzNSendENldPZEVTZklOeElrdEF2M1E2T0xIMGQ0Ny05WHMyOGhiRGR4dzNqUWxLbFdMN1lYZXJ2WWdldHpoay1ibF9hQ1ZqQjg?oc=5",
+     "source": "عرب هاردوير",
+     "time": "01:59",
+     "note": "Saudi Arabia launched a program to train AI deployment engineers, per Arab Hardware."
+    }
+   ]
+  },
+  {
+   "title": "Markets read the AI tea leaves beyond the frontier",
+   "signal": 58,
+   "summary": "Bloomberg calls Korea's 2026 AI-driven stock boom-bust a cautionary tale, and Japanese investors are rotating the AI trade toward small-cap software and cybersecurity names. A Bloomberg strategist warns markets understate AI financing risks from higher borrowing costs and weaker capex.",
+   "angle": "The AI trade is broadening out - and getting choppier for allocators.",
+   "items": [
+    {
+     "title": "Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale",
+     "source": "Bloomberg Technology",
+     "time": "03:30",
+     "note": "Bloomberg: Korea's 2026 AI-driven stock boom-bust is a cautionary tale as 2027 opens."
+    },
+    {
+     "title": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+     "source": "Bloomberg Technology",
+     "time": "03:11",
+     "note": "Bloomberg: Japanese investors are rotating the AI trade toward small-cap software and cybersecurity firms."
+    },
+    {
+     "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+     "source": "Bloomberg Technology",
+     "time": "19:14",
+     "note": "Bloomberg: Marquette's Noviskis warns markets understate AI financing risks from higher borrowing costs and weaker capex."
+    }
+   ]
+  },
+  {
+   "title": "AI infrastructure deals and funding signals",
+   "signal": 55,
+   "summary": "An Apple-barred Chinese AI companion app doubled its valuation past $1B in a new round, per Bloomberg, while The Information argues Microsoft or private equity should consider buying CoreWeave and details Fluidstack's messy data-center buildout. NextDC rejected a board reshuffle bid from Goodman and Digital Realty, keeping infrastructure M&A contested.",
+   "angle": "Data-center consolidation and practical-AI funding are the quiet money stories.",
+   "items": [
+    {
+     "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+     "source": "Bloomberg Technology",
+     "time": "05:26",
+     "note": "Bloomberg: Tipsy Chat, a Chinese AI companion app Apple had barred, doubled its valuation past $1B in a new round."
+    },
+    {
+     "title": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnZ2Y1hkTG1NbjZ6NEtCelM3UHF3cjlEMTdlN1gzekdkR04zblJRbTRJa1hTXzJ0R0NmTGFjYU10azJHY1VMUk9TRVlVNk5kV215cHR4UlBQLVdQRjZXYjhKOTZxVUFtalRxZWwyaVhlam03ejMyNmt1eG9nY2ptdEVQSk5XSWdDMy1tMDI2SFFIdjU5M1UzbTJMWG8?oc=5",
+     "source": "The Information",
+     "time": "19:00",
+     "note": "The Information argues Microsoft or private equity should consider acquiring CoreWeave."
+    },
+    {
+     "title": "Fluidstack’s Messy Race to Build AI Data Centers",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFDQmQxZUphMjlYRWhWRXoxd1dQT2hlRkhfOU1BQU1Ycmp4ZGotVmVkLTVEYTVEUXcwekpaV3NGWmlUQWV3a0NpbEI2TVRidGVGREJXdnNJc3NvYlc0ZFJxWEMzZ0w4U0puUXBVZEJVQS1NVElwOEZDaVEyMWV2Q184T1ZEYjE3bUdfSA?oc=5",
+     "source": "The Information",
+     "time": "18:00",
+     "note": "The Information details Fluidstack's chaotic race to build AI data centers."
+    },
+    {
+     "title": "Nextdc Rejects Goodman, Digital Realty Bid to Take Board Seats",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
+     "source": "Bloomberg Technology",
+     "time": "02:09",
+     "note": "Bloomberg: NextDC rejected a Goodman Group-Digital Realty bid to reshape its board without a premium."
+    }
+   ]
+  }
+ ]
+}

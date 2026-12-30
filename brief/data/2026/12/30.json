@@ -39,6 +39,13 @@
       "so_what": "Benchmark the extraction, provenance and incremental-refresh design against your current enterprise RAG ingestion, especially permission handling, content-change detection and source traceability.", "verify": false, "off_list": null
     },
     {
+      "title": "v4.107.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.107.0",
+      "also": [], "source": "Langfuse releases", "tier": 1, "published": "2026-12-29T16:04:48+00:00", "track": "patterns", "decision": "trial", "signal": 82,
+      "summary": "Langfuse v4.107.0 adds session-transcript storage and queues session evaluations from event dispatch, with evaluator variables mapped across threads by default. It also tightens API-key scopes for update and delete operations and requires publish permission to publish traces; no benchmark or regional availability is stated.",
+      "so_what": "Trial session-evaluation and API-key changes against your current telemetry, checking identity scope, sensitive transcript retention and who can publish traces.", "verify": false, "off_list": null
+    },
+    {
       "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
       "url": "https://arxiv.org/abs/2612.42782",
       "also": [], "source": "arXiv cs.AI", "tier": 3, "published": "2026-12-26T12:49:13+00:00", "track": "operations", "decision": "evaluation", "signal": 79,

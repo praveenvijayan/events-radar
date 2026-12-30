@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T03:40:00+00:00",
+  "lead": "The strongest practical signal today is that agent governance has to survive the ordinary engineering lifecycle: assets need reviewable provenance, unattended agents need their own revocable identities, and tool permissions cannot depend on a model remembering policy. For your architecture reviews, keep authorisation at the service boundary and make human approval queues operationally visible; the Open My Pi incident shows how a requested review can disappear in an overloaded workflow. A practitioner RAG pipeline also gives you a concrete implementation to benchmark for source traceability and incremental refresh, while the FCA’s consumer warning is a useful design prompt rather than a new firm rule.",
+  "items": [
+    {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
+      "also": [], "source": "AWS Machine Learning Blog", "tier": 1, "published": "2026-12-29T16:52:04+00:00", "track": "patterns", "decision": "trial", "signal": 95,
+      "summary": "AWS describes a governed catalogue for reusable code, agent frameworks, prompts and evaluation datasets, adding security-review status, usage history and intent-based discovery. Its architecture puts authorization in the API rather than the model, exposes the catalogue to agents through MCP, and reports more than 100 assets and reuse across five customer engagements for one document-processing accelerator; these are AWS’s own operational claims, not an independent evaluation.",
+      "so_what": "Trial the trust-metadata and API-enforced access pattern against your current reusable-asset catalogue, measuring whether teams can find and verify approved building blocks without letting model-generated summaries confer approval.", "verify": false, "off_list": null
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
+      "also": [], "source": "AWS Machine Learning Blog", "tier": 1, "published": "2026-12-29T16:50:05+00:00", "track": "patterns", "decision": "trial", "signal": 93,
+      "summary": "AWS shows an unattended Claude Code agent authenticating to an AgentCore gateway with an OAuth 2.0 client-credentials flow and a short-lived JWT from the organisation’s identity provider. The agent has no Bedrock permissions of its own; the gateway uses its IAM role, while disabling the OAuth client provides a revocation path, and the post gives no pricing or regional availability details.",
+      "so_what": "Trial the machine-identity and gateway boundary against your existing agent access design, checking token lifetime, client granularity, revocation and audit attribution before allowing unattended workloads to reach models.", "verify": false, "off_list": null
+    },
+    {
+      "title": "v1.116.0",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+      "also": [], "source": "LiteLLM releases", "tier": 1, "published": "2026-12-29T23:57:19+00:00", "track": "patterns", "decision": "trial", "signal": 89,
+      "summary": "LiteLLM v1.116.0 adds Terraform support for allowed tools and AWS SigV4 credentials on MCP servers, alongside explicit zero limits and clearing fields for team configuration. The release also includes fixes for streamed refusal handling, MCP OAuth state-cookie validation and cost reporting; the release notes state no benchmark result, pricing or service-region information.",
+      "so_what": "Trial the MCP tool allowlist and SigV4 configuration in a migration branch, then test that refusal streams, OAuth-state checks and cost records behave as expected in your gateway controls.", "verify": false, "off_list": null
+    },
+    {
+      "title": "arize-phoenix: v23.5.0",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0",
+      "also": [], "source": "Arize Phoenix releases", "tier": 1, "published": "2026-12-29T18:44:52+00:00", "track": "patterns", "decision": "trial", "signal": 85,
+      "summary": "Arize Phoenix v23.5.0 links project evaluator annotations to their evaluator traces and adds first-class OpenRouter support for chat and decision models. It also rejects LLM evaluators whose prompts cannot answer every output; pricing and service-region details are not stated in the release notes.",
+      "so_what": "Trial the trace-linked evaluator annotations and prompt validation against your current evaluation workflow, checking whether reviewers can follow each score back to its run and evaluator configuration.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems",
+      "also": [], "source": "InfoQ — AI, ML & Data Engineering", "tier": 2, "published": "2026-12-29T11:00:00+00:00", "track": "patterns", "decision": "trial", "signal": 83,
+      "summary": "This practitioner article describes exporting Confluence as an interlinked Markdown corpus, using a hybrid v1/v2 API client, stable identifiers and incremental page checks while noting that some ADF content still degrades during conversion. Its index stores lexical and vector search structures in SQLite, retains source-page metadata and exposes retrieval through MCP; it reports an implementation, not a comparative quality or latency benchmark.",
+      "so_what": "Benchmark the extraction, provenance and incremental-refresh design against your current enterprise RAG ingestion, especially permission handling, content-change detection and source traceability.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+      "url": "https://arxiv.org/abs/2612.42782",
+      "also": [], "source": "arXiv cs.AI", "tier": 3, "published": "2026-12-26T12:49:13+00:00", "track": "operations", "decision": "evaluation", "signal": 79,
+      "summary": "This preprint proposes a training-free harness that preserves task rules outside compacted conversation context, links verified facts to source turns and checks tool arguments against retrieved rules before execution. Across five benchmarks, its authors report a 1.0% violation rate and 100% rule retention on ARCBench-100K across six models; these are author-reported results and the paper says code will be released on GitHub.",
+      "so_what": "Use the paper’s rule-retention and argument-checking mechanisms as evaluation hypotheses, but reproduce violation and task-performance measurements on your own tools before treating them as controls.", "verify": false, "off_list": null
+    },
+    {
+      "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "also": [], "source": "UK FCA", "tier": 1, "published": "2026-12-29T00:00:00+00:00", "track": "regulation", "decision": "regulation", "signal": 77,
+      "summary": "The FCA reports that 12% of 667 UK adults surveyed in December 2026 would be comfortable letting a personal AI agent invest without approving every trade, and advises consumers to set access limits and understand when an agent can act again without asking. This is consumer research and guidance, not a new binding requirement for firms.",
+      "so_what": "Use the FCA’s permission, access and stop-control framing in financial-services agent reviews, while keeping the survey and consumer guidance distinct from formal supervisory obligations.", "verify": false, "off_list": null
+    },
+    {
+      "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "also": [], "source": "VentureBeat — AI", "tier": 3, "published": "2026-12-29T21:03:13+00:00", "track": "security", "decision": "security", "signal": 74,
+      "summary": "VentureBeat reports that an AI review bot flagged a proposed security fix for maintainer attention on 1 December, but the request was missed; 26 days later, an authorised test used the flaw to obtain a key that enabled a direct README change on the project’s main branch. The report says more than 800 open pull requests carried the same review-needed label, illustrating a queue and ownership failure rather than a controlled measure of agent security.",
+      "so_what": "Require a named owner, escalation deadline and read-only default for review agents, and measure unresolved high-risk findings rather than assuming a bot comment or label constitutes human approval.", "verify": true, "off_list": null
+    },
+    {
+      "title": "How Far Can Agents' Journals and Retrospectives Be Trusted? An Empirical Study of Control Incidents in Production LLM-Powered Agents",
+      "url": "https://arxiv.org/abs/2612.43023",
+      "also": [], "source": "arXiv cs.SE", "tier": 3, "published": "2026-12-26T00:00:00+00:00", "track": "operations", "decision": "evaluation", "signal": 70,
+      "summary": "This preprint compares agent-written journals and session retrospectives with system logs in one one-person startup, analysing 891 recorded incidents and a planned sample of 50. In that sample, 21 incidents were confirmed, 20 partly confirmed, eight contradicted and one could not be checked; the authors caution that their results do not establish broad rates for other organisations.",
+      "so_what": "Treat agent-authored journals as investigative leads, not audit evidence, and benchmark any operational record against independent system logs before relying on it for incident review or compliance.", "verify": false, "off_list": null
+    }
+  ],
+  "watch": [
+    {"title": "arize-phoenix-evals: v5.2.0", "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0", "source": "Arize Phoenix releases", "note": "Adds score_names to evaluators, with the remaining listed changes focused on bug fixes; trial it if named evaluator-score mapping is a current integration need."}
+  ],
+  "post_seed": null,
+  "sources": {"ok": 148, "total": 149, "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]},
+  "candidates_seen": 63
+}

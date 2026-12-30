@@ -7,7 +7,7 @@
       "title": "Reuse Layer: What compounds when AI engineers leave the room",
       "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
       "also": [], "source": "AWS Machine Learning Blog", "tier": 1, "published": "2026-12-29T16:52:04+00:00", "track": "patterns", "decision": "trial", "signal": 95,
-      "summary": "AWS describes a governed catalogue for reusable code, agent frameworks, prompts and evaluation datasets, adding security-review status, usage history and intent-based discovery. Its architecture puts authorization in the API rather than the model, exposes the catalogue to agents through MCP, and reports more than 100 assets and reuse across five customer engagements for one document-processing accelerator; these are AWS’s own operational claims, not an independent evaluation.",
+      "summary": "AWS describes a governed catalogue for reusable code, agent frameworks, prompts and evaluation datasets, adding security-review status, usage history and intent-based discovery. Its architecture puts authorization in the API rather than the model, exposes the catalogue to agents through MCP, and reports more than 100 assets across its catalog; these are AWS’s own operational claims, not an independent evaluation.",
       "so_what": "Trial the trust-metadata and API-enforced access pattern against your current reusable-asset catalogue, measuring whether teams can find and verify approved building blocks without letting model-generated summaries confer approval.", "verify": false, "off_list": null
     },
     {
@@ -21,7 +21,7 @@
       "title": "v1.116.0",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
       "also": [], "source": "LiteLLM releases", "tier": 1, "published": "2026-12-29T23:57:19+00:00", "track": "patterns", "decision": "trial", "signal": 89,
-      "summary": "LiteLLM v1.116.0 adds Terraform support for allowed tools and AWS SigV4 credentials on MCP servers, alongside explicit zero limits and clearing fields for team configuration. The release also includes fixes for streamed refusal handling, MCP OAuth state-cookie validation and cost reporting; the release notes state no benchmark result, pricing or service-region information.",
+      "summary": "LiteLLM v1.116.0 adds Terraform support for MCP allowed_tools and AWS SigV4 credentials, and adds cached-token pricing and cost-drift detection for models. It also marks the Terraform team zero-limit and clear_fields change as breaking; the release notes state no benchmark or service-region details.",
       "so_what": "Trial the MCP tool allowlist and SigV4 configuration in a migration branch, then test that refusal streams, OAuth-state checks and cost records behave as expected in your gateway controls.", "verify": false, "off_list": null
     },
     {
@@ -49,7 +49,7 @@
       "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
       "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
       "also": [], "source": "UK FCA", "tier": 1, "published": "2026-12-29T00:00:00+00:00", "track": "regulation", "decision": "regulation", "signal": 77,
-      "summary": "The FCA reports that 12% of 667 UK adults surveyed in December 2026 would be comfortable letting a personal AI agent invest without approving every trade, and advises consumers to set access limits and understand when an agent can act again without asking. This is consumer research and guidance, not a new binding requirement for firms.",
+      "summary": "The FCA says that 12% of 667 UK adults surveyed would allow an AI agent to invest without approving every trade in a hypothetical £100 scenario: 8% would set limits and 4% would not. The FCA advises consumers to understand access and stop controls; this is consumer research and guidance, not a new binding requirement for firms.",
       "so_what": "Use the FCA’s permission, access and stop-control framing in financial-services agent reviews, while keeping the survey and consumer guidance distinct from formal supervisory obligations.", "verify": false, "off_list": null
     },
     {

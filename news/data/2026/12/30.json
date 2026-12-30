@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T02:00:15.392931+00:00",
+ "themes": [
+  {
+   "title": "Five AI CEOs under oath: Congress converts oversight into testimony",
+   "signal": 75,
+   "summary": "Musk, Altman, Pichai, Zuckerberg and Amodei will testify before the House Energy and Commerce Committee on Feb 9 — the new Democratic Congress's first big AI-safety hearing. Regulation moves from voluntary pledges to sworn testimony, signalling an enforcement phase. GCC enterprises should start pricing compliance and vendor accountability into AI contracts.",
+   "angle": "AI oversight shifts from pledges to subpoenas; boards should watch.",
+   "items": [
+    {
+     "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+     "source": "Bloomberg Technology",
+     "time": "20:03",
+     "note": "Bloomberg: Musk, Altman, Pichai, Zuckerberg and Amodei face House Energy and Commerce on Feb 9."
+    },
+    {
+     "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+     "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "22:15",
+     "note": "FT: the new Democratic Congress opens its AI agenda by putting five CEOs under oath on Feb 9."
+    },
+    {
+     "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+     "source": "Axios AI+",
+     "time": "19:57",
+     "note": "Axios: House Energy and Commerce chair Frank Pallone announced the blockbuster hearing."
+    },
+    {
+     "title": "AI CEOs Headed to Congress for a Grilling",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajdZaFhOSEtocGVZVGZwN3FscTVOLXJOcWlhUnpLQVVVLWQyRFBVVFFDaWhyUjBJRGZkM1YxQjMxQTk2OGhTSFlfZDdIMmlQQkM3YXdDaEg1MVc4c2FVZm5KNi10c3pVOWZ4dzdtVmxtODRRTGN0YkQwcVpQTjdmdTFIMkRPVnJsXzBQd002eGItQQ?oc=5",
+     "source": "The Information",
+     "time": "05:11",
+     "note": "The Information: AI leaders head to Capitol Hill for what is billed as a grilling."
+    }
+   ]
+  },
+  {
+   "title": "Gemini code theft: cyber-risk premium repriced",
+   "signal": 68,
+   "summary": "A hacker stole code for Google's Gemini 4 Hydrogen and Carbon models from a cloud-testing environment; the FBI is investigating and no customer data was exposed. Security executives warn the stolen code could arm further attacks. The incident lands alongside a broader frontier-security clampdown and a tech selloff.",
+   "angle": "Model-provider security posture is now board-level diligence.",
+   "items": [
+    {
+     "title": "FBI investigates theft of Google’s state of the art AI model",
+     "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "23:11",
+     "note": "FT: FBI investigates the theft of Google's Gemini 4 model code from a cloud-testing environment."
+    },
+    {
+     "title": "Google AI Hack Stokes Fears of Stolen Code Used as Cyberweapons",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+     "source": "Bloomberg Technology",
+     "time": "19:15",
+     "note": "Bloomberg: security executives warn stolen Gemini code could arm more hacks."
+    },
+    {
+     "title": "Hacker Steals Google Gemini AI Code",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+     "source": "Bloomberg Technology",
+     "time": "01:30",
+     "note": "Bloomberg video: Gemini 4 Hydrogen and Carbon code taken; no customer or training data touched."
+    },
+    {
+     "title": "Hackers Steal Code from Google’s Gemini Models",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0pMVGtkMkt0YUU3NmUzNXhaM2hjd29VanpNdWdFOWVLWVlHMTlQLVZpRkhnQzd6bzl6SnZhUGxJWm1UNC1feFlVUDhSOU5yYzV0UGdWeWF1RXN5MHUySWdFeEFRaGtlT2s5cElLQ2JleFd6V25kOUhJMjUwOENzX1VVa0wtMElX?oc=5",
+     "source": "The Information",
+     "time": "19:39",
+     "note": "The Information: hackers made off with code for Google's Gemini models."
+    }
+   ]
+  },
+  {
+   "title": "Frontier labs restrict AI cryptography help",
+   "signal": 63,
+   "summary": "Google DeepMind restricts Gemini from helping break encryption and adds cryptanalysis safeguards, while Anthropic and OpenAI issue joint statements on cryptography advances and post-quantum transition. Capability guardrails are being set before regulation. Long-lived data owners face a narrowing migration window.",
+   "angle": "Capability limits are arriving ahead of law; note for regulated sectors.",
+   "items": [
+    {
+     "title": "Google DeepMind restricts chatbot Gemini from helping to break encryption",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjdLNGZuaWZtT3JTNXdkdktmbHU2bjZpSnVTeEV0V2tpdzVqQ0VUckM0SUV6SHFTZDd4akRRZmh3S0tjVzROMWY2bkoyQks1UWdZZnRSalcxcm9iZDVvTmFKNG5mZ1N2cUFKX2diQmJOWlNGSlhwSEl2SlV0SlhUY1FaVTlvSm9rWXktSlJvU1R6UTloU3RrYlBTa1UtdklqZmZHaGJoODJ5X1c5VTVCdldNOFE?oc=5",
+     "source": "Baltimore Sun",
+     "time": "22:37",
+     "note": "Baltimore Sun: DeepMind restricts Gemini from helping break encryption."
+    },
+    {
+     "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtd9IBkgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtdw?oc=5",
+     "source": "MarkTechPost",
+     "time": "07:48",
+     "note": "MarkTechPost: cryptanalysis safeguards added to Gemini Carbon and Neon."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: joint statement with OpenAI on recent advances in cryptography."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: joint statement on transition to post-quantum cryptography."
+    },
+    {
+     "title": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: expanding safeguards on AI research."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic's hidden-test backlash: trust is a balance-sheet item",
+   "signal": 58,
+   "summary": "Anthropic switched off a hidden Claude Desktop data-collection trial after spyware accusations; users cancelled in protest. The December test aimed to catch bulk fake accounts resold into banned regions like China. The episode is a governance lesson: security tooling that surprises customers erodes enterprise trust fast.",
+   "angle": "AI vendors are gaining computer access; transparency is now a selling point.",
+   "items": [
+    {
+     "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+     "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+     "source": "Axios AI+",
+     "time": "14:10",
+     "note": "Axios: Claude users cancel in protest over Anthropic's hidden tracking tool."
+    },
+    {
+     "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+     "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:50",
+     "note": "FT: the December trial flagged bulk fake accounts resold into banned regions such as China."
+    },
+    {
+     "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+     "source": "The Guardian",
+     "time": "01:57",
+     "note": "The Guardian: Anthropic switched off the test after spyware accusations over desktop scans."
+    },
+    {
+     "title": "Anthropic shuts down hidden Claude Desktop data collection test",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWS1ablVNY1J5M2NXZ1dhQ1dJcFhaVm9Edk1YalptaTJvQlo5NTRJRzlwTjQ5UmVZdHROdnhxQUtULXRNeXlOaGtHdjdoNllrQzJ6cE84S2dDclZtN0dVNy14UGFnc0pIZHJqa0RBU1lCN2U2bm9uVDVhNUJ4c01Db0VZd3FyRXkyY3Fn?oc=5",
+     "source": "The Rundown AI",
+     "time": "17:55",
+     "note": "The Rundown AI: the hidden Claude Desktop data collection test is off."
+    }
+   ]
+  },
+  {
+   "title": "AI trade wobbles: death cross, Italy's retreat, Asia's IPO buckle",
+   "signal": 55,
+   "summary": "The S&P 500 prints a bearish death-cross as AI-levered megacaps sell off on cybersecurity and regulatory fears. Italy drops its EU AI data-centre funding bid over demand doubts, and Asia's AI-supply-chain IPO boom buckles. The inference-economics debate is now hitting capex plans.",
+   "angle": "The AI capex cycle is being stress-tested by the market.",
+   "items": [
+    {
+     "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
+     "source": "Bloomberg Technology",
+     "time": "01:20",
+     "note": "Bloomberg: S&P 500 prints a bearish death-cross signal as AI-levered megacaps sell off."
+    },
+    {
+     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+     "source": "Bloomberg Technology",
+     "time": "19:06",
+     "note": "Bloomberg: Italy drops its EU AI data-centre funding bid over demand doubts."
+    },
+    {
+     "title": "From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+     "source": "Bloomberg Technology",
+     "time": "03:00",
+     "note": "Bloomberg: Asia IPOs raised the most since 2022 on AI supply-chain demand, then buckled."
+    },
+    {
+     "title": "White House Super Intelligence Force Directs Federal Agencies to Use Existing Authorities Against AI-Related Misconduct",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXhiTGlUdTBUZkt1c2lTblNuZ0JIMlJoYkpGYnA1SEN5c1NJNGxEV1BOV0xzcHVFYWh6RXRCQkRYaFBRN0xiaHk1UkdWOEUwbHNLeUhIcENTTnBvcFBvaTRhRHRfdHMwTEFrd3BDTXptXzRZV0wwNHN6OE9IcWZIbkhrZUdEYkcxejZiZGNDa0NqY0NVTmRVUENvMDFDMkF0Q2hCdE9KQWMyaGN3VGlvTVVoc05Tb2k0YUlqdjdCZkZZb05CNVdMcVRWQkNLUFNobGI2eWpJcDhYSk5yQWUteUlxM3pXdkxfS2dZdFU1cmNqcFVuc2o0Q2lfY201MmtZUTJoLWxLVVhxX3pwWlE?oc=5",
+     "source": "McGuireWoods",
+     "time": "03:01",
+     "note": "McGuireWoods: the White House Super Intelligence Force directs agencies to apply existing authorities against AI misuse."
+    }
+   ]
+  },
+  {
+   "title": "Abu Dhabi exports compute: exaflop-scale AI infrastructure to India",
+   "signal": 52,
+   "summary": "Abu Dhabi will deploy exaflop-scale AI infrastructure to India, extending Gulf compute exports. Cisco is pitching secure AI infrastructure and agentic operations as GCC adoption accelerates, and the UAE will pilot an AI platform for labour-market intelligence. Compute diplomacy is becoming a Gulf strategic asset.",
+   "angle": "GCC AI is being exported, not just imported.",
+   "items": [
+    {
+     "title": "Abu Dhabi to deploy exaflop-scale AI infrastructure to India",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWdwN1pYSmIzSmY1WDRTc3lSQnN3SC11UklLSHlNM29iMmhpbE1wR290bTQ5Y05Hel9uUldPQmFoZE1md2QxU01BeTQzaEVJX0dHUnJqYjFEdzNxTDhNWnBsaDBNOEU0RWpPV1gzZlJ0YkpDOGluQnJMTko5elpQbXNWYTlYUzNPcVh4NEozRQ?oc=5",
+     "source": "DD News",
+     "time": "10:10",
+     "note": "DD News: Abu Dhabi will deploy exaflop-scale AI infrastructure to India."
+    },
+    {
+     "title": "Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZXV4YnVTbDNuV2t1MHlTcldtbkw5TlZMYXNXYVhJWEFEWXVxT21iUWs1VTNZTnhPTmx1OXNRUl9aWGsyY0tneVRDQXM3Sll3Nk1lalZSWlhIVVBEbldXV3JlaWxFWmwzV0JEdmlRWUdhYmQyXzZTUGdwWlhFSTY5MnpDV1NqREp1MmZMcmk3SWRWV2tRMHNkSEZWN0gwQ1M1cDhmWlRBczZiV1U2WlA4SUlwazhaWFNiaC1zbEpTWnJuOXduLXk0UzM0azJuTHNL?oc=5",
+     "source": "Computer Weekly",
+     "time": "14:16",
+     "note": "Computer Weekly: Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates."
+    },
+    {
+     "title": "UAE to pilot AI platform for labor market intelligence",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNUFFUlBMLUlGUy1vV0IzUmlhSlo2dVdNTlVxekdPNnp2QkZUNUdhSUJ4U0QtU3NDYjhvY1dXUVMxTlZYN3BYNEZ6ZUJ0N3N1aXFIaU9ycXgxTm90V21FVmpfU01JV3BSSG9JcU52Y0FKNlFyTjlucGV3VGNjaVJaNVZkbUhYa3g5S0RQeUdHYw?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "11:02",
+     "note": "Fast Company Middle East: the UAE will pilot an AI platform for labour-market intelligence."
+    },
+    {
+     "title": "Middle East allies face a choice on China as new U.S. chip law looms",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjFTenhoTDAxaGc5WnpLV29wV1lRSjhNUzZxeTg5a2FGS052SGJaNmhOaTVRTUxrRC1RVjNZckRSWGNxbnJfaUFxUEtncDN2cElXNmd0dlhCdk5FaXlRMkswVlphT1JxMFZhd3B0ZV93bUZtSkRfZUdIQ21zRUJKSzNyVWtpRElnWGwzdHFmN1lvbURuOWNfYnpOS0hCaG10cHgzcFBiRU9ab3cy?oc=5",
+     "source": "Washington Times",
+     "time": "02:04",
+     "note": "Washington Times: new US chip law forces Middle East allies to weigh China choices."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic's product wave: Opus 5.6, Project Deal, Mars",
+   "signal": 50,
+   "summary": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6, experiments with 'Project Deal', a Claude-run marketplace, and pilots a speed limit on AI self-improvement. It also details the first AI-planned drive on Mars. The lab couples model launches with governance experiments that shape enterprise deployment norms.",
+   "angle": "Frontier labs are shipping both capability and governance.",
+   "items": [
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: Claude Opus 5.6 and Claude Sonnet 5.6 launched."
+    },
+    {
+     "title": "Project Deal: our Claude-run marketplace experiment",
+     "url": "https://www.anthropic.com/features/project-deal",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: Project Deal experiments with a Claude-run marketplace."
+    },
+    {
+     "title": "The first AI-planned drive on Mars",
+     "url": "https://www.anthropic.com/features/claude-on-mars",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: the first AI-planned drive on Mars."
+    },
+    {
+     "title": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic: piloting a speed limit on AI self-improvement."
+    },
+    {
+     "title": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+     "url": "https://tldr.tech/ai/2026-12-29",
+     "source": "TLDR AI",
+     "time": "04:00",
+     "note": "TLDR AI: DeepSeek developers reflect on 2026; Opus 5.6 reported troubles."
+    }
+   ]
+  },
+  {
+   "title": "DIFC builds the GCC's AI-native legal rails",
+   "signal": 48,
+   "summary": "DIFC enacts Arbitration Law amendments and a new Mediation Law with a 30-day challenge deadline, positions itself as the world's first AI-native financial centre, and introduces AI regulations for personal-data protection. Dubai is quietly building the compliance infrastructure for AI-era finance.",
+   "angle": "AI-native finance is a legal-engineering bet, not just a tech one.",
+   "items": [
+    {
+     "title": "DIFC enacts new Mediation Law, cuts deadline for challenging arbitration awards to 30 days",
+     "url": "https://economymiddleeast.com/news/difc-enacts-new-mediation-law-cuts-deadline-for-challenging-arbitration-awards-to-30-days/?utm_source=rss&utm_medium=rss&utm_campaign=difc-enacts-new-mediation-law-cuts-deadline-for-challenging-arbitration-awards-to-30-days",
+     "source": "Economy Middle East",
+     "time": "17:20",
+     "note": "Economy Middle East: DIFC enacts mediation law and cuts arbitration challenge deadline to 30 days."
+    },
+    {
+     "title": "DIFC to become the world's first AI-Native financial centre",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPa2pEcVpmLXVTc0R3TDAyUjJLT05DTnE1aHdsV3g2U0ZIVFpNYW5Oa2ZtNE51UG4wSHdKNTNHYXBlZmRNcHdDM1hEQXM0VDRUM1FmcXpFWVRYbGtKU2R2dHpIbUM3QlRMSWNIWll0YjVvWGZBWUR4cmMyLXVzQVNMM2U3RUU5OFU0R1dlVGFWNExnQ1NVMHJjNXdrZWptSS1LRTliY3dnQ3hEcGQwNDlhQmFINlZLT3dEV2lVLWN0ZE93UG5KM0FRYU1oNC0wNXdlOHJFS0EtYU4yLUJwQ2N4SEN3WlNnR0FucEtUd2NyNkVCdw?oc=5",
+     "source": "WBOC TV",
+     "time": "01:29",
+     "note": "WBOC TV: DIFC positions itself as the world's first AI-native financial centre."
+    },
+    {
+     "title": "DIFC Introduces New AI Regulations for Personal Data Protection",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbUdLRWJtRUdTWldQeVZTeFVybDJEWjNYVThYYmhXb3NTWFJGZVJNYUdzTXNKRko3YVV0ZXpCSS1TNUtLUmdFeFR6YjI1QVJrZTVkUTFJRDRWUEctWXJrLWNCNWlsSk56VFdydEw0YUpfSWVXTEV4d1RGRVd3QldjUlp5MHJnbVliSVZTQXVkd3ktUGNfeV9VYlR5dw?oc=5",
+     "source": "CairoScene",
+     "time": "18:04",
+     "note": "CairoScene: DIFC introduces new AI regulations for personal-data protection."
+    },
+    {
+     "title": "DIFC enacts amendments to Arbitration Law, new Mediation Law",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWpHVXVDNEp6ZmMtVVFITF9aZ1F1dVN6Zm5QcHJEYWJETjBhS2QzTE15bE54bjlQVlNTTzl5cF92SmRxXzVfQnRYaEdVTkNOUU01bjlQamFjVTBfeTBWekNGalVSREJKbFdtbmQxa0FVeHJlaVljZWZ2eE45STA5dlZoN3dJRXEtVnBPYV9WenQ0VGxmYVVKOUw0R2dnc1ozUE5kX0p6OTFGZEZ1bWVnS1Q0a1BtN0p3dmZoRWRuWQ?oc=5",
+     "source": "Zawya",
+     "time": "18:05",
+     "note": "Zawya: DIFC updates its 2008 Arbitration Law alongside the new Mediation Law."
+    }
+   ]
+  },
+  {
+   "title": "Gulf money in motion: Kingdom Holding, ports, edtech, healthtech",
+   "signal": 45,
+   "summary": "Alwaleed's Kingdom Holding sells $2 billion in global shares, Saudi Arabia launches a ports and logistics company chasing $13.2 billion, Egypt's iSchool takes a $408K Hub71 package in Abu Dhabi for AI education, and Wafi Health raises angel funding. GCC capital keeps rotating into infrastructure, AI talent and health.",
+   "angle": "Sovereign-adjacent capital is redeploying into AI-adjacent assets.",
+   "items": [
+    {
+     "title": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding sells US$2 billion worth of shares",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0tXdHVmRHl0T2xwdG4tNk9BUDBXSGZENVdVdWE3Qlh5dDczcVFTX2lCeHlmZUpEZTlEbXVzWjBSZEV1dXJWbkI4Zkg5d0d3SnVGUWRwaGdLTjRMRUJsUGJfR1E3NG9XZE9RbXJ4MGpWYTg1UldwUkNRMWtGVGhPR1N3NWxqUVpVeUYwVVY3QXBwVlEzV2poMXZfZjU5UkRGeTR5T3pqcXVxMmR1SVhB?oc=5",
+     "source": "Dimsum Daily",
+     "time": "19:45",
+     "note": "Dimsum Daily: Alwaleed's Kingdom Holding sells US$2 billion of shares."
+    },
+    {
+     "title": "Prince Alwaleed’s Kingdom Holding sells $2.07 billion in global stocks",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVRmaDd2WUl6bXdKNzdxcGtpVHZmcWV6WVRSeVc2eU4zZ0F0R3hJT3RGaUxkQ2RKR2dYTk9EVzBiMVl3LW1OcUJfbWZoYWxmZGZ0TWFqTm1OdTZ6MVhEcnRkeU9JNEd6NGxBaHJXUi1LMVNmUnh1d0VqSWh2WUdTa2FzRnE?oc=5",
+     "source": "Azat TV",
+     "time": "17:30",
+     "note": "Azat TV: Kingdom Holding sells $2.07 billion in global stocks."
+    },
+    {
+     "title": "Saudi Arabia launches new ports and logistics company to attract $13.2 billion in investment",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3R3YnZVa1F4SFV1a25ROGJjQmFCNlRpTUg5ZVJOSHNSMVZ5blBVUlM2bENDMmtqMzRlYnpzOS1BTW9lVXV1RWh3aklUZkJ3Y0tKSjNad0hZSzVUX0pjZXQ2T2xUQ3BwNlA4UVlHdkJNSTBWSjBGMzkxeWVzM05KSVBqcW4xdW9WYTlSVjA4aEJnVUxmcXRUMzBmSTlfZmRsMFlsT2NMTjJpZTdlaVpkZDNYOVNVcy0yQXBma1hKZUU?oc=5",
+     "source": "Fast Company Middle East",
+     "time": "11:38",
+     "note": "Fast Company Middle East: Saudi Arabia launches a ports and logistics company targeting $13.2 billion."
+    },
+    {
+     "title": "Egypt’s iSchool Lands $408K Hub71 Package to Scale AI Education From Abu Dhabi",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVlDekxRUzFWN3FXdUoyel8zcEN4ZWJWVGRnV0Y3TUVJRXpLVjJkTW41UEN0akZhNnlCRXlNXzFHWGFFaW13WWo1OEg3VzI5dXhVRE11ckxleHlZWnl6Z0p5NTVFRTkyNkx2YVAxYkk4empCcTZPRXhyZENGaF9LNkRnbU9DamJOZi1IRlZ4VXFGRHJPaWtmMHZFbjR4Zy1yN0lrTmdn?oc=5",
+     "source": "Arageek",
+     "time": "18:43",
+     "note": "Arageek: Egypt's iSchool lands a $408K Hub71 package in Abu Dhabi for AI education."
+    },
+    {
+     "title": "Saudi healthtech Wafi Health attracts angel investment to accelerate expansion",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUVBLUdkNDYtMVlWeDk4UkdRb3FNOTFWaGNhREpWSWNaNDVlcDRwZkFsWUR3eC0xTTNtZUxnYmctbG1IX0prYWVtZnZEWHBuMmxKWUhWWHhSTjdsRVJnUi1XekRTWjBNVm5WUVVZTXRzakFLRTB5ZzcwazBMOUd5bXpEdTBGLWJUTE5DVERNV3Q1Z3Ruc2NXOEVVYnRiVTZia3lPOFBwd04?oc=5",
+     "source": "Wamda",
+     "time": "18:02",
+     "note": "Wamda: Saudi healthtech Wafi Health raises angel investment."
+    },
+    {
+     "title": "UAE-Based RADX Closes 2026 With AI Milestones and a Global Expansion Strategy Targeting 52 Countries",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRml5QWt1dEhFdWg5ZWFNY0VkNnR2MU1jTDFwWEtteFUtY1dOeHlySmJMd2dkTkZCVVdUWHYxUlVwZU5CWkwtXzVXUUNMdWNXS212Z2FQSXdOZU5qTXNLT015NjI3T3JuMmZaMmxTRHVXTkl6WTctdWY0U1ZPZTVINzFFemNVVzFoQ01IM2pOZm9UTWNpdTZxV3hBa1R3VXpnSll4MGxnN0NzRDlZUWtaS2wtWmYxYjZJODdMUm5SNktYU3dIaU13dzlhSGZRNk1MdlhXaXcyU3JkclE5WU5wU0lJNml3bnBIaWtJdg?oc=5",
+     "source": "The Detroit News",
+     "time": "23:27",
+     "note": "The Detroit News: UAE-based RADX targets a 52-country global expansion."
+    }
+   ]
+  }
+ ]
+}

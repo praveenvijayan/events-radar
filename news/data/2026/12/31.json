@@ -1,0 +1,159 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T02:00:16.714832+00:00",
+ "themes": [
+  {
+   "title": "Google confirms Gemini 4 code theft in Christmas breach",
+   "signal": 65,
+   "summary": "A hacker breached one of Google's cloud-testing environments and made off with source code for the Gemini 4 Hydrogen and Gemini 4 Carbon models. Google confirmed the incident publicly, and security experts are treating it as a bellwether for model-IP protection across the industry.",
+   "angle": "Model source code is now a first-class corporate secret that requires datacenter-grade containment.",
+   "items": [
+    {
+     "title": "Hacker steals Gemini AI code, alarming security experts",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-30/hacker-steals-gemini-ai-code-alarming-security-experts-video",
+     "source": "Bloomberg Technology",
+     "time": "20:23",
+     "note": "Copies of Gemini 4 Hydrogen and Carbon code stolen from a cloud-testing env."
+    },
+    {
+     "title": "Google confirms Gemini AI code theft in Christmas cyberattack",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEV4VWNsMllieDQ3MklVRDRNUVc4UTFpVFJkc21YRVBadEdWQm1IcDlRMVRDUVo2aEJ0R0hQeTkxZzRnUzlfa0VXVDYxaVRqM3N2ZnI2OFJBRnlEVnNrNlk0OG10QlloVnlMa1dPRWJ6Y3ByaWpjbHV0b1Q3X3J3WmVxMTY4NzRIbm4tcmlveXNLRjIxLW8zQ0lrR0RwS0pSM2RZaWhwQjMxV2FuNHc?oc=5",
+     "source": "Gulf Business",
+     "time": "08:39",
+     "note": "Regional business outlet carrying the confirmation."
+    },
+    {
+     "title": "The Google Model Hack Should Spur Better Security, Experts Say",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFVNTXlfd0Fsem94ZTIyLUk1S2QtS3JaX2lCSTNLT0J0aDF5VThyVXh5a0FzelJrVnY1ekpFdnR5Um8weTZvU1J2enMzalh0TExnNkJWd2I0X2Q3SXVabEpmdjRMdlkwbG5MUE1oMXJrdUNoOEVVM2VNbEpuZHR6SmJVdTJqcktERGpsZW1LejNFYnVWMG03SnQ2Z21xX3I5N0NlNTNR?oc=5",
+     "source": "The Information",
+     "time": "15:01",
+     "note": "Industry experts call for stricter model-IP security posture."
+    }
+   ]
+  },
+  {
+   "title": "AI capex supercycle: $1.2tn hyperscaler spend, Oracle $16B chip deal",
+   "signal": 65,
+   "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle are on track to spend roughly $1.2 trillion on capex in 2027, expected to exceed the rest of the S&P 500 combined. Oracle is separately raising up to $16 billion to buy OpenAI's Jalapeño chips, per The Information, sharpening the contest for compute supply.",
+   "angle": "Capital concentration in five firms is the defining constraint on AI supply, not demand.",
+   "items": [
+    {
+     "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+     "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "2027 capex for the five to surpass the rest of the S&P 500 combined."
+    },
+    {
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+     "source": "Reuters",
+     "time": "13:31",
+     "note": "Debt-funded chip purchase signals escalating balance-sheet competition for compute."
+    }
+   ]
+  },
+  {
+   "title": "Saudi & UAE advance state-led AI and digital infrastructure",
+   "signal": 60,
+   "summary": "Saudi Arabia ranked second globally in data-center market attractiveness and pushed its government digital-transformation index to 90.46% with 30 entities at top maturity. The UAE is piloting an AI platform for labour-market forecasting, extending state-led AI adoption into workforce planning.",
+   "angle": "GCC sovereign AI is scaling past pilots into measured national KPIs.",
+   "items": [
+    {
+     "title": "Saudi Arabia Ranks Second Globally in Data Center Market Attractiveness",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xeVBKMnR5UFZHRTdIYnU4aW84ZDFBM2NTRUNwMlQtVUZBTTdmdkdwZzJPOUhQYVctTF9WVzdJNmEzemcxZlRfRV9R?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "time": "21:06",
+     "note": "SPA ranks the Kingdom 2nd globally for data-center attractiveness."
+    },
+    {
+     "title": "Saudi Arabia's government digital transformation index rises to 90.46 percent in 2026",
+     "url": "https://economymiddleeast.com/news/saudi-arabias-government-digital-transformation-index-rises-to-90-46-percent-in-2026-as-30-government-entities-reach-top-level/?utm_source=rss&utm_medium=rss&utm_campaign=saudi-arabias-government-digital-transformation-index-rises-to-90-46-percent-in-2026-as-30-government-entities-reach-top-level",
+     "source": "Economy Middle East",
+     "time": "15:55",
+     "note": "30 public entities hit top Qiyas maturity level."
+    },
+    {
+     "title": "UAE to pilot AI platform for labour market forecasting",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2cnRsV3JSMWVGYklheUV5QUlpUWo0S25HRlhubkh3eFdHZUE4ejluUFZ2SVdpVTk1aU93aFV4N3VJRUtCcDdrYm9fZkItdWhtRFJfX2IyQ3lKTDdnVG0wQzJBMHAtcU5URjFCMi1mS29MYndw?oc=5",
+     "source": "Digital Watch Observatory",
+     "time": "12:37",
+     "note": "State AI applied to workforce planning and skills forecasting."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic disables hidden Claude tracking tool after backlash",
+   "signal": 55,
+   "summary": "Anthropic switched off a previously undisclosed tool in its Claude desktop app that collected information about users' computers, after its discovery drew spyware accusations and cancellations. It lands days after reports that SpaceX and Tesla lost Anthropic access over improper model use, straining trust on data governance.",
+   "angle": "Model-access and client-data governance are becoming Anthropic's largest reputational risk.",
+   "items": [
+    {
+     "title": "Anthropic Pulls Hidden Tracking Code After User Backlash",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+     "source": "Bloomberg Technology",
+     "time": "18:08",
+     "note": "Undisclosed desktop data-collection tool disabled after spyware claims."
+    },
+    {
+     "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+     "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+     "source": "Axios AI+",
+     "time": "02:28",
+     "note": "Subscription cancellations follow the disclosure."
+    }
+   ]
+  },
+  {
+   "title": "AI warnings accelerate the move to post-quantum cryptography",
+   "signal": 55,
+   "summary": "Fresh US government warnings, led by an NSA push to accelerate encryption upgrades, plus a joint Anthropic/OpenAI statement argue that AI progress is speeding the timeline for cracking today's public-key crypto. Enterprises face a multi-year migration window that is now closing faster than budgeted.",
+   "angle": "Post-quantum migration is a board-level compliance deadline, not a future R&D line.",
+   "items": [
+    {
+     "title": "AI Warnings Trigger a Push to Replace the World's Cryptography",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/ai-warnings-trigger-a-push-to-replace-the-world-s-cryptography",
+     "source": "Bloomberg Technology",
+     "time": "11:00",
+     "note": "AI-driven threats thrust cryptography replacement into the spotlight."
+    },
+    {
+     "title": "US urges companies to accelerate efforts to upgrade encryption",
+     "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "22:27",
+     "note": "NSA warning cites AI cracking internet-security underpinnings."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Both labs flag accelerating risk to current cryptographic standards."
+    }
+   ]
+  },
+  {
+   "title": "Big Tech AI CEOs summoned to February House hearing",
+   "signal": 55,
+   "summary": "CEOs of Anthropic, OpenAI and other leading AI firms are set to testify before the US House in February, adding a second front to 2027's regulatory calendar alongside the new US chip-export law. GCC allies are being forced to pick a side as that law reshapes access to advanced chips.",
+   "angle": "2027 regulatory calendar is set; GCC chip access is the geopolitical flashpoint.",
+   "items": [
+    {
+     "title": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpuaWlXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5",
+     "source": "The Information",
+     "time": "20:02",
+     "note": "AI lab CEOs face congressional grilling in February."
+    },
+    {
+     "title": "Middle East allies face a choice on China as new U.S. chip law looms",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjFTenhoTDAxaGc5WnpLV29wV1lRSjhNUzZxeTg5a2FGS052SGJaNmhOaTVRTUxrRC1RVjNZckRSWGNxbnJfaUFxUEtncDN2cElXNmd0dlhCdk5FaXlRMkswVlphT1JxMFZhd3B0ZV93bUZtSkRfZUdIQ21zRUJKSzNyVWtpRElnWGwzdHFmN1lvbURuOWNfYnpOS0hCaG10cHgzcFBiRU9ab3cy?oc=5",
+     "source": "Washington Times",
+     "time": "22:04",
+     "note": "US chip law forces Gulf allies to choose between Washington and Beijing."
+    }
+   ]
+  }
+ ]
+}

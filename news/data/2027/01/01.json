@@ -1,0 +1,314 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T02:00:15.042908+00:00",
+ "themes": [
+  {
+   "title": "AI-driven cyberattack wave reaches emergency scale",
+   "signal": 68,
+   "summary": "Virginia became the fifth US state to declare an emergency after attacks on social-services and wildlife agencies, and the NSA issued a rare public warning on AI's threat to digital security while urging a shift away from encryption methods most vulnerable to AI. Retail, healthcare and utilities are all reporting AI-accelerated intrusions, making this a board-level resilience question.",
+   "angle": "Treat AI-era cyber defence as a P&L line item, not an IT ticket.",
+   "items": [
+    {
+     "title": "Virginia Is Fifth State to Declare Emergency After Cyberattacks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
+     "source": "Bloomberg Technology",
+     "time": "01:43",
+     "note": "Fifth US state to declare emergency after AI-linked attacks, per Bloomberg."
+    },
+    {
+     "title": "NSA issues rare public warning on AI's threat to digital security",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
+     "source": "PBS",
+     "time": "03:55",
+     "note": "NSA issues a rare public warning on AI's threat to digital security."
+    },
+    {
+     "title": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXdGSmt3dDNlUXFVdEpjZm9TWjA2OE9ZZWdRdUVOZGJhS1d2c1h1R1UzdWpJTlRNY3VWNDRsUWFhU3BqZ0JZMTkwclZzM1l4N2hOYmE5czZsbEFHNHpPRVBaN2NrSS1wR0lFRG5rRTlTZUJXS05RdmFDV28yRnhPbEtZVHc4VFZWdHJxLTAzejUyMGdoamo5OVJWOWZtdl9w?oc=5",
+     "source": "The Information",
+     "time": "06:04",
+     "note": "NSA urges urgent switch from encryption methods most vulnerable to AI."
+    },
+    {
+     "title": "Singapore Healthcare a Key Area of Cyber Attacks, Minister Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
+     "source": "Bloomberg Technology",
+     "time": "09:45",
+     "note": "Singapore health minister says attackers used AI for faster, stronger strikes."
+    },
+    {
+     "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+     "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+     "source": "FT Technology",
+     "time": "10:00",
+     "note": "Woolworths lost A$650mn in Christmas sales after hacks forced online shutdown."
+    },
+    {
+     "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWW9neUlUOFVzQnVkSkVpU2xmX3p1c21tX0RIZXd2M1EwdnBnNHhnaUxVc0lYcmlMVzc1czl0LXhQOTl4TTZOVUZCdEVTWHdobVlUOVQ0czRnTC1iMEdGXzdTZXNpODhTdWZ1TkR5dGxHcmd6ZUR6Mm5Fd0Q0VllUTGU1TXJVb2xkejI2QVlBNFRoOTJ5dU5MaS1tZG45ZzR2Q0J5c19YUQ?oc=5",
+     "source": "The Information",
+     "time": "21:30",
+     "note": "Exclusive: Datadog breach gave hackers access to partner data, per The Information."
+    },
+    {
+     "title": "Top Africa Water Firm Sees Cyberattacks as Biggest Risk",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/top-africa-water-firm-sees-cyber-attacks-as-biggest-risk",
+     "source": "Bloomberg Technology",
+     "time": "13:57",
+     "note": "Africa's largest bulk-water supplier ranks cyber attacks top strategic risk."
+    }
+   ]
+  },
+  {
+   "title": "GCC: security, data ownership and free-zone rules for AI era",
+   "signal": 62,
+   "summary": "Regional CIOs enter 2027 facing a new threat stack - deepfakes and rogue agents in the UAE - while Saudi businesses confront uncertainty over who owns AI training data. The UAE's financial free-zone law took effect 1 January for DIFC and ADGM, and the renamed National Telecommunications Authority signals a sharper regulatory posture.",
+   "angle": "GCC data governance is moving from aspiration to enforceable rule.",
+   "items": [
+    {
+     "title": "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGdzUURERWpnTWRmNzh6cmp3bUVYU3o4T1JnbnZiWUpaSGVqeFFEc2hvWlBDTWFJXzRuV2ZfWU80cDkyQ25UU3cwZ1d3azBIQms2OUl2VWJZcTBtdXdKX2RRNFZXY1RPbTVvTkU3eDZvYVp6UFZqNHRSVjJvcVY3LU9IMjhhbEh6TzA2QVBySWoybkFUNlh4TGhYNWtmamgxbWlZVlNhajF6MHN6Ri1WMVhteU9qekNYcm9TNkZITlhUNVZvbWJSSnRuTVRWZnpDejdLOFYzMlhQOEZmekFyTWtfeDAzdw?oc=5",
+     "source": "The National",
+     "time": "07:37",
+     "note": "UAE businesses face deepfakes and rogue AI agents as top 2027 threats."
+    },
+    {
+     "title": "Saudi businesses face new questions over AI data ownership",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1U3WWVLSDVvNUcwOTI2bHlTOTBHd1ExN0xfVTZUcWltWUxkZGJVbkJQSEJhN3NHMF9VMTR2T0ZRVHRuR2EyOXZzemV1WEx1RmNfVnF6cVVnOWNUV0YwMUUyM2ttMWhxa3Z4czJPdzBueC10UG1FR0tIMDJGT3hnbHZPWVh2Tm8wQmZmcnZoa0JqYjg0dVg4YUs1WEJOSkprYnc?oc=5",
+     "source": "Arab News",
+     "time": "22:13",
+     "note": "Saudi firms face fresh questions on AI training-data ownership, per Arab News."
+    },
+    {
+     "title": "UAE Financial Free Zones Law: What Changes for DIFC and ADGM Firms on 1 January 2027",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2hYaF8zb3VIS0ZUNXZLSmJYWXdMNDdpRThLS2NCcXhwQVVOV09ndDRTbGMwY1JEbTF3UTM4clJiTGZUVDlLQ2VYcXliSmx5eWNCdEMyaXo1Q0VtcGFtaXhGa0pFdHpRYkVYbk1rTDhaMktNMHpnOV9DdTJ0elhKM2t2N18?oc=5",
+     "source": "Legal Desire",
+     "time": "19:19",
+     "note": "Financial free-zones law changes apply to DIFC/ADGM firms from 1 January 2027."
+    },
+    {
+     "title": "UAE caps 2026 with healthcare advances in preventive care, agentic AI and 32.58 million unified medical records",
+     "url": "https://economymiddleeast.com/news/uae-caps-2026-with-healthcare-advances-in-preventive-care-agentic-ai-and-32-58-million-unified-medical-records/?utm_source=rss&utm_medium=rss&utm_campaign=uae-caps-2026-with-healthcare-advances-in-preventive-care-agentic-ai-and-32-58-million-unified-medical-records",
+     "source": "Economy Middle East",
+     "time": "16:24",
+     "note": "UAE healthcare 2026 wrap: preventive care plus agentic AI; 32.58M unified records."
+    },
+    {
+     "title": "AI platforms emerge as a new advertising channel for UAE businesses in 2027: ROSA eSolutions",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWU1lT211OVNiSjZOMldybGFoc0FVR19GemJHZ1ZRRFluRDVLcHJZZHF1clZXdm50WTFyUFhGaG1BNzVSX29GQ2Q2YlREMXlCbVlUYnF2clFKUTd0LUJwRldwSmdmNDh4ZUY3M2pid3VYZ1ptNVdjSW91NlVWY3ZaMTUtRFZ1TFJaU2lqVV9wZDNnMlgwSE5JRXBTSHREZ1NkaXpGbExtbjVhSGdrbU9odW9yR2k4Ym56S2tXTjVfbU1tdG5tNnlrNkJtTWNablJVZG5QbjVfN3lmeTl2Q2xiaWFlSkw0cUNBdmRN?oc=5",
+     "source": "Zawya",
+     "time": "11:46",
+     "note": "AI platforms become a new ad channel for UAE businesses, per ROSA eSolutions."
+    },
+    {
+     "title": "UAE renames TDRA as National Telecommunications Authority",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWhfRktOdThOUTZxck5NWWxycTllbnNKeUMxcXJ3Z0g2TVN5NnNfVFFfOVhQNExnUlNEakJ2T1BBeHVMTEE4NWUzaGs2eVdfMVJjU2lyTzFjSmx2bDdFVGR2ejBfUTR2cXpZMWo0aENQNzdkT205NDFybFY2SUNHVFVjQi1KbThTN3kyUVlqd2owMTRH?oc=5",
+     "source": "SatellitePro ME",
+     "time": "20:21",
+     "note": "UAE renames TDRA as National Telecommunications Authority."
+    },
+    {
+     "title": "PwC appoints Muzammil Ebrahim as Partner for Data & AI",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDNVTERnWHFtQWkzTFVGbl9qejVZdl9KQ3VvWWVSY25jMEUyWWNIUUJDdEI4Sy1Wb19rNURaLXQwNkZ5b2VpLWZFNDFSejFmc3NhWEFJNEJpS0RpeVc5eFZFX28tVnRaeGNSU0JGOUZxTmVENWZ6WnM0bXd5UGNiU2pHVjgxSk1iMkN0dmhzS3QyMHMxWGU3UDVR0gGfAUFVX3lxTFAxX2RSODd1TmpBcTJtZDRWX0dRTWNaUTBHVDQ5UG9FUUFfOG8tZ3lGNXV1eTl5NFozX09oZVpFS1pINll0MXZFTEVqYmhUTUZKZGRBYi0yZ19VVTJrRHRZOC1yeHpiQXloMWFVa3VxTlhWRnlwbFFGX0ktYzlyS2RsSVUwOWNKNjZfdGtid0hpR0FhSjl3UTJPeHFpbE4wcw?oc=5",
+     "source": "Consultancy-me.com",
+     "time": "15:56",
+     "note": "PwC appoints a Data & AI partner in the region."
+    }
+   ]
+  },
+  {
+   "title": "Frontier labs go on security footing",
+   "signal": 61,
+   "summary": "Anthropic says it blocked hacking attempts and is making cybersecurity its top priority for 2027, soon after Google disclosed the Christmas theft of Gemini 4 code. The pair also issued joint statements on cryptography and post-quantum transition, signalling that code theft and crypto risk are now shared strategic problems for frontier labs.",
+   "angle": "Code theft at one lab is a supply-chain risk for every enterprise on that stack.",
+   "items": [
+    {
+     "title": "Anthropic blocks hacking attempts following Google AI code theft, makes cybersecurity top priority for 2027",
+     "url": "https://economymiddleeast.com/news/anthropic-blocks-hacking-attempts-following-google-ai-code-theft-makes-cybersecurity-top-priority-for-2027/?utm_source=rss&utm_medium=rss&utm_campaign=anthropic-blocks-hacking-attempts-following-google-ai-code-theft-makes-cybersecurity-top-priority-for-2027",
+     "source": "Economy Middle East",
+     "time": "14:59",
+     "note": "Amodei confirmed Anthropic thwarted breach attempts; security top priority 2027."
+    },
+    {
+     "title": "Google discloses Christmas theft of Gemini 4 code",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVmYzSkpzdkdURThLVTFsZXYyQ2ttaXFWczI5cHhvNlRTVlEzUFEzbDRac3h4aEVLeGVmUlM3SVdJVDl0VHJFczdPWXNMUzg3dG9kREU0SnJ4aG5WUVRleEpFQTFYbzNUdjFkdTc3bVQ4cC1xNGc?oc=5",
+     "source": "The Rundown AI",
+     "time": "02:03",
+     "note": "Google disclosed the Christmas theft of Gemini 4 code, per The Rundown."
+    },
+    {
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic and OpenAI issue a joint statement on cryptography advances."
+    },
+    {
+     "title": "Joint statement on transition to post-quantum cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Joint statement from Anthropic and OpenAI on the post-quantum transition."
+    },
+    {
+     "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWJNd0hsZkxTeWRadWdod0JqczMzNmVEU1FhRjFhMXZZUXBsR3A1OXVKYjBBRE9rd25RekVfQnpqR09Pczc2SGVpbGNnWTM1UDN5Tk15elRoZFlmTHoyR2tTOXRLcU56YkRPUG9ucEZnRkZLcW1EMXBOemlvWTFzUDFMR2x5VmRoU29SSEFRY255ZHAzdTRuSlBBLWV4T1FYZV90c0xxSDhsbGNOWHc?oc=5",
+     "source": "Windows Forum",
+     "time": "10:21",
+     "note": "DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon."
+    }
+   ]
+  },
+  {
+   "title": "Frontier model race: Grok 5 climbs, Claude 5.6 lands",
+   "signal": 58,
+   "summary": "Grok 5 beta ranks fourth on the Artificial Analysis index behind Anthropic and OpenAI models, and Anthropic introduced Claude Opus 5.6 and Sonnet 5.6. Musk is claiming Claude taught Grok to code; the competitive centre of gravity keeps shifting as agents, not just benchmarks, decide which model enterprises standardise on.",
+   "angle": "Model choice is becoming an agents-first decision, not a benchmark one.",
+   "items": [
+    {
+     "title": "Grok 5 ranks fourth on Artificial Analysis index, behind only Anthropic and OpenAI models",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnktUDA2eHZrQUJLVXp6UGVPd2M3MHFwWmIxQmhkTVhoaWNhR0VNT0g3NmdTb1JXc1RqME5ZSUZyeDd4bU9BQVdsMU5Xbkk0QV9kZWNTMWNNUkQ1b2FVMnV1Z05oX2l2RWpPTC1LZWlBSE9FZk5qRGhjV2pXTVNzSmZVTmU3Y2VmYkhidi05MFViNjlOZDZ6WXdqdVN3V09CaUxpSVl1VDVCNFE0enQxRUcwWGZyUQ?oc=5",
+     "source": "Arageek",
+     "time": "03:30",
+     "note": "Grok 5 beta ranks 4th on Artificial Analysis, behind Anthropic and OpenAI models."
+    },
+    {
+     "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+     "url": "https://tldr.tech/ai/2026-12-31",
+     "source": "TLDR AI",
+     "time": "04:00",
+     "note": "TLDR AI's Dec 31 roundup: Grok 5 beta, Anthropic security push, Qwen-Image-3.5."
+    },
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6."
+    },
+    {
+     "title": "16 hours ago 😺 Did Claude teach Grok to code? Here’s what Musk says",
+     "url": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
+     "source": "The Neuron",
+     "time": "",
+     "note": "Musk weighs in on whether Claude taught Grok to code, per The Neuron."
+    }
+   ]
+  },
+  {
+   "title": "2027 outlook: more agents, IPOs and wake-up calls",
+   "signal": 56,
+   "summary": "Bloomberg predicts more agents, IPOs and wake-up calls in 2027; Gary Gensler notes just three names - SpaceX, Anthropic and SK Hynix - drove roughly 80% of IPO dollar volume. The FT expects AI gadgets to hit the physical world and the shift to remake jobs, while The Information bets Musk gives up on frontier AI.",
+   "angle": "2027 is the year promises get priced, and some get broken.",
+   "items": [
+    {
+     "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+     "source": "Bloomberg Technology",
+     "time": "01:00",
+     "note": "Bloomberg's five predictions for AI in 2027."
+    },
+    {
+     "title": "Gary Gensler on IPO Market Outlook for 2027",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-on-ipo-market-outlook-for-2027-video",
+     "source": "Bloomberg Technology",
+     "time": "00:50",
+     "note": "SpaceX, Anthropic, SK Hynix drove ~80% of 2026 IPO dollar volume, per Gensler."
+    },
+    {
+     "title": "The AI Shift: Our predictions for impact on jobs and work in 2027",
+     "url": "https://www.ft.com/content/aacdf003-92ee-4454-9690-84b275501411?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "19:30",
+     "note": "FT predicts AI's impact on jobs and work in 2027."
+    },
+    {
+     "title": "2027 will be the year of the AI gadget",
+     "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:00",
+     "note": "OpenAI, Apple and start-ups to unveil physical AI assistants this year."
+    },
+    {
+     "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQndieTU4cDM5OUZKblNOb3BiXzFYMzJWdUNWV0ZReWdWNmhzUGdFdWFXQkFyZzNGT0sxeFJiZUJqMmZjcGVZMDBXS3kzNzI2MG51MnhRYS04NEtvaW9SZXQ0aXFVWTVlV1pzekpzTFBYUDQ5MmNDQnM1UkdpOFlmTG9zeE80UzZ6bnVB?oc=5",
+     "source": "The Information",
+     "time": "18:05",
+     "note": "The Information's contrarian 2027 bet: Musk exits frontier AI."
+    }
+   ]
+  },
+  {
+   "title": "AI infrastructure: power, chips and grid strain",
+   "signal": 54,
+   "summary": "Xcel Energy signed a 20-year, ~$8bn power deal with an unnamed hyperscaler, and Sandra Rivera (Equinix board, ex-Intel) expects chip demand to stay well ahead of supply through 2027. DeepMind is shipping grid-rerouting tools, and Groq is fighting a $20bn Nvidia licensing lawsuit - power and compute now move in lockstep.",
+   "angle": "Power procurement is becoming the new chip procurement.",
+   "items": [
+    {
+     "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+     "source": "Bloomberg Technology",
+     "time": "17:49",
+     "note": "Xcel's 20-year hyperscaler power deal involves ~$8bn capital investment."
+    },
+    {
+     "title": "AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+     "source": "Bloomberg Technology",
+     "time": "01:13",
+     "note": "Sandra Rivera: chip demand to stay ahead of supply through 2027."
+    },
+    {
+     "title": "DeepMind just built AI tools that reroute power grid bottlenecks",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZUpaMkcyZWFuM2hPWThWMmV6NnA3TE5EXzltWjVwZzQ3LUd1LXRQSUktR1dGZjduUjByVG56VFhITFBxTGM3WUZpUkxHTkp0NFcwTFlZV3hnc0xEZE05dk5ad2xCaVpyR2gxWWVmQVd2V2NRQ2owN0Vsem9BU1hXVGhfRjlyTEo0aUM5R0tfQUh0SUJlSDR3UlBFN251UGdGd3U5bFRyWHhHaDBxRDR5OEU1dURlTVpaYnF1a3F1VG1jOVZhU0dLTVlRRnQxQkNsVDdZc0F3?oc=5",
+     "source": "TechRadar",
+     "time": "04:21",
+     "note": "DeepMind built AI tools that reroute power grid bottlenecks, per TechRadar."
+    },
+    {
+     "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+     "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "21:32",
+     "note": "Groq moves to dismiss a lawsuit over its $20bn Nvidia licensing deal."
+    }
+   ]
+  },
+  {
+   "title": "Middle East security spillover hits AI infra plans",
+   "signal": 50,
+   "summary": "Iran is being cast as a threat to US AI infrastructure across the Middle East, Saudi Arabia is intercepting Houthi missiles with an oil pipeline due back online within days, and China is making inroads into the US-led Gulf security order. Geopolitical escalation is a first-order variable for AI data-centre siting in the region.",
+   "angle": "AI infrastructure location decisions now carry a security-risk premium.",
+   "items": [
+    {
+     "title": "Why Iran is threatening US AI infrastructure across the Middle East",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV0dxV2ZCOFNXUjBSUlV0S1Q4dEU1Z2k2WHBjaTRHWnFvcW5oNk41bnd0RDFyT3dROFAzUTY5MnV2YTZseUFDVlJkWXIzTDZCU0RSMUtJMEFPUm84RmY1YndvcWt5eFc3YXViVkJpOE9wSnBCbVQtUXlLLVNjLVlTWlQzdi1CX0ZVZUFEM0U4bmVweURCQ1lJYjE2ZXA2dndpMzJpQQ?oc=5",
+     "source": "The Business Standard",
+     "time": "12:11",
+     "note": "Analysis: Iran's threat to US AI infrastructure across the Middle East."
+    },
+    {
+     "title": "Houthi Blitz Leaves Saudi Arabia Exposed, Iran Emboldened",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUDVfOG4tdHpWQnpGODVTUXMzdTByYUlvMHdvdGZrbTFOM2M1RjExSU5uX3c3bmRNcjNnbDlZU3VhVWc5Y05faHNKLU55cjJrQU5qZk1pX0ZFcUZ1ckJDTDFnbnlUVGFJSDdPak44YWNPS2FxMXNuQWNYZUFhX2VJYnNiNGRQTVk3QlNFbnFEams?oc=5",
+     "source": "EnergyNow.com",
+     "time": "19:27",
+     "note": "Houthi strikes leave Saudi Arabia exposed, Iran emboldened, per EnergyNow."
+    },
+    {
+     "title": "US Energy Chief Says Saudi Arabia Oil Pipeline Should Be Back Online Within Days",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVFfQURsRkJaa0lKTlJKRHN1WFlyNlgwSnZScEFqTW95MlJWTW9MT240ZXUzYjNnRTAzblVqSEhkX0xQaFVpSWpkbm9md1Y5MUNUMEY2c0tmUXNrZjdvT2dTa21xQ1o0ZVRYcHFJTTVlVk1sbXBVZm01d3FWd0FCdUo4WC1OS1VGaGMxcDRsc1ZwaGFYZ1ZEQmt6aEQzUXhuLUxtOGtBTjlOU2FnVDhRQQ?oc=5",
+     "source": "EnergyNow.com",
+     "time": "19:04",
+     "note": "US energy chief expects Saudi oil pipeline back online within days."
+    },
+    {
+     "title": "“The Iran War Has Changed Gulf States’ Diplomatic Calculations”: China Makes Inroads into the US-Led Middle East Security Order",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BNkhyUmUwYTJXZjJIeHU5UDZKblk4bUVDN1FtRVpUT0d3VnlxR1hQQnNyak5EWmFrQ0tiamV6ZUdJSEtSdFVSV0R0aWV1QlFCbHNrQ0lIOA?oc=5",
+     "source": "economy.ac",
+     "time": "03:45",
+     "note": "China makes inroads into the US-led Middle East security order."
+    }
+   ]
+  }
+ ]
+}

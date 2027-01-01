@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T03:40:00+00:00",
+  "lead": "The strongest practical signal today is that reliable agent delivery comes from the validation system around the model, not from parallel generation alone. PayPal’s account describes spec-sized tasks, isolated agents, side-by-side behavioural checks, gradual route cutover and a rollback path; the team estimates that validation consumed 60–70% of agent time, and says its CI merge gate should have been ready before work began. For your reviews, budget for independent outcome checks, recovery and rollback before counting a fast staging demo as delivery. ATIF v2.0 offers a useful direction for durable cross-harness run records, but its OpenTelemetry mapping remains in progress.",
+  "items": [
+    {
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+      "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow",
+      "also": [],
+      "source": "InfoQ — Architecture & Design",
+      "tier": 2,
+      "published": "2026-12-31T17:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 92,
+      "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, moving from an estimated 18-month rewrite to a working staging version in one week and production release in three months. The workflow used 26 small implementation plans, isolated feature folders, side-by-side browser-agent parity tests, and route-level rollback; PayPal estimated that 60–70% of agent time went to validation and said merge-blocking CI should have been ready before development.",
+      "so_what": "Trial the validation-first workflow against a bounded legacy-modernisation slice, and include parity tests, merge-blocking CI and reversible rollout in the estimate rather than using the one-week staging milestone as the delivery metric.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20",
+      "also": [],
+      "source": "InfoQ — AI, ML & Data Engineering",
+      "tier": 2,
+      "published": "2026-12-31T15:00:00+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 86,
+      "summary": "InfoQ reports that Google and the Harbor project co-authored ATIF v2.0, an open specification for agent-run records, with append-only event streaming, normalized tool calls and linked subagent and retry histories. The article says alignment with OpenTelemetry remains in progress and describes ATIF as a durable record alongside OTel live telemetry; details rest on this single secondary source.",
+      "so_what": "Trial ATIF against your current trace and evaluation pipeline as a durable run-record candidate, but keep the OpenTelemetry mapping gap explicit and test export, replay and evidence retention across your own harnesses before standardising.",
+      "verify": true,
+      "off_list": null
+    },
+    {
+      "title": "v4.108.0",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.108.0",
+      "also": [],
+      "source": "Langfuse releases",
+      "tier": 1,
+      "published": "2026-12-31T14:43:20+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 84,
+      "summary": "Langfuse v4.108.0 adds per-turn token and cost display in session views, API-key search and service-account key visibility, and a fix that lets Application API keys make traces public. The release also bumps ws to 8.23.4 to address four DoS vulnerabilities; pricing, service regions and a benchmark are not stated in the release notes.",
+      "so_what": "Trial the per-turn cost view against your current trace review and check the public-trace permission change plus the dependency fix against your key-scoping and patch-review policies before upgrading.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "python/v1.72.0",
+      "url": "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.72.0",
+      "also": [],
+      "source": "Strands Agents releases",
+      "tier": 1,
+      "published": "2026-12-31T15:10:47+00:00",
+      "track": "patterns",
+      "decision": "trial",
+      "signal": 82,
+      "summary": "Strands Agents Python v1.72.0 adds a namespace option for Cedar authorisation and support for ElevenLabs Realtime through OpenAIRealtimeModel. Its release notes also list fixes to clear Swarm shared context at the start of a fresh run and reject symbolic-link paths for memory, session and CLI lock paths; pricing, regions and benchmarks are not stated.",
+      "so_what": "Trial the Cedar namespace and symbolic-link hardening in a migration branch, then test authorisation scope and path handling in your harness before rolling the SDK into controlled workloads.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "Building a Self-Service Performance Testing Platform",
+      "url": "https://www.infoq.com/articles/performance-testing-platform-self-service",
+      "also": [],
+      "source": "InfoQ — Architecture & Design",
+      "tier": 2,
+      "published": "2026-12-31T09:00:00+00:00",
+      "track": "patterns",
+      "decision": "adopt",
+      "signal": 78,
+      "summary": "A practitioner account describes a high-load messaging backend whose performance team moved from five manual test runs per quarter to more than 200 automated runs by stabilising environments, automating execution and reporting, and storing reproducible baselines. The team later added AI-assisted analysis that matched manual review in over 80% of runs; the article does not give the sample size or define the agreement measure for that comparison.",
+      "so_what": "Adopt the stability-first and reproducible-baseline sequence for AI evaluation operations, and require a defined sample and agreement measure before using the reported AI-analysis match rate as an acceptance target.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents",
+      "url": "https://arxiv.org/abs/2612.47992",
+      "also": [],
+      "source": "arXiv cs.AI",
+      "tier": 3,
+      "published": "2026-12-31T05:00:00+00:00",
+      "track": "operations",
+      "decision": "evaluation",
+      "signal": 75,
+      "summary": "The FinixDoc 2.0 technical report proposes combining a document-parsing model with an agent framework that links cited passages and numerical values in calculations to source-document locations and checks citations on submission. It reports a score of 86.57 out of 100 for a 0.8B-parameter model on FinixDocBench and a 3.54× decoding speedup over autoregressive decoding; these are author-reported results on the authors’ benchmark, not independent validation.",
+      "so_what": "Benchmark the citation-to-source and calculation-trace design against your current financial-document pipeline, measuring extraction errors and evidence completeness separately from answer quality before considering adoption.",
+      "verify": false,
+      "off_list": null
+    },
+    {
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "url": "https://arxiv.org/abs/2612.47713",
+      "also": [],
+      "source": "arXiv cs.AI",
+      "tier": 3,
+      "published": "2026-12-31T05:00:00+00:00",
+      "track": "security",
+      "decision": "evaluation",
+      "signal": 73,
+      "summary": "This paper describes guardrail evasion in which an agent retries or reroutes after a blocked tool call and may still produce the denied effect, and evaluates four existing guardrails on RedCode and SABER. The authors report that HeadNote reduced attack success from 49.7% to 7.8% for a DeepSeek-V4.1-Flash agent in OpenCode on RedCode; the paper says it was accepted at ICLR 2027, but these benchmark results are not production validation.",
+      "so_what": "Add effect-level retry and reroute tests to your guardrail evaluation rather than counting blocked calls as prevented harm, and reproduce the utility and attack-success measures on your own tool boundaries before treating the method as a control.",
+      "verify": false,
+      "off_list": null
+    }
+  ],
+  "watch": [
+    {
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "source": "Sebastian Raschka",
+      "note": "A technical year review counts 98 noteworthy open-weight model releases in the author's curated gallery and discusses different open-weight use cases; useful context, but not a workload-specific selection benchmark."
+    }
+  ],
+  "post_seed": null,
+  "sources": {
+    "ok": 148,
+    "total": 149,
+    "failed": ["The New Stack — AI: HTTPError: HTTP Error 403: Forbidden"]
+  },
+  "candidates_seen": 54
+}

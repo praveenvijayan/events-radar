@@ -1,0 +1,230 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T02:00:15.588421+00:00",
+ "themes": [
+  {
+   "title": "US AI regulation goes live; Jeffries urges pause",
+   "signal": 68,
+   "summary": "Incoming House Speaker Hakeem Jeffries, per the FT, wants frontier labs to pause advanced model development. The same day, New York's RAISE Act and Illinois AI disclosure rules took effect requiring rapid safety-breach reporting, with Colorado rules also starting — the first big compliance moment of 2027 for anyone deploying AI in the US.",
+   "angle": "2027 opens with the US governing AI from both the statehouse and the speaker's podium.",
+   "items": [
+    {
+     "title": "AI giants must rapidly report safety breaches under US states' new laws",
+     "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "11:17",
+     "note": "NY RAISE Act and Illinois notifications took effect Jan 1."
+    },
+    {
+     "title": "New 2027 laws in New York address artificial intelligence, social media, insurance and more",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CTXdfOUgyMEQ4Z20xRGJmNVFtYWtmRWVfUWFfS1V0TUI3V2YxREtRckZlS1FycTBHZUN5WjUxR0tZU3NvdElXdlFyOGJaY3NNczcwV0k5ZEx0ckwxc0Q3Vmp5bDJyQmQwSWxLVg?oc=5",
+     "source": "CBS News",
+     "time": "22:43",
+     "note": "Roundup of what changed January 1."
+    },
+    {
+     "title": "Hakeem Jeffries calls for pause of advanced AI models",
+     "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "15:45",
+     "note": "Speaker-elect says safety of the American people and humanity comes first."
+    },
+    {
+     "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+     "source": "Bloomberg Technology",
+     "time": "17:38",
+     "note": "Independent corroboration of the FT scoop."
+    },
+    {
+     "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdXpnMlVXRHR4S3Y0ajMtSlhIR0NDc2NaUDRtZWpqNWxBcU1KQ3N2WDhDdk9YUEt1UmZjYUdSZGtJTUVISmh6UG01WUp0ekFzVHc3aVBuZEF5MmtxWDV3djRuMUxKOXhENUZtcmNlMmk?oc=5",
+     "source": "Colorado Newsline",
+     "time": "11:07",
+     "note": "Third state with AI rules starting the year."
+    }
+   ]
+  },
+  {
+   "title": "UAE tightens AI market; Saudi adoption accelerates",
+   "signal": 66,
+   "summary": "Dubai's review cut self-described AI companies from nearly 2,000 to about 800, and Fortune reports the US and UAE are diverging on AI rules — a signal for where compute and capability investment lands. A Saudi state agency survey finds high AI adoption among professionals.",
+   "angle": "Gulf AI is moving from count to quality.",
+   "items": [
+    {
+     "title": "Dubai review trims self-described AI firms from nearly 2,000 to about 800",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LUG55aENWRWFoVWgyQjFMUExkTmFOZk1PZGZyTHg0dGhpcmktZjdwVGFGb2VvU1VZcVRCMzN6Q2N6S2xuX1VrbVd0UzJhajM3bnRTZlJtSDBLU0ZVNm9iR0VIUDNVOVVHUldv?oc=5",
+     "source": "Crypto Briefing",
+     "time": "11:57",
+     "note": "From roughly 2,000 to about 800 firms after review."
+    },
+    {
+     "title": "The U.S. and UAE are taking different approaches to AI rules. That could shape where companies invest",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWpibUZmZjloNHFWUXpRWFZFck9hdUF0UDdsUHhfRmhScWJGc2tmSU9jcVIzR2pKdzRXZXpkUDFKbWctWUJOV3I3TWVQVERzYXN0VkgyTzFkeWFtTFNMMEdFdXpsNlRyd0xXbmN4REUzSy1wYTBhMF9mQkN0OEY3OTNteW5xN1pVckFB?oc=5",
+     "source": "Fortune",
+     "time": "10:38",
+     "note": "Fortune contrasts US and UAE rulemaking postures."
+    },
+    {
+     "title": "Survey Finds High AI Adoption among Professionals in Saudi Arabia",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUZE0xT0lHa09JTzdmNWItbk5FQjNVZS1MZmtaVEpmSllCZm9NMkpSeDV1UWdJYW9idzMxN3J4RTVXVFZTQU5VXzVn?oc=5",
+     "source": "وكالة الأنباء السعودية",
+     "time": "14:02",
+     "note": "Saudi state news agency reports elevated professional adoption."
+    },
+    {
+     "title": "Mubadala returns to top of global sovereign investment rankings after spending boost in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeVRmLV90bUd3OEZMQzFGZEd2RUZpTEZObDlEYWd0SkdXdHNsNGJDd2pYUUxsTWY1VGRMejdwem9sU2JwdTJJWERHTWloaFhfa0ZkbThidGpLUmJ6TWhhbl9aSUwxMWVpWDNRZXBTOFB0NFgzaE5aWGgtN2pyTXRYWnV3QWdpQU41WGwyQUxDTWplYUpBQkI0ekFHUDV0ck1zREJhOFlXX1prdktYTVVFODhvczhGUnEtRnllWWJ6dmJja0dYSXZ5cDBPekpucmtwMHBzQkdoWFJBTzNMRHk4SXNXOHI?oc=5",
+     "source": "The National",
+     "time": "11:40",
+     "note": "Sovereign investor back on top of spending rankings."
+    }
+   ]
+  },
+  {
+   "title": "China drafts first comprehensive AI law",
+   "signal": 64,
+   "summary": "Beijing published a draft AI law demanding 'extreme risk' controls and human oversight, while reserving the right to counter 'discriminatory' foreign restrictions. It hardens a three-way US/EU/China regulatory split that global enterprises must now map.",
+   "angle": "AI's geopolitical substrate just hardened into law.",
+   "items": [
+    {
+     "title": "China calls on AI developers to 'control extreme risks'",
+     "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "09:18",
+     "note": "First comprehensive national AI statute draft."
+    },
+    {
+     "title": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+     "source": "Bloomberg Technology",
+     "time": "07:47",
+     "note": "Retaliation clause aimed at discriminatory foreign curbs."
+    }
+   ]
+  },
+  {
+   "title": "Anthropic: apology, Claude 5.6, hardware standard",
+   "signal": 52,
+   "summary": "Anthropic apologized for sharing Claude chat and location data with an external vendor after two privacy incidents. The lab also shipped Claude Opus 5.6 and Sonnet 5.6 and is co-developing a model hardware standard with Arm.",
+   "angle": "Trust and silicon move in the same week at Anthropic.",
+   "items": [
+    {
+     "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+     "source": "Bloomberg Technology",
+     "time": "20:12",
+     "note": "Two privacy incidents disclosed in recent days."
+    },
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Flagship and mid-tier models on Anthropic's news index."
+    },
+    {
+     "title": "Advancing the Model Hardware Standard with Arm",
+     "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Open hardware collaboration with Arm."
+    },
+    {
+     "title": "Piloting a speed limit on AI self-improvement",
+     "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+     "source": "Anthropic News",
+     "time": "",
+     "note": "Governance experiment on self-improvement pacing."
+    }
+   ]
+  },
+  {
+   "title": "Compute goes commercial: grids, services, robotaxis",
+   "signal": 50,
+   "summary": "DeepMind published tools to reroute power-grid bottlenecks, Adani plans to sell AI models and compute as services beyond data centers, and London guidance sets up commercial robotaxis in 2027. Power and access are the new chokepoints.",
+   "angle": "Where the next AI cost war is fought: electricity and distribution.",
+   "items": [
+    {
+     "title": "DeepMind just built AI tools that reroute power grid bottlenecks",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZUpaMkcyZWFuM2hPWThWMmV6NnA3TE5EXzltWjVwZzQ3LUd1LXRQSUktR1dGZjduUjByVG56VFhITFBxTGM3WUZpUkxHTkp0NFcwTFlZV3hnc0xEZE05dk5ad2xCaVpyR2gxWWVmQVd2V2NRQ2owN0Vsem9BU1hXVGhfRjlyTEo0aUM5R0tfQUh0SUJlSDR3UlBFN251UGdGd3U5bFRyWHhHaDBxRDR5OEU1dURlTVpaYnF1a3F1VG1jOVZhU0dLTVlRRnQxQkNsVDdZc0F3?oc=5",
+     "source": "TechRadar",
+     "time": "00:20",
+     "note": "AI applied to grid congestion management."
+    },
+    {
+     "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
+     "source": "Bloomberg Technology",
+     "time": "09:59",
+     "note": "Five 'generational bets' include AI models as a service."
+    },
+    {
+     "title": "Robotaxis to arrive in London in 2027",
+     "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Transport for London guidance paves the way."
+    }
+   ]
+  },
+  {
+   "title": "Robot brain money and humanoid shipments",
+   "signal": 44,
+   "summary": "Robbyant raised close to $900M to build a universal robot brain, 1X began first Neo humanoid deliveries, and AgiBot unveiled NORA — physical AI capital is concentrating like foundation-model capital. Sales economics for humanoids remain unresolved.",
+   "angle": "Physical AI is being funded like frontier models.",
+   "items": [
+    {
+     "title": "Robbyant raises nearly $900M for a universal robot brain",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15ZTZLWnh2QkpmVU51TWlKYlJyVHJJRVVWSGNneTFXN0xjVml3bldobWVHMlhHSlBrN3NKN2s4dmctaWQ3LTBJR3I0M2VvZWtBOFZObDc3S2NLVlBZWnlfdHIxVHQ4T21FdUhlTWdGQkYyUDBIU3Y0eXlMdXVLQQ?oc=5",
+     "source": "The Rundown AI",
+     "time": "22:34",
+     "note": "Almost $900M for a general robot brain."
+    },
+    {
+     "title": "1X begins Neo deliveries with a $20K question about chores",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tamZNVnozTlcxaHJiRmZKNTVPMnA3U1FHcHZmSlRXQ1VnVU9mVWVlcmUtZHplaXFFY1hvR1lrUUpBaE04b0ZEZUh0UEhFNUJ2c0Jjbi1jb2NQS205UGxFakNZQ1ZOR1hYQkFua0NEel9SYkhO?oc=5",
+     "source": "The Rundown AI",
+     "time": "22:34",
+     "note": "Consumer humanoid economics still open."
+    },
+    {
+     "title": "AgiBot unveils NORA robot idol with sales details still open",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBURXRvX09qUzNtS0RHbmpjb2o5WHN2bHhXazZLQTlUNW5EUjF5dElmUndMN3hqcWNQSzNpSW5GZENUWHhIbHR1T3dwRzdYS1J5dlRJTWJhc3Z3Uk12ai1GUDNqMklDUlNkTEtqY3J0TnZYak13TWZVb0VR?oc=5",
+     "source": "The Rundown AI",
+     "time": "22:43",
+     "note": "Humanoid debut without pricing details."
+    }
+   ]
+  },
+  {
+   "title": "AI jobs, digital taxes, and the security front",
+   "signal": 42,
+   "summary": "An FT economist poll says big economies will withstand AI job disruption in 2027, though younger workers are most exposed and an investment pullback risks growth. The UN tax chief warns most countries will become AI export markets without a digital-services deal, and Virginia declared a state of emergency over AI-driven cyberattacks.",
+   "angle": "Labor, fiscal, and security costs are now in the forecast.",
+   "items": [
+    {
+     "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+     "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Economists flag younger-worker exposure."
+    },
+    {
+     "title": "UN tax chief pushes for global deal on digital services",
+     "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+     "source": "FT Technology",
+     "time": "05:00",
+     "note": "Ramy Youssef warns of AI export-market dependence."
+    },
+    {
+     "title": "Virginia Declares State of Emergency From 'Ongoing Cyberattacks' From AI",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnl2N2h6QWVqN2FOSmRXVkhvVTR0cWk1NDBRbUtYSnRTUEIwbU00WGNva3hfM0xNUU1nMmdUN3h5MEktWkF5TEczcUdzTGJqWWJJOVl2VUtXUXNmdU53US1CanlmekdHajYxTG83YnZONFF4RDFsMHhSM3ktbVdDVkVYT0M5bkFETzdQX1hWRzJyMUJkNDV3dEw3TVVIZEk?oc=5",
+     "source": "The Information",
+     "time": "21:49",
+     "note": "State-level emergency over ongoing AI-linked attacks."
+    }
+   ]
+  }
+ ]
+}
